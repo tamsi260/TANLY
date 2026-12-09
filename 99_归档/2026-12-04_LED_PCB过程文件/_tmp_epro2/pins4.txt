@@ -1,0 +1,45 @@
+61a1180f249e0ceb L1C1-RYL1000000000
+    pin=e3 num='3' name='A'
+    pin=e7 num='1' name='K'
+    pin=e19 num='2' name='2'
+f603ea22ab1a1455 WAFER-PH2.0-8PWT-W1-P
+    pin=e5 num='1' name='1'
+    pin=e9 num='2' name='2'
+    pin=e13 num='3' name='3'
+    pin=e17 num='4' name='4'
+    pin=e21 num='5' name='5'
+    pin=e25 num='6' name='6'
+    pin=e29 num='7' name='7'
+    pin=e33 num='8' name='8'
+    pin=e37 num='9' name='9'
+    pin=e41 num='10' name='10'
+c402a0a01ad62091 L1C1-BLU1000000000
+    pin=e4 num='2' name='2'
+    pin=e16 num='1' name='K'
+    pin=e20 num='3' name='A'
+b5cf17f79ad3a38d L1CU-CYN1000000000
+    pin=e4 num='2' name='2'
+    pin=e16 num='3' name='K'
+    pin=e20 num='1' name='A'
+537797444e6f58f8 L1CU-GRN1000000000
+    pin=e4 num='2' name='2'
+    pin=e16 num='1' name='K'
+    pin=e20 num='3' name='A'
+513c7688a9cbb63e L1C1-LME1000000000
+    pin=e4 num='2' name='2'
+    pin=e16 num='1' name='K'
+    pin=e20 num='3' name='A'
+0203d29435b9e58f L1CU-PCA1000000000
+    pin=e4 num='2' name='2'
+    pin=e16 num='3' name='K'
+    pin=e20 num='1' name='A'
+2896bbdd7466b51e L1C1-RED1000000000
+    pin=e0 num='2' name='2'
+    pin=e4 num='3' name='A'
+    pin=e8 num='1' name='C'
+fb625ae74eb24819 L1C1-DRD1000000000
+    pin=e3 num='3' name='A'
+    pin=e7 num='1' name='K'
+    pin=e19 num='2' name='2'
+ad87a322c030092a Power-5V
+    pin=e11 num='1' name='Pin1'

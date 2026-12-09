@@ -1,0 +1,42 @@
+[
+  {
+    "file": "photoresist_sem.jpg",
+    "size": [
+      637,
+      519
+    ],
+    "mean": 0.6641,
+    "std": 0.2586,
+    "scale_bar_px": 637,
+    "scale_bar_row": 479,
+    "px_um": 0.00157,
+    "period_px_x": 57.91,
+    "period_px_y": 12.07,
+    "edge_sigma_px": 6.828,
+    "edge_sigma_px_v": 0.39,
+    "edge_sigma_um": 0.011,
+    "equivalent_res_um": 0.025,
+    "period_um_x": 0.09,
+    "period_um_y": 0.02,
+    "fov_um": [
+      1.0,
+      0.8
+    ]
+  },
+  {
+    "file": "chip_50x_microscope.jpg",
+    "size": [
+      5384,
+      3580
+    ],
+    "mean": 0.5135,
+    "std": 0.1817,
+    "scale_bar_px": 83,
+    "scale_bar_row": 3541,
+    "px_um": null,
+    "period_px_x": 8.0,
+    "period_px_y": 34.1,
+    "edge_sigma_px": 5.657,
+    "edge_sigma_px_v": 1.951
+  }
+]

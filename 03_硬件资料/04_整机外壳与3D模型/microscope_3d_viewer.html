@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>七色分时色差超景深显微镜 V2 · 紧凑集成屏一体机 3D 模型</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    canvas { touch-action: none; display: block; }
+    input[type="range"] { accent-color: var(--primary); }
+    .pill-btn { transition: all 0.16s ease; }
+    .pill-btn:active { transform: scale(0.97); }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="min-h-screen flex flex-col">
+    <!-- 顶部克制专业状态栏 -->
+    <header class="px-4 py-2.5 border-b border-[var(--border)] bg-[var(--card)] flex flex-wrap items-center justify-between gap-2">
+      <div class="min-w-0">
+        <div class="flex items-center gap-2">
+          <h1 class="text-sm font-semibold truncate">七色分时色差超景深显微镜 · V2.1 零外设紧凑一体机</h1>
+          <span class="px-1.5 py-0.5 text-xs font-mono rounded bg-[var(--secondary)] text-[var(--foreground)] shrink-0">占地 −37% · 零外设</span>
+        </div>
+        <p class="text-xs text-[var(--muted-foreground)] truncate">252 × 367 × 463 mm · 10" 纯高清非触控屏（Mac 适配）· 前延轨迹球/触控板/实体键操控台 · 88 mm 竖置 Mac 后舱</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-1.5 text-xs">
+        <button data-view="iso" class="view-btn pill-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--primary)] text-[var(--primary-foreground)] font-medium">等轴测</button>
+        <button data-view="front" class="view-btn pill-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] hover:bg-[var(--secondary)]">正面主屏</button>
+        <button data-view="right" class="view-btn pill-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] hover:bg-[var(--secondary)]">侧面瘦身轮廓</button>
+        <button data-view="rear" class="view-btn pill-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] hover:bg-[var(--secondary)]">88mm 后舱/Mac</button>
+        <button data-view="top" class="view-btn pill-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--content)] text-[var(--foreground)] hover:bg-[var(--secondary)]">俯视</button>
+      </div>
+    </header>
+
+    <main class="flex-1 grid grid-cols-1 lg:grid-cols-12 min-h-0">
+      <!-- 3D 视口 -->
+      <section class="lg:col-span-8 xl:col-span-9 relative min-h-[430px] lg:min-h-[650px] flex flex-col border-b lg:border-b-0 lg:border-r border-[var(--border)]">
+        <div id="canvasWrap" class="relative flex-1 w-full h-full min-h-[430px]">
+          <canvas id="glCanvas" class="w-full h-full"></canvas>
+
+          <!-- 左上角精简系统参数卡 -->
+          <div class="absolute top-3 left-3 pointer-events-none rounded-lg border border-[var(--border)] bg-[var(--card)]/90 backdrop-blur px-3 py-2 shadow-sm max-w-[270px]">
+            <div class="flex items-center justify-between gap-2 text-xs font-mono">
+              <span class="font-semibold text-[var(--foreground)]">V2 紧凑一体机</span>
+              <span id="chReadout" class="px-1.5 py-0.5 rounded bg-[var(--secondary)] text-[var(--foreground)]">CH4 · 524 nm</span>
+            </div>
+            <div id="depthReadout" class="text-xs font-mono mt-1 text-[var(--muted-foreground)]">内光路焦段：−43 ~ −15 µm · Z-LOCKED</div>
+            <div id="doorReadout" class="text-xs mt-1 text-[var(--muted-foreground)]">暗室门：闭合遮光 · 门控换样灯 OFF</div>
+          </div>
+
+          <div class="absolute bottom-3 left-3 pointer-events-none text-xs text-[var(--muted-foreground)] bg-[var(--card)]/85 backdrop-blur border border-[var(--border)] rounded-md px-2.5 py-1">
+            左键拖拽旋转 · 滚轮缩放 · 右键/Shift拖拽平移 · 双击复位
+          </div>
+
+          <!-- 右下角 V2.1 零干涉与瘦身指标 -->
+          <div class="hidden sm:flex absolute bottom-3 right-3 pointer-events-none flex-col gap-0.5 text-xs font-mono bg-[var(--card)]/88 backdrop-blur border border-[var(--border)] rounded-md px-2.5 py-1.5">
+            <div>整机包络：<span class="text-[var(--foreground)] font-semibold">252×367×463 mm</span></div>
+            <div>后舱厚度：<span class="text-[var(--success)] font-semibold">88.0 mm</span>（竖置 Mac）</div>
+            <div>屏幕↔光路：<span class="text-[var(--success)] font-semibold">16.3 mm</span>（15° 零干涉）</div>
+            <div>门沿↔控台：<span class="text-[var(--success)] font-semibold">2.0 mm</span>（错位防刮）</div>
+            <div>物镜工作距：<span class="text-[var(--success)] font-semibold">1.90 mm</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 右侧控制面板 -->
+      <aside class="lg:col-span-4 xl:col-span-3 bg-[var(--sidebar)] p-3.5 space-y-3.5 overflow-y-auto max-h-[820px]">
+        <!-- 一键演示模式 -->
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3 space-y-2">
+          <div class="text-xs font-semibold uppercase tracking-wide text-[var(--muted-foreground)]">一键演示状态</div>
+          <div class="grid grid-cols-2 gap-1.5 text-xs">
+            <button id="presetClosed" class="pill-btn px-2 py-1.5 rounded-md border border-[var(--border)] bg-[var(--content)] hover:bg-[var(--secondary)] font-medium">整机合盖态</button>
+            <button id="presetDemo" class="pill-btn px-2 py-1.5 rounded-md border border-[var(--border)] bg-[var(--content)] hover:bg-[var(--secondary)] font-medium">掀前罩看光路</button>
+            <button id="presetMac" class="pill-btn px-2 py-1.5 rounded-md border border-[var(--border)] bg-[var(--content)] hover:bg-[var(--secondary)] font-medium">拆背板看竖置Mac</button>
+            <button id="presetExplode" class="pill-btn px-2 py-1.5 rounded-md border border-[var(--border)] bg-[var(--content)] hover:bg-[var(--secondary)] font-medium">全机爆炸拆解</button>
+          </div>
+        </div>
+
+        <!-- 机构滑块 -->
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3 space-y-3 text-xs">
+          <div class="font-semibold uppercase tracking-wide text-[var(--muted-foreground)]">机构开合与透视</div>
+
+          <label class="block space-y-1">
+            <div class="flex justify-between">
+              <span>爆炸拆解度</span>
+              <span id="valExplode" class="font-mono text-[var(--muted-foreground)]">0%</span>
+            </div>
+            <input id="slExplode" type="range" min="0" max="100" value="0" class="w-full" />
+          </label>
+
+          <label class="block space-y-1">
+            <div class="flex justify-between">
+              <span>磁吸暗室前门（联动换样灯）</span>
+              <span id="valDoor" class="font-mono text-[var(--muted-foreground)]">闭合</span>
+            </div>
+            <input id="slDoor" type="range" min="0" max="100" value="0" class="w-full" />
+          </label>
+
+          <label class="block space-y-1">
+            <div class="flex justify-between">
+              <span>前半快拆罩 + 集成主屏</span>
+              <span id="valHood" class="font-mono text-[var(--muted-foreground)]">闭合</span>
+            </div>
+            <input id="slHood" type="range" min="0" max="100" value="0" class="w-full" />
+          </label>
+
+          <label class="block space-y-1">
+            <div class="flex justify-between">
+              <span>88 mm 后舱快拆背板</span>
+              <span id="valRear" class="font-mono text-[var(--muted-foreground)]">闭合</span>
+            </div>
+            <input id="slRear" type="range" min="0" max="100" value="0" class="w-full" />
+          </label>
+
+          <div class="pt-1 border-t border-[var(--border)] flex flex-wrap gap-3">
+            <label class="inline-flex items-center gap-1.5 cursor-pointer select-none">
+              <input id="chkXray" type="checkbox" class="rounded accent-[var(--primary)]" />
+              <span>外壳 X 光透视</span>
+            </label>
+            <label class="inline-flex items-center gap-1.5 cursor-pointer select-none">
+              <input id="chkCycle" type="checkbox" checked class="rounded accent-[var(--primary)]" />
+              <span>内光路 7 色采集模拟</span>
+            </label>
+            <label class="inline-flex items-center gap-1.5 cursor-pointer select-none">
+              <input id="chkAutoRot" type="checkbox" class="rounded accent-[var(--primary)]" />
+              <span>缓慢自转</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- 7 通道波段切换（驱动主屏界面与内部光学光束，外部无跑马灯） -->
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3 space-y-2 text-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-semibold uppercase tracking-wide text-[var(--muted-foreground)]">当前采集波段（联动主屏显示）</span>
+            <span id="bandRangeTxt" class="font-mono text-[var(--muted-foreground)]">511–537 nm</span>
+          </div>
+          <div id="bandBtns" class="grid grid-cols-7 gap-1"></div>
+        </div>
+
+        <!-- 分件清单 -->
+        <div class="rounded-lg border border-[var(--border)] bg-[var(--card)] p-3 space-y-2 text-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-semibold uppercase tracking-wide text-[var(--muted-foreground)]">V2 分件清单（点击高亮/显隐）</span>
+            <button id="btnShowAll" class="text-[var(--link)] hover:underline">全部显示</button>
+          </div>
+          <div id="partList" class="space-y-1 max-h-[220px] overflow-y-auto pr-1"></div>
+          <div id="partNote" class="pt-2 border-t border-[var(--border)] text-[var(--muted-foreground)] leading-relaxed">
+            点击任意零件查看精确毫米尺寸、对应 STL 文件名与 V2 紧凑结构说明。
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+<script>
+// =========================================================================
+// 1. 7 通道定义（仅用于内部光路仿真与 10" 主屏实时画面联动，无外壳跑马灯）
+// =========================================================================
+const BANDS = [
+  { ch: 1, nm: 459, range: "450–469 nm", depth: "−129 ~ −100 µm", hex: "#2563EB", rgb: [0.18, 0.42, 0.96] },
+  { ch: 2, nm: 479, range: "469–489 nm", depth: "−100 ~ −72 µm",  hex: "#0284C7", rgb: [0.05, 0.62, 0.92] },
+  { ch: 3, nm: 500, range: "489–511 nm", depth: "−72 ~ −43 µm",   hex: "#0D9488", rgb: [0.06, 0.76, 0.68] },
+  { ch: 4, nm: 524, range: "511–537 nm", depth: "−43 ~ −15 µm",   hex: "#16A34A", rgb: [0.14, 0.80, 0.36] },
+  { ch: 5, nm: 551, range: "537–566 nm", depth: "−15 ~ +13 µm",   hex: "#84CC16", rgb: [0.58, 0.85, 0.12] },
+  { ch: 6, nm: 583, range: "566–602 nm", depth: "+13 ~ +42 µm",   hex: "#F59E0B", rgb: [0.96, 0.65, 0.08] },
+  { ch: 7, nm: 624, range: "602–650 nm", depth: "+42 ~ +70 µm",   hex: "#EF4444", rgb: [0.95, 0.24, 0.22] },
+];
+
+function hexToRgb(hex) {
+  const v = parseInt(hex.slice(1), 16);
+  return [(v >> 16 & 255) / 255, (v >> 8 & 255) / 255, (v & 255) / 255];
+}
+
+// =========================================================================
+// 2. 参数化 V2 紧凑几何引擎（与 Python V2 STL 脚本 100% 同源坐标）
+//    CAD(x,y,z) -> WebGL(x, z - 232, -y + 25)
+// =========================================================================
+class MeshBuilder {
+  constructor() { this.tris = []; }
+  tri(a, b, c) { this.tris.push(a, b, c); }
+  box(x0, x1, y0, y1, z0, z1) {
+    const v = [
+      [x0,y0,z0],[x1,y0,z0],[x1,y1,z0],[x0,y1,z0],
+      [x0,y0,z1],[x1,y0,z1],[x1,y1,z1],[x0,y1,z1],
+    ];
+    const idx = [
+      [0,2,1],[0,3,2],[4,5,6],[4,6,7],
+      [0,1,5],[0,5,4],[2,3,7],[2,7,6],
+      [0,4,7],[0,7,3],[1,2,6],[1,6,5],
+    ];
+    for (const [i,j,k] of idx) this.tri(v[i], v[j], v[k]);
+  }
+  extrudeZ(pts, z0, z1) {
+    const n = pts.length;
+    let cx = 0, cy = 0;
+    for (const p of pts) { cx += p[0]; cy += p[1]; }
+    cx /= n; cy /= n;
+    for (let i = 0; i < n; i++) {
+      const [xA, yA] = pts[i], [xB, yB] = pts[(i + 1) % n];
+      this.tri([cx,cy,z0],[xB,yB,z0],[xA,yA,z0]);
+      this.tri([cx,cy,z1],[xA,yA,z1],[xB,yB,z1]);
+      this.tri([xA,yA,z0],[xB,yB,z0],[xB,yB,z1]);
+      this.tri([xA,yA,z0],[xB,yB,z1],[xA,yA,z1]);
+    }
+  }
+  extrudeX(ptsYZ, x0, x1) {
+    const n = ptsYZ.length;
+    let cy = 0, cz = 0;
+    for (const p of ptsYZ) { cy += p[0]; cz += p[1]; }
+    cy /= n; cz /= n;
+    for (let i = 0; i < n; i++) {
+      const [yA, zA] = ptsYZ[i], [yB, zB] = ptsYZ[(i + 1) % n];
+      this.tri([x0,cy,cz],[x0,yB,zB],[x0,yA,zA]);
+      this.tri([x1,cy,cz],[x1,yA,zA],[x1,yB,zB]);
+      this.tri([x0,yA,zA],[x0,yB,zB],[x1,yB,zB]);
+      this.tri([x0,yA,zA],[x1,yB,zB],[x1,yA,zA]);
+    }
+  }
+  extrudeY(ptsXZ, y0, y1) {
+    const n = ptsXZ.length;
+    let cx = 0, cz = 0;
+    for (const p of ptsXZ) { cx += p[0]; cz += p[1]; }
+    cx /= n; cz /= n;
+    for (let i = 0; i < n; i++) {
+      const [xA, zA] = ptsXZ[i], [xB, zB] = ptsXZ[(i + 1) % n];
+      this.tri([cx,y0,cz],[xA,y0,zA],[xB,y0,zB]);
+      this.tri([cx,y1,cz],[xB,y1,zB],[xA,y1,zA]);
+      this.tri([xA,y0,zA],[xB,y1,zB],[xB,y0,zB]);
+      this.tri([xA,y0,zA],[xA,y1,zA],[xB,y1,zB]);
+    }
+  }
+  bevelBox(x0, x1, y0, y1, z0, z1, b = 4) {
+    const bv = Math.min(b, (x1 - x0) * 0.24, (y1 - y0) * 0.24);
+    this.extrudeZ([
+      [x0+bv,y0],[x1-bv,y0],[x1,y0+bv],[x1,y1-bv],
+      [x1-bv,y1],[x0+bv,y1],[x0,y1-bv],[x0,y0+bv],
+    ], z0, z1);
+  }
+  roundBoxY(x0, x1, z0, z1, y0, y1, r = 16, seg = 4) {
+    const rr = Math.min(r, (x1 - x0) * 0.45, (z1 - z0) * 0.45);
+    const cs = [
+      [x1-rr, z0+rr, -Math.PI/2, 0],
+      [x1-rr, z1-rr, 0, Math.PI/2],
+      [x0+rr, z1-rr, Math.PI/2, Math.PI],
+      [x0+rr, z0+rr, Math.PI, 1.5*Math.PI],
+    ];
+    const pts = [];
+    for (const [cx, cz, a0, a1] of cs) {
+      for (let k = 0; k <= seg; k++) {
+        const a = a0 + (a1 - a0) * (k / seg);
+        pts.push([cx + rr * Math.cos(a), cz + rr * Math.sin(a)]);
+      }
+    }
+    this.extrudeY(pts, y0, y1);
+  }
+  tiltedSlabX(x0, x1, yBot, zBot, hAlong, thick, deg = 15) {
+    const rad = deg * Math.PI / 180, st = Math.sin(rad), ct = Math.cos(rad);
+    const p0 = [yBot, zBot];
+    const p1 = [yBot + thick * ct, zBot - thick * st];
+    const p2 = [p1[0] + hAlong * st, p1[1] + hAlong * ct];
+    const p3 = [p0[0] + hAlong * st, p0[1] + hAlong * ct];
+    this.extrudeX([p0, p1, p2, p3], x0, x1);
+  }
+  sphere(cx, cy, cz, r, lat = 8, lon = 14) {
+    for (let i = 0; i < lat; i++) {
+      const t0 = Math.PI * i / lat - Math.PI / 2, t1 = Math.PI * (i + 1) / lat - Math.PI / 2;
+      const ct0 = Math.cos(t0), st0 = Math.sin(t0), ct1 = Math.cos(t1), st1 = Math.sin(t1);
+      for (let j = 0; j < lon; j++) {
+        const p0 = 2 * Math.PI * j / lon, p1 = 2 * Math.PI * (j + 1) / lon;
+        const cp0 = Math.cos(p0), sp0 = Math.sin(p0), cp1 = Math.cos(p1), sp1 = Math.sin(p1);
+        const v00=[cx+r*ct0*cp0,cy+r*ct0*sp0,cz+r*st0], v01=[cx+r*ct0*cp1,cy+r*ct0*sp1,cz+r*st0];
+        const v10=[cx+r*ct1*cp0,cy+r*ct1*sp0,cz+r*st1], v11=[cx+r*ct1*cp1,cy+r*ct1*sp1,cz+r*st1];
+        if (i > 0) this.tri(v00, v01, v11);
+        if (i < lat - 1) this.tri(v00, v11, v10);
+      }
+    }
+  }
+  cylZ(cx, cy, r0, r1, z0, z1, segs = 26) {
+    for (let i = 0; i < segs; i++) {
+      const a0 = (i / segs) * Math.PI * 2, a1 = ((i + 1) / segs) * Math.PI * 2;
+      const c0 = Math.cos(a0), s0 = Math.sin(a0), c1 = Math.cos(a1), s1 = Math.sin(a1);
+      const p00 = [cx+r0*c0, cy+r0*s0, z0], p01 = [cx+r0*c1, cy+r0*s1, z0];
+      const p10 = [cx+r1*c0, cy+r1*s0, z1], p11 = [cx+r1*c1, cy+r1*s1, z1];
+      if (r0 > 1e-4) this.tri([cx,cy,z0], p01, p00);
+      if (r1 > 1e-4) this.tri([cx,cy,z1], p10, p11);
+      this.tri(p00, p01, p11); this.tri(p00, p11, p10);
+    }
+  }
+  cylAxis(cx, cy, cz, r, len, axis = "y", segs = 20) {
+    for (let i = 0; i < segs; i++) {
+      const a0 = (i / segs) * Math.PI * 2, a1 = ((i + 1) / segs) * Math.PI * 2;
+      const c0 = Math.cos(a0), s0 = Math.sin(a0), c1 = Math.cos(a1), s1 = Math.sin(a1);
+      if (axis === "y") {
+        const y0 = Math.min(cy, cy + len), y1 = Math.max(cy, cy + len);
+        const p00=[cx+r*c0,y0,cz+r*s0], p01=[cx+r*c1,y0,cz+r*s1], p10=[cx+r*c0,y1,cz+r*s0], p11=[cx+r*c1,y1,cz+r*s1];
+        this.tri([cx,y0,cz],p00,p01); this.tri([cx,y1,cz],p11,p10);
+        this.tri(p00,p11,p01); this.tri(p00,p10,p11);
+      } else {
+        const x0 = Math.min(cx, cx + len), x1 = Math.max(cx, cx + len);
+        const p00=[x0,cy+r*c0,cz+r*s0], p01=[x0,cy+r*c1,cz+r*s1], p10=[x1,cy+r*c0,cz+r*s0], p11=[x1,cy+r*c1,cz+r*s1];
+        this.tri([x0,cy,cz],p01,p00); this.tri([x1,cy,cz],p10,p11);
+        this.tri(p00,p01,p11); this.tri(p00,p11,p10);
+      }
+    }
+  }
+  hollowZ(ox0, ox1, oy0, oy1, ix0, ix1, iy0, iy1, z0, z1) {
+    this.box(ox0,ox1,oy0,iy0,z0,z1); this.box(ox0,ox1,iy1,oy1,z0,z1);
+    this.box(ox0,ix0,iy0,iy1,z0,z1); this.box(ix1,ox1,iy0,iy1,z0,z1);
+  }
+  hollowY(ox0, ox1, oz0, oz1, ix0, ix1, iz0, iz1, y0, y1) {
+    this.box(ox0,ox1,y0,y1,oz0,iz0); this.box(ox0,ox1,y0,y1,iz1,oz1);
+    this.box(ox0,ix0,y0,y1,iz0,iz1); this.box(ix1,ox1,y0,y1,iz0,iz1);
+  }
+  axialFanY(cx, cz, size, y0, y1) {
+    const h = size / 2, t = 4.0, ym = (y0 + y1) / 2;
+    this.hollowY(cx-h, cx+h, cz-h, cz+h, cx-h+t, cx+h-t, cz-h+t, cz+h-t, y0, y1);
+    this.cylAxis(cx, y0+2, cz, size*0.19, (y1-y0)-4, "y", 18);
+    for (let i = 0; i < 7; i++) {
+      const a = i * Math.PI * 2 / 7, ca = Math.cos(a), sa = Math.sin(a);
+      const nx = -sa * 3.8, nz = ca * 3.8, ri = size * 0.17, ro = size * 0.43;
+      const p1=[cx+ri*ca-nx*0.5, ym-2, cz+ri*sa-nz*0.5], p2=[cx+ro*ca-nx, ym+2, cz+ro*sa-nz];
+      const p3=[cx+ro*ca+nx, ym+2, cz+ro*sa+nz], p4=[cx+ri*ca+nx*0.5, ym-2, cz+ri*sa+nz*0.5];
+      this.tri(p1,p2,p3); this.tri(p1,p3,p4); this.tri(p1,p3,p2); this.tri(p1,p4,p3);
+    }
+  }
+  buildGL() {
+    const nVerts = this.tris.length;
+    const pos = new Float32Array(nVerts * 3);
+    const nrm = new Float32Array(nVerts * 3);
+    let minX=1e9,maxX=-1e9,minY=1e9,maxY=-1e9,minZ=1e9,maxZ=-1e9;
+    for (let i = 0; i < nVerts; i += 3) {
+      const A = this.tris[i], B = this.tris[i+1], C = this.tris[i+2];
+      for (const P of [A,B,C]) {
+        if (P[0]<minX) minX=P[0]; if (P[0]>maxX) maxX=P[0];
+        if (P[1]<minY) minY=P[1]; if (P[1]>maxY) maxY=P[1];
+        if (P[2]<minZ) minZ=P[2]; if (P[2]>maxZ) maxZ=P[2];
+      }
+      const wA = [A[0], A[2]-232, -A[1]+25];
+      const wB = [B[0], B[2]-232, -B[1]+25];
+      const wC = [C[0], C[2]-232, -C[1]+25];
+      const ux = wB[0]-wA[0], uy = wB[1]-wA[1], uz = wB[2]-wA[2];
+      const vx = wC[0]-wA[0], vy = wC[1]-wA[1], vz = wC[2]-wA[2];
+      let nx = uy*vz - uz*vy, ny = uz*vx - ux*vz, nz = ux*vy - uy*vx;
+      const l = Math.hypot(nx, ny, nz) || 1;
+      nx /= l; ny /= l; nz /= l;
+      const ws = [wA, wB, wC];
+      for (let k = 0; k < 3; k++) {
+        const o = (i + k) * 3;
+        pos[o] = ws[k][0]; pos[o+1] = ws[k][1]; pos[o+2] = ws[k][2];
+        nrm[o] = nx; nrm[o+1] = ny; nrm[o+2] = nz;
+      }
+    }
+    return {
+      pos, nrm, count: nVerts,
+      dim: [+(maxX-minX).toFixed(1), +(maxY-minY).toFixed(1), +(maxZ-minZ).toFixed(1)]
+    };
+  }
+}
+
+const RAD15 = 15 * Math.PI / 180;
+const ST15 = Math.sin(RAD15), CT15 = Math.cos(RAD15);
+const Y_TOP_EDGE = -122.0 + 217.0 * ST15;
+const Z_TOP_EDGE = 252.0 + 217.0 * CT15;
+const SCR_Y0 = -122.0 + 26.0 * ST15;
+const SCR_Z0 = 252.0 + 26.0 * CT15;
+
+function createSceneParts() {
+  const X0 = -16.0, Y0 = -30.0, X_LED = X0 + 49.9;
+  const list = [];
+  const add = (cfg, fn) => {
+    const mb = new MeshBuilder();
+    fn(mb);
+    const g = mb.buildGL();
+    list.push({
+      visible: true, highlight: false, alpha: 1.0, metal: 0.3,
+      explode: [0, 0, 0], role: "static", stl: "", note: "",
+      ...cfg, rgb: hexToRgb(cfg.color),
+      pos: g.pos, nrm: g.nrm, count: g.count, dim: g.dim,
+    });
+  };
+
+  // --- 1. 紧凑内骨与 V3 光机系统 ---
+  add({ id:"feet", name:"减振橡胶脚垫 (×4)", group:"frame", color:"#23272F", metal:0.1, explode:[0,-25,0], note:"低重心橡胶隔振脚，高 8 mm（前脚前移至控台下方防前倾）" }, m => {
+    for (const x of [-104, 104]) for (const y of [-154, 162]) m.cylZ(x, y, 14, 12, 0, 8, 18);
+  });
+  add({ id:"breadboard", name:"220×220×12 紧凑铝光学底板", group:"frame", color:"#383F4B", metal:0.65, note:"从 300×300 瘦身至 220×220 mm，仍稳固支撑立柱、手动台及标定纳米 Z 台" }, m => {
+    m.bevelBox(-110, 110, -110, 110, 8, 20, 3);
+  });
+  add({ id:"column", name:"405 mm 紧凑高刚性立柱 + L板", group:"frame", color:"#6D7888", metal:0.78, note:"截面 40×40 mm，后缘 Y=+78 mm，距后舱隔热壁留 14 mm 空气夹层" }, m => {
+    m.bevelBox(X0-38, X0+38, 24, 82, 20, 32, 3);
+    m.bevelBox(X0-20, X0+20, 38, 78, 32, 425, 3);
+    m.bevelBox(X0-28, X0+28, 22, 82, 172, 260, 3);
+    m.cylAxis(X0+28, 58, 216, 11, 20, "x", 16);
+    m.cylAxis(X0-48, 58, 216, 11, 20, "x", 16);
+    m.box(X0-22, X0+22, -7.5, 24, 175, 258);
+  });
+  add({ id:"stage", name:"60×60 紧凑手动 XY/Z 载物台", group:"optics", color:"#475161", metal:0.72, explode:[0,0,50], note:"带快拆定位板与防撞螺柱，标定可从 204×132 mm 前门换入纳米 Z 台" }, m => {
+    m.bevelBox(X0-46, X0+46, Y0-46, Y0+46, 20, 25, 3);
+    m.bevelBox(X0-30, X0+30, Y0-30, Y0+30, 25, 53, 2);
+    m.cylAxis(X0+30, Y0, 39, 8, 24, "x", 16);
+    m.cylZ(X0+35, Y0+20, 3.5, 3.5, 25, 76, 12);
+    m.bevelBox(X0-30, X0+30, Y0-30, Y0+30, 53, 76, 2);
+    m.cylAxis(X0-70, Y0, 64, 6.0, 40, "x", 16);
+    m.cylAxis(X0-77, Y0, 64, 8.0, 15, "x", 16);
+    m.cylAxis(X0, Y0-70, 64, 6.0, 40, "y", 16);
+    m.cylAxis(X0, Y0-77, 64, 8.0, 15, "y", 16);
+  });
+  add({ id:"sample", name:"量块台阶演示样品", group:"optics", color:"#C9A66B", metal:0.85, explode:[0,0,50], note:"工作距 1.90 mm，位于 199 µm 色散景深窗口内" }, m => {
+    m.box(X0-18, X0+18, Y0-14, Y0+14, 76, 78.5);
+    m.box(X0-12, X0+2, Y0-10, Y0+10, 78.5, 80.0);
+  });
+  add({ id:"objective", name:"定制色散物镜 (19.6×/NA0.44)", group:"optics", color:"#2B323D", metal:0.82, note:"450–650 nm，199.08 µm 轴向色焦移" }, m => {
+    m.cylZ(X0, Y0, 8.5, 14.5, 81.9, 95, 24);
+    m.cylZ(X0, Y0, 15.5, 15.5, 95, 121, 24);
+    m.cylZ(X0, Y0, 18.0, 18.0, 121, 127, 24);
+  });
+  add({ id:"obj_ring", name:"物镜色散标识环", group:"optics", color:"#D8A63C", metal:0.9, note:"定制色散物镜标识环" }, m => {
+    m.cylZ(X0, Y0, 16.0, 16.0, 109, 113, 24);
+  });
+  add({ id:"tube", name:"1× 精密同轴镜筒 (246.4 mm)", group:"optics", color:"#1E242D", metal:0.68, note:"严格保留原厂 246.4 mm 总长与偏心 49.9 mm 竖直折角支管" }, m => {
+    m.cylZ(X0, Y0, 19.8, 20.8, 127, 174.8, 26);
+    m.bevelBox(X0-22.5, X0+22.5, Y0-22.5, Y0+22.5, 174.8, 258.8, 5);
+    m.cylZ(X0, Y0, 20.3, 20.3, 258.8, 324.56, 26);
+    m.cylZ(X0, Y0, 17.5, 17.5, 324.56, 369.3, 26);
+    m.cylZ(X0, Y0, 12.7, 12.7, 369.3, 373.3, 20);
+    m.bevelBox(X0+14, X_LED+18, Y0-18, Y0+18, 133, 169, 4);
+    m.cylZ(X_LED, Y0, 17.2, 17.2, 169, 211, 22);
+    m.cylZ(X_LED, Y0, 15.0, 15.0, 211, 240.7, 22);
+  });
+  add({ id:"led_housing", name:"7 色 LED 铝基板 + Φ8 匀光套筒", group:"optics", color:"#2E3642", metal:0.72, note:"垂直顶插到底，完全藏于外壳内部无外部漏光" }, m => {
+    m.cylZ(X_LED, Y0, 13, 13, 240.7, 272, 20);
+    m.cylZ(X_LED, Y0, 19, 19, 272, 284, 22);
+  });
+  add({ id:"heatsink", name:"LED Φ44 太阳花散热片", group:"optics", color:"#A2AEBE", metal:0.86, note:"距主镜筒右缘净距 5.4 mm，中间设 2 mm 隔热板，上方直通顶盖抽风扇" }, m => {
+    m.cylZ(X_LED, Y0, 13, 13, 284, 327, 20);
+    for (let i = 0; i < 12; i++) {
+      const a = i * Math.PI / 6, ca = Math.cos(a), sa = Math.sin(a), nx = -sa * 1.1, ny = ca * 1.1;
+      m.extrudeZ([
+        [X_LED+11*ca-nx, Y0+11*sa-ny], [X_LED+22*ca-nx, Y0+22*sa-ny],
+        [X_LED+22*ca+nx, Y0+22*sa+ny], [X_LED+11*ca+nx, Y0+11*sa+ny],
+      ], 284, 327);
+    }
+  });
+  add({ id:"led_glow", name:"内部 7 色照明光束（透视/掀罩可见）", group:"fx", color:"#16A34A", alpha:0.9, metal:0.0, role:"fx", note:"内部光路分时频闪（外壳已彻底移除跑马灯）" }, m => {
+    m.cylZ(X_LED, Y0, 14.2, 14.2, 261, 273, 18);
+    m.cylZ(X0, Y0, 5.2, 1.4, 80, 82, 16);
+  });
+  add({ id:"camera", name:"ToupTek G3M662M 单色相机", group:"optics", color:"#2B5086", metal:0.72, note:"距顶盖余量 12.5 mm，距 15° 集成主屏背面净距 16.3 mm" }, m => {
+    m.cylZ(X0, Y0, 20, 20, 369.3, 431.3, 26);
+    m.cylZ(X0, Y0, 21.5, 21.5, 421, 429, 26);
+    m.box(X0-8, X0+8, Y0-5, Y0+5, 431.3, 441.5);
+  });
+
+  // --- 2. 88 mm 超薄竖置后舱内部件 ---
+  add({ id:"mac_mini", name:"竖置 Mac mini (M4/M6 · 127×127×50)", group:"elec", color:"#D4D9E2", metal:0.85, explode:[-55,0,-75], note:"改为竖置贴背布局！前后仅占 50 mm 厚，底环进出风直通 18 mm 后向风室" }, m => {
+    m.roundBoxY(-112, 15, 38, 165, 106, 156, 16, 4);
+    m.cylAxis(-48.5, 156, 101.5, 53, 6, "y", 22);
+  });
+  add({ id:"psu_220v", name:"竖置超薄 12V/5A 电源 + 220V 分电盒", group:"elec", color:"#8A95A5", metal:0.75, explode:[55,0,-75], note:"30 mm 超薄开关电源（LRS-75-12 级）+ 220V 绝缘安全分电盒，紧贴右侧" }, m => {
+    m.box(26, 111, 102, 134, 38, 136);
+    m.box(28, 111, 140, 174, 38, 92);
+  });
+  add({ id:"ctrl_pcb", name:"上层 STM32 + 7 路恒流板 + USB Hub", group:"elec", color:"#247A58", metal:0.35, explode:[0,30,-65], note:"位于后舱水平隔板上方，直连 Mac mini 与 10\" 主屏触控/显示" }, m => {
+    m.box(-108, 10, 102, 164, 176, 183);
+    m.box(-98, -10, 114, 150, 183, 198);
+    m.box(22, 110, 106, 162, 176, 194);
+  });
+  add({ id:"rear_fans", name:"双 70×70 mm 薄型静音强排风扇", group:"elec", color:"#2B313B", metal:0.35, explode:[0,0,-105], role:"rear_cover", note:"背板上部负压强排，形成从下侧冷进风到正后方排热的独立风道" }, m => {
+    m.axialFanY(-52, 248, 70, 164, 179);
+    m.axialFanY(52, 248, 70, 164, 179);
+  });
+
+  // --- 3. 外壳 7 大可制造 STL 分件（V2 极致紧凑集成屏版）---
+  add({ id:"base_skirt", name:"01 紧凑底座裙边围框", group:"enclosure", color:"#2F3642", metal:0.55, explode:[0,-40,0], stl:"01_enclosure_base_skirt.stl", note:"252×310×24 mm，包覆 220×220 底板并后延承托 88 mm 后舱，带隐藏搬运扣手" }, m => {
+    m.box(-124,124,-124,-111,6,30); m.box(-124,124,174,186,6,30);
+    m.box(-124,-111,-111,174,6,30); m.box(111,124,-111,174,6,30);
+    m.box(-124,124,-124,-102,6,10); m.box(-124,124,102,186,6,10);
+    m.box(-124,-102,-102,102,6,10); m.box(102,124,-102,102,6,10);
+    m.box(-111,111,110,174,8,22);
+    m.box(-126,-124,-25,65,11,25); m.box(124,126,-25,65,11,25);
+  });
+  add({ id:"rear_elec_mac_box", name:"02 紧凑后舱主箱体 (88 mm 厚)", group:"enclosure", color:"#47505E", metal:0.62, explode:[0,0,-75], stl:"02_enclosure_rear_elec_mac_box.stl", note:"深度从 150 mm 暴降至 88 mm！内含 Mac 竖装导轨、220V 分区隔板与两侧进风百叶" }, m => {
+    m.box(-122,122,92,96,30,296); m.box(-122,122,92,180,292,296); m.box(-122,122,92,180,30,34);
+    m.box(-116,-112,102,162,34,168); m.box(16,20,96,176,34,170); m.box(-112,16,102,106,34,48);
+    m.box(-118,118,96,164,170,174);
+    m.box(-122,-118,96,180,134,292); m.box(-122,-118,96,112,34,134); m.box(-122,-118,166,180,34,134);
+    m.box(118,122,96,180,134,292); m.box(118,122,96,112,34,134); m.box(118,122,166,180,34,134);
+    for (const z of [46,66,86,106,122]) {
+      m.box(-122,-118,112,166,z,z+6); m.box(118,122,112,166,z,z+6);
+    }
+  });
+  add({ id:"rear_service_cover", name:"02b 后舱快拆维护背板", group:"enclosure", color:"#3B4350", metal:0.65, explode:[0,0,-130], role:"rear_cover", stl:"02b_enclosure_rear_service_cover.stl", note:"集成 220V 品字带开关座、Mac 接口通窗、备用 USB3.0 口及双 70 mm 风扇护网" }, m => {
+    m.box(-122,122,180,186,30,44); m.box(-122,122,180,186,284,296);
+    m.box(-122,-108,180,186,44,284); m.box(108,122,180,186,44,284);
+    m.box(-108,108,180,186,168,210); m.box(-16,16,180,186,210,284);
+    m.box(-108,-88,180,186,210,284); m.box(88,108,180,186,210,284);
+    m.box(-108,-96,180,186,44,168); m.box(0,24,180,186,44,168);
+    m.box(-96,0,180,186,44,54); m.box(-96,0,180,186,148,168);
+    m.box(24,108,180,186,44,168);
+    m.box(52,98,186,192,56,86); m.box(56,86,186,191,108,124);
+    for (const z of [222,236,250,264,276]) {
+      m.box(-88,-16,183,187,z,z+2.8); m.box(16,88,183,187,z,z+2.8);
+    }
+  });
+  add({ id:"upper_hood_rear", name:"03 上舱后半主脊柱壳体", group:"enclosure", color:"#EAEFF6", metal:0.14, explode:[0,28,-30], stl:"03_enclosure_upper_hood_rear.stl", note:"宽 244 mm 齐平整机，内置 2 mm LED-镜筒隔热板与对接止口" }, m => {
+    m.box(-122,122,88,92,296,458); m.box(-122,-118,-16,92,166,458); m.box(118,122,-16,92,166,458);
+    m.box(-122,-112,28,92,30,166); m.box(112,122,28,92,30,166); m.box(-122,122,88,92,30,166);
+    m.box(-122,122,-16,92,454,462);
+    m.box(-118,-114,-22,-16,174,450); m.box(114,118,-22,-16,174,450);
+    m.box(8.5,10.5,-54,0,240,348);
+  });
+  add({ id:"upper_hood_front", name:"04 上舱前半快拆罩 (集成 10\" 屏框)", group:"enclosure", color:"#F4F7FB", metal:0.12, explode:[0,0,105], role:"front_hood", stl:"04_enclosure_upper_hood_front.stl", note:"纯净科研仪器斜切前脸，15° 微倾无缝嵌入 10\" 触控主屏，已移除跑马灯" }, m => {
+    m.box(-122,122,-122,-118,166,252);
+    m.tiltedSlabX(-122,-113,-122,252,217,5,15);
+    m.tiltedSlabX(113,122,-122,252,217,5,15);
+    m.tiltedSlabX(-113,113,-122,252,26,5,15);
+    m.tiltedSlabX(-113,113,-122+174*ST15,252+174*CT15,43,5,15);
+    m.extrudeX([[-122,166],[-16,166],[-16,462],[Y_TOP_EDGE,Z_TOP_EDGE],[-122,252]], -122, -118);
+    m.extrudeX([[-122,166],[-16,166],[-16,462],[Y_TOP_EDGE,Z_TOP_EDGE],[-122,252]], 118, 122);
+    m.box(-122,12,Y_TOP_EDGE,-16,454,462); m.box(57,122,Y_TOP_EDGE,-16,454,462); m.box(12,57,Y_TOP_EDGE,-56,454,462);
+    m.box(-122,-46,-122,-16,166,171); m.box(14,122,-122,-16,166,171); m.box(-46,14,-122,-60,166,171);
+  });
+  add({ id:"touch_screen", name:"集成 10\" 纯高清非触控屏 (15° · Mac适配)", group:"ui", color:"#121722", metal:0.45, explode:[0,0,105], role:"front_hood", note:"226×148×11 mm 高清 IPS 纯显示面板（无触控反光层、无指纹、直连 Mac mini HDMI/USB-C），背面距光路 16.3 mm" }, m => {
+    m.tiltedSlabX(-113, 113, SCR_Y0, SCR_Z0, 148, 11, 15);
+  });
+  add({ id:"control_deck", name:"07 前延微倾一体操控台壳体", group:"enclosure", color:"#353D4B", metal:0.55, explode:[0,-20,65], stl:"07_enclosure_control_deck.stl", note:"前延 51 mm 微倾 12° 操控台，顶面 Z=30.5 mm 与暗室门底沿留 2 mm 防刮隙，零外设操控" }, m => {
+    m.extrudeX([[-175,6],[-124,6],[-124,30.5],[-175,19.5]], -124, 124);
+  });
+  const deckZ = y => 19.5 + (y + 175) / 51 * 11.0;
+  add({ id:"deck_trackpad", name:"工业免驱触控板 + 4 颗实体功能键", group:"ui", color:"#1E2530", metal:0.35, explode:[0,-20,65], note:"macOS 原生 USB-HID 免驱：左侧 4 键 [采集/视图/CNN/导出]，中央 68×40 mm 工业触控板与左右微动键" }, m => {
+    for (const kx of [-104, -84, -64, -44]) m.box(kx-7.5, kx+7.5, -158, -142, deckZ(-158)-2, deckZ(-142)+2.2);
+    m.box(-26, 42, -166, -133, deckZ(-166)-1, deckZ(-133)+0.7);
+    m.box(-26, 6, -172, -167, deckZ(-172)-1, deckZ(-167)+1.3);
+    m.box(10, 42, -172, -167, deckZ(-172)-1, deckZ(-167)+1.3);
+  });
+  add({ id:"deck_trackball", name:"Φ22 精密光学轨迹球 + 铝阻尼飞梭旋钮", group:"ui", color:"#AEB8C7", metal:0.85, explode:[0,-20,65], note:"macOS 原生免驱轨迹球（单指丝滑旋转 3D 点云与精准标尺测量）+ 金属飞梭旋钮（缩放/切波段）" }, m => {
+    m.cylZ(70, -150, 14.5, 13.0, deckZ(-150)-4, deckZ(-150)+1.5, 22);
+    m.sphere(70, -150, deckZ(-150)+2.5, 11.0, 8, 14);
+    m.cylZ(104, -148, 10.5, 9.8, deckZ(-148)-2, deckZ(-148)+8.5, 20);
+  });
+  add({ id:"nameplate", name:"极简金属拉丝铭牌", group:"ui", color:"#C1CAD8", metal:0.88, explode:[0,0,105], role:"front_hood", note:"重庆大学 · 色差编码超景深显微镜" }, m => {
+    m.box(-54, 54, -123.6, -122.0, 200, 214);
+  });
+  add({ id:"top_fan", name:"顶盖 45×45 5V 静音抽风扇", group:"enclosure", color:"#2B313B", metal:0.35, explode:[0,36,105], role:"front_hood", note:"外壳硅胶减振固定，垂直抽走 7 色 LED 散热片热量" }, m => {
+    m.hollowZ(12,57,-56,-16,16,53,-52,-20,450,463);
+    m.cylZ(34.5,-36,8,8,452,460,16);
+  });
+  add({ id:"darkroom_frame", name:"05 暗室样品舱主框架", group:"enclosure", color:"#1E2229", metal:0.25, stl:"05_enclosure_darkroom_frame.stl", note:"内壁哑光黑植绒；净开口 204×130 mm 兼容实验室标定纳米 Z 台" }, m => {
+    m.box(-122,-117,-122,28,30,168); m.box(117,122,-122,28,30,168);
+    m.box(-122,-102,-122,-116,30,168); m.box(102,122,-122,-116,30,168);
+    m.box(-102,102,-122,-112,158,168);
+  });
+  add({ id:"assist_light", name:"门控换样辅助白光灯", group:"assist", color:"#FFF1C9", alpha:0.95, metal:0.0, role:"assist", note:"开门自动点亮照清 1.90 mm 物镜防撞间隙，合门物理断电" }, m => {
+    m.box(-52, 52, -110, -103, 154, 159);
+  });
+  add({ id:"darkroom_door", name:"06 磁吸暗室遮光前门", group:"door", color:"#181D26", alpha:0.84, metal:0.32, explode:[0,0,85], role:"door", stl:"06_enclosure_darkroom_door.stl", note:"L 型迷宫防漏光边 + 拉手 + 毛刷槽；底沿 Z=32.5 mm 距操控台留 2.0 mm 防刮间隙" }, m => {
+    m.box(-106,106,-127,-122,60,160);
+    m.box(-106,-78,-127,-122,32.5,60); m.box(-48,-28,-127,-122,32.5,60); m.box(2,106,-127,-122,32.5,60);
+    m.box(-78,-48,-125,-123,32.5,60); m.box(-28,2,-125,-123,32.5,60);
+    m.box(-108,108,-122,-117,154,160); m.box(-108,-102,-122,-117,32.5,160); m.box(102,108,-122,-117,32.5,160);
+    m.bevelBox(-36,36,-135,-127,88,100,2.0);
+  });
+
+  return list;
+}
+
+// =========================================================================
+// 3. 动态 10" 触控屏实时软件界面贴图生成器（直接贴在 3D 倾斜屏幕玻璃上！）
+// =========================================================================
+const uiCanvas = document.createElement("canvas");
+uiCanvas.width = 512; uiCanvas.height = 336;
+const uiCtx = uiCanvas.getContext("2d");
+
+function drawScreenUI(bandIdx, doorOpened) {
+  const b = BANDS[bandIdx];
+  const ctx = uiCtx, W = 512, H = 336;
+  ctx.fillStyle = "#0B111D";
+  ctx.fillRect(0, 0, W, H);
+
+  // 顶部软件状态栏
+  ctx.fillStyle = "#141D2E";
+  ctx.fillRect(0, 0, W, 32);
+  ctx.fillStyle = "#E2E8F0";
+  ctx.font = "bold 13px sans-serif";
+  ctx.fillText("CQU-EDOF Studio  |  7-Band Chromatic Microscope", 12, 21);
+  ctx.fillStyle = doorOpened ? "#F59E0B" : "#10B981";
+  ctx.font = "bold 12px monospace";
+  ctx.fillText(doorOpened ? "DOOR OPEN" : "Z-LOCKED · 199µm", W - 135, 21);
+
+  // 四个显微视窗 (2x2)
+  const boxes = [
+    { x: 10,  y: 42,  w: 240, h: 128, title: `RAW CH${b.ch} (${b.nm} nm)` },
+    { x: 262, y: 42,  w: 240, h: 128, title: "EDOF All-in-Focus (CNN)" },
+    { x: 10,  y: 180, w: 240, h: 124, title: "Depth Map (0 – 199 µm)" },
+    { x: 262, y: 180, w: 240, h: 124, title: "3D Step Profile (80.0 µm)" },
+  ];
+  boxes.forEach((bx, idx) => {
+    ctx.fillStyle = "#111927";
+    ctx.fillRect(bx.x, bx.y, bx.w, bx.h);
+    ctx.strokeStyle = "#263349";
+    ctx.lineWidth = 1.5;
+    ctx.strokeRect(bx.x, bx.y, bx.w, bx.h);
+
+    // 视窗内容仿真
+    const px = bx.x + 8, py = bx.y + 24, pw = bx.w - 16, ph = bx.h - 32;
+    if (idx === 0) {
+      // 单色通道局部清晰带
+      ctx.fillStyle = "#1A2436";
+      ctx.fillRect(px, py, pw, ph);
+      const focusX = px + (bandIdx / 6) * (pw - 56);
+      const grad = ctx.createLinearGradient(px, py, px + pw, py);
+      grad.addColorStop(0, "rgba(180,195,215,0.12)");
+      grad.addColorStop(Math.max(0.05, Math.min(0.95, (focusX - px + 28) / pw)), b.hex + "CC");
+      grad.addColorStop(1, "rgba(180,195,215,0.12)");
+      ctx.fillStyle = grad;
+      ctx.fillRect(px + 6, py + 12, pw - 12, ph - 24);
+      ctx.strokeStyle = "#FFFFFF88";
+      ctx.strokeRect(focusX, py + 10, 56, ph - 20);
+    } else if (idx === 1) {
+      // 全清晰台阶显微图
+      ctx.fillStyle = "#273244";
+      ctx.fillRect(px, py, pw, ph);
+      ctx.fillStyle = "#4B596E";
+      ctx.fillRect(px + 8, py + 10, pw * 0.45, ph - 20);
+      ctx.fillStyle = "#7D8DA6";
+      ctx.fillRect(px + 8 + pw * 0.45, py + 10, pw * 0.45, ph - 20);
+      ctx.strokeStyle = "#CBD5E1";
+      ctx.beginPath();
+      for (let gx = px + 14; gx < px + pw - 10; gx += 16) {
+        ctx.moveTo(gx, py + 14); ctx.lineTo(gx, py + ph - 14);
+      }
+      ctx.stroke();
+    } else if (idx === 2) {
+      // 伪彩深度热力图
+      const g2 = ctx.createLinearGradient(px, py, px + pw, py);
+      g2.addColorStop(0.0, "#1D4ED8"); g2.addColorStop(0.45, "#0D9488");
+      g2.addColorStop(0.50, "#F59E0B"); g2.addColorStop(1.0, "#DC2626");
+      ctx.fillStyle = g2;
+      ctx.fillRect(px + 6, py + 10, pw - 12, ph - 20);
+    } else {
+      // 3D 台阶剖面曲线
+      ctx.strokeStyle = "#38BDF8";
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.moveTo(px + 10, py + ph - 16);
+      ctx.lineTo(px + pw * 0.44, py + ph - 16);
+      ctx.lineTo(px + pw * 0.50, py + 18);
+      ctx.lineTo(px + pw - 10, py + 18);
+      ctx.stroke();
+      ctx.fillStyle = "#94A3B8";
+      ctx.font = "11px monospace";
+      ctx.fillText("ΔZ = 79.8 µm (±1.8 µm)", px + 14, py + ph - 28);
+    }
+
+    ctx.fillStyle = "#94A3B8";
+    ctx.font = "bold 11px monospace";
+    ctx.fillText(bx.title, bx.x + 8, bx.y + 16);
+  });
+
+  // 底部 7 通道光谱进度条
+  const barY = 312, barW = (W - 20 - 6 * 4) / 7;
+  BANDS.forEach((bd, i) => {
+    const x = 10 + i * (barW + 4);
+    ctx.fillStyle = i === bandIdx ? bd.hex : "#1E293B";
+    ctx.fillRect(x, barY, barW, 14);
+    ctx.fillStyle = i === bandIdx ? "#FFFFFF" : "#64748B";
+    ctx.font = "bold 10px monospace";
+    ctx.fillText(`${bd.nm}`, x + 18, barY + 11);
+  });
+}
+
+// =========================================================================
+// 4. WebGL 1.0 渲染引擎（实体着色彩 + 10" 触控屏实时纹理着色器 + 地面网格）
+// =========================================================================
+const canvas = document.getElementById("glCanvas");
+const gl = canvas.getContext("webgl", { antialias: true, alpha: false });
+
+const VS = `
+attribute vec3 aPos;
+attribute vec3 aNrm;
+uniform mat4 uProj, uView;
+uniform vec3 uOffset;
+varying vec3 vWorldPos, vNrm;
+void main() {
+  vec3 wp = aPos + uOffset;
+  vWorldPos = wp; vNrm = aNrm;
+  gl_Position = uProj * uView * vec4(wp, 1.0);
+}`;
+const FS = `
+precision mediump float;
+varying vec3 vWorldPos, vNrm;
+uniform vec3 uColor, uEye;
+uniform float uAlpha, uMetal, uEmissive, uHighlight, uLightTheme;
+void main() {
+  vec3 N = normalize(vNrm);
+  vec3 V = normalize(uEye - vWorldPos);
+  vec3 L1 = normalize(vec3(0.55, 0.82, 0.65));
+  vec3 L2 = normalize(vec3(-0.70, 0.40, -0.55));
+  vec3 L3 = normalize(vec3(0.10, -0.45, -0.80));
+  float d1 = max(dot(N, L1), 0.0);
+  float d2 = max(dot(N, L2), 0.0) * 0.45;
+  float d3 = max(dot(N, L3), 0.0) * 0.28;
+  vec3 H1 = normalize(L1 + V);
+  float spec = pow(max(dot(N, H1), 0.0), mix(18.0, 64.0, uMetal)) * mix(0.16, 0.72, uMetal);
+  float amb = mix(0.26, 0.34, uLightTheme);
+  vec3 base = uColor * (amb + d1 * 0.74 + d2 + d3) + vec3(spec);
+  if (uEmissive > 0.01) base = mix(base, uColor * 1.35 + vec3(0.10), uEmissive);
+  if (uHighlight > 0.5) base = mix(base, vec3(0.25, 0.65, 1.0), 0.32);
+  gl_FragColor = vec4(base, uAlpha);
+}`;
+
+const SCR_VS = `
+attribute vec3 aPos;
+attribute vec2 aUv;
+uniform mat4 uProj, uView;
+uniform vec3 uOffset;
+varying vec2 vUv;
+void main() {
+  vUv = aUv;
+  gl_Position = uProj * uView * vec4(aPos + uOffset, 1.0);
+}`;
+const SCR_FS = `
+precision mediump float;
+varying vec2 vUv;
+uniform sampler2D uTex;
+uniform float uAlpha;
+void main() {
+  vec4 c = texture2D(uTex, vUv);
+  gl_FragColor = vec4(c.rgb, uAlpha);
+}`;
+
+const GRID_VS = `attribute vec3 aPos; uniform mat4 uProj, uView; void main(){ gl_Position = uProj * uView * vec4(aPos, 1.0); }`;
+const GRID_FS = `precision mediump float; uniform vec4 uColor; void main(){ gl_FragColor = uColor; }`;
+
+function compileProg(vsSrc, fsSrc) {
+  const mk = (t, s) => {
+    const sh = gl.createShader(t);
+    gl.shaderSource(sh, s); gl.compileShader(sh);
+    if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(sh));
+    return sh;
+  };
+  const p = gl.createProgram();
+  gl.attachShader(p, mk(gl.VERTEX_SHADER, vsSrc));
+  gl.attachShader(p, mk(gl.FRAGMENT_SHADER, fsSrc));
+  gl.linkProgram(p);
+  return p;
+}
+
+const prog = compileProg(VS, FS);
+const scrProg = compileProg(SCR_VS, SCR_FS);
+const gridProg = compileProg(GRID_VS, GRID_FS);
+
+// 构造 10" 集成屏幕玻璃发光贴图四顶点（微突于黑玻璃表面 0.6 mm，完美匹配 15° 倾角）
+const mX = 104.5, padB = 8, hVis = 132;
+const syB = SCR_Y0 + padB * ST15 - 0.6 * CT15;
+const szB = SCR_Z0 + padB * CT15 + 0.6 * ST15;
+const syT = syB + hVis * ST15;
+const szT = szB + hVis * CT15;
+// CAD -> WebGL(x, z-232, -y+25)
+const scrQuadPos = new Float32Array([
+  -mX, szB - 232, -syB + 25,
+   mX, szB - 232, -syB + 25,
+   mX, szT - 232, -syT + 25,
+  -mX, szB - 232, -syB + 25,
+   mX, szT - 232, -syT + 25,
+  -mX, szT - 232, -syT + 25,
+]);
+const scrQuadUv = new Float32Array([0,1, 1,1, 1,0, 0,1, 1,0, 0,0]);
+const scrPosBuf = gl.createBuffer();
+gl.bindBuffer(gl.ARRAY_BUFFER, scrPosBuf);
+gl.bufferData(gl.ARRAY_BUFFER, scrQuadPos, gl.STATIC_DRAW);
+const scrUvBuf = gl.createBuffer();
+gl.bindBuffer(gl.ARRAY_BUFFER, scrUvBuf);
+gl.bufferData(gl.ARRAY_BUFFER, scrQuadUv, gl.STATIC_DRAW);
+
+const scrTex = gl.createTexture();
+gl.bindTexture(gl.TEXTURE_2D, scrTex);
+gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+
+function uploadScreenTex(bandIdx, doorOpened) {
+  drawScreenUI(bandIdx, doorOpened);
+  gl.bindTexture(gl.TEXTURE_2D, scrTex);
+  gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, uiCanvas);
+}
+
+// 地面毫米网格 (wy = -232.5)
+const gridLines = [];
+for (let k = -320; k <= 320; k += 40) {
+  gridLines.push(k, -232.5, -320, k, -232.5, 320, -320, -232.5, k, 320, -232.5, k);
+}
+const gridBuf = gl.createBuffer();
+gl.bindBuffer(gl.ARRAY_BUFFER, gridBuf);
+gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(gridLines), gl.STATIC_DRAW);
+
+const parts = createSceneParts();
+for (const p of parts) {
+  p.posBuf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, p.posBuf);
+  gl.bufferData(gl.ARRAY_BUFFER, p.pos, gl.STATIC_DRAW);
+  p.nrmBuf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, p.nrmBuf);
+  gl.bufferData(gl.ARRAY_BUFFER, p.nrm, gl.STATIC_DRAW);
+}
+
+function mat4Persp(fovy, aspect, near, far) {
+  const f = 1 / Math.tan(fovy / 2), nf = 1 / (near - far);
+  return new Float32Array([f/aspect,0,0,0, 0,f,0,0, 0,0,(far+near)*nf,-1, 0,0,2*far*near*nf,0]);
+}
+function mat4LookAt(eye, tgt, up) {
+  let zx = eye[0]-tgt[0], zy = eye[1]-tgt[1], zz = eye[2]-tgt[2];
+  let zl = Math.hypot(zx,zy,zz)||1; zx/=zl; zy/=zl; zz/=zl;
+  let xx = up[1]*zz - up[2]*zy, xy = up[2]*zx - up[0]*zz, xz = up[0]*zy - up[1]*zx;
+  let xl = Math.hypot(xx,xy,xz)||1; xx/=xl; xy/=xl; xz/=xl;
+  let yx = zy*xz - zz*xy, yy = zz*xx - zx*xz, yz = zx*xy - zy*xx;
+  return new Float32Array([
+    xx,yx,zx,0, xy,yy,zy,0, xz,yz,zz,0,
+    -(xx*eye[0]+xy*eye[1]+xz*eye[2]),
+    -(yx*eye[0]+yy*eye[1]+yz*eye[2]),
+    -(zx*eye[0]+zy*eye[1]+zz*eye[2]), 1
+  ]);
+}
+
+// =========================================================================
+// 5. 相机、交互与 UI 联动
+// =========================================================================
+const cam = {
+  yaw: 0.56, pitch: 0.26, dist: 800, panX: 0, panY: 0,
+  tYaw: 0.56, tPitch: 0.26, tDist: 800, tPanX: 0, tPanY: 0
+};
+const state = {
+  explode: 0, door: 0, hood: 0, rear: 0,
+  xray: false, cycle: true, autoRot: false,
+  bandIdx: 3, lastBandSwitch: performance.now(),
+  selectedId: null, lastTexKey: ""
+};
+const VIEWS = {
+  iso:   { yaw: 0.56, pitch: 0.26, dist: 800, panX: 0, panY: 0 },
+  front: { yaw: 0.00, pitch: 0.14, dist: 740, panX: 0, panY: 15 },
+  right: { yaw: 1.54, pitch: 0.12, dist: 780, panX: 0, panY: 0 },
+  rear:  { yaw: 2.84, pitch: 0.22, dist: 780, panX: 0, panY: -15 },
+  top:   { yaw: 0.00, pitch: 1.44, dist: 820, panX: 0, panY: 0 },
+};
+
+function setView(key) {
+  const v = VIEWS[key];
+  Object.assign(cam, { tYaw: v.yaw, tPitch: v.pitch, tDist: v.dist, tPanX: v.panX, tPanY: v.panY });
+  document.querySelectorAll(".view-btn").forEach(b => {
+    const active = b.dataset.view === key;
+    b.className = "view-btn pill-btn px-2.5 py-1 rounded-md border border-[var(--border)] " +
+      (active ? "bg-[var(--primary)] text-[var(--primary-foreground)] font-medium"
+              : "bg-[var(--content)] text-[var(--foreground)] hover:bg-[var(--secondary)]");
+  });
+}
+document.querySelectorAll(".view-btn").forEach(b => b.addEventListener("click", () => setView(b.dataset.view)));
+
+let dragMode = null, lastX = 0, lastY = 0;
+canvas.addEventListener("pointerdown", e => {
+  canvas.setPointerCapture(e.pointerId);
+  dragMode = (e.button === 2 || e.shiftKey) ? "pan" : "rot";
+  lastX = e.clientX; lastY = e.clientY;
+});
+canvas.addEventListener("pointermove", e => {
+  if (!dragMode) return;
+  const dx = e.clientX - lastX, dy = e.clientY - lastY;
+  lastX = e.clientX; lastY = e.clientY;
+  if (dragMode === "rot") {
+    cam.tYaw -= dx * 0.0075;
+    cam.tPitch = Math.max(-1.25, Math.min(1.48, cam.tPitch + dy * 0.0065));
+  } else {
+    cam.tPanX -= dx * 0.8; cam.tPanY += dy * 0.8;
+  }
+});
+canvas.addEventListener("pointerup", () => dragMode = null);
+canvas.addEventListener("contextmenu", e => e.preventDefault());
+canvas.addEventListener("wheel", e => {
+  e.preventDefault();
+  cam.tDist = Math.max(300, Math.min(1500, cam.tDist * (1 + e.deltaY * 0.001)));
+}, { passive: false });
+canvas.addEventListener("dblclick", () => setView("iso"));
+
+const slExplode = document.getElementById("slExplode");
+const slDoor = document.getElementById("slDoor");
+const slHood = document.getElementById("slHood");
+const slRear = document.getElementById("slRear");
+const valExplode = document.getElementById("valExplode");
+const valDoor = document.getElementById("valDoor");
+const valHood = document.getElementById("valHood");
+const valRear = document.getElementById("valRear");
+const doorReadout = document.getElementById("doorReadout");
+
+function syncSliders() {
+  state.explode = slExplode.value / 100;
+  state.door = slDoor.value / 100;
+  state.hood = slHood.value / 100;
+  state.rear = slRear.value / 100;
+  valExplode.textContent = `${slExplode.value}%`;
+  valDoor.textContent = state.door > 0.08 ? `开启 ${slDoor.value}% (换样灯亮)` : "闭合";
+  valHood.textContent = state.hood > 0.08 ? `移开 ${slHood.value}%` : "闭合";
+  valRear.textContent = state.rear > 0.08 ? `打开 ${slRear.value}%` : "闭合";
+  const doorOpen = state.door > 0.08 || state.explode > 0.15;
+  doorReadout.textContent = doorOpen
+    ? "暗室门：已打开 · 门控换样灯 ON（看清 1.9mm 间隙）"
+    : "暗室门：闭合遮光 · 门控换样灯 OFF（0 杂散光）";
+}
+[slExplode, slDoor, slHood, slRear].forEach(el => el.addEventListener("input", syncSliders));
+
+document.getElementById("chkXray").addEventListener("change", e => state.xray = e.target.checked);
+document.getElementById("chkCycle").addEventListener("change", e => state.cycle = e.target.checked);
+document.getElementById("chkAutoRot").addEventListener("change", e => state.autoRot = e.target.checked);
+
+function applyPreset(ex, dr, hd, rr, viewKey, xray = false) {
+  slExplode.value = ex; slDoor.value = dr; slHood.value = hd; slRear.value = rr;
+  document.getElementById("chkXray").checked = xray; state.xray = xray;
+  syncSliders();
+  if (viewKey) setView(viewKey);
+}
+document.getElementById("presetClosed").addEventListener("click", () => applyPreset(0, 0, 0, 0, "iso", false));
+document.getElementById("presetDemo").addEventListener("click", () => applyPreset(0, 100, 100, 0, "iso", false));
+document.getElementById("presetMac").addEventListener("click", () => applyPreset(0, 0, 0, 100, "rear", false));
+document.getElementById("presetExplode").addEventListener("click", () => applyPreset(100, 40, 0, 40, "iso", false));
+
+const bandBtns = document.getElementById("bandBtns");
+function updateBandUI() {
+  const b = BANDS[state.bandIdx];
+  document.getElementById("chReadout").textContent = `CH${b.ch} · ${b.nm} nm`;
+  document.getElementById("depthReadout").textContent = `内光路焦段：${b.depth} · Z-LOCKED`;
+  document.getElementById("bandRangeTxt").textContent = b.range;
+  bandBtns.querySelectorAll("button").forEach((btn, i) => {
+    btn.style.outline = i === state.bandIdx ? `2px solid var(--foreground)` : "none";
+    btn.style.opacity = i === state.bandIdx ? "1" : "0.72";
+  });
+}
+BANDS.forEach((b, i) => {
+  const btn = document.createElement("button");
+  btn.className = "pill-btn rounded py-1 text-xs font-mono font-semibold text-white";
+  btn.style.background = b.hex;
+  btn.textContent = `C${b.ch}`;
+  btn.title = `CH${b.ch} ${b.nm}nm (${b.range})`;
+  btn.addEventListener("click", () => {
+    state.bandIdx = i; state.cycle = false;
+    document.getElementById("chkCycle").checked = false;
+    updateBandUI();
+  });
+  bandBtns.appendChild(btn);
+});
+updateBandUI();
+
+const partList = document.getElementById("partList");
+const partNote = document.getElementById("partNote");
+function renderPartList() {
+  partList.innerHTML = "";
+  const ordered = parts.filter(p => ["enclosure","door","ui","elec","optics","frame"].includes(p.group));
+  ordered.forEach(p => {
+    const row = document.createElement("div");
+    row.className = "flex items-center justify-between gap-2 px-2 py-1 rounded border cursor-pointer " +
+      (state.selectedId === p.id ? "border-[var(--primary)] bg-[var(--secondary)]" : "border-transparent hover:bg-[var(--content)]");
+    const left = document.createElement("div");
+    left.className = "flex items-center gap-1.5 min-w-0 flex-1";
+    const sw = document.createElement("span");
+    sw.className = "w-2.5 h-2.5 rounded-sm shrink-0 border border-black/20";
+    sw.style.background = p.color;
+    const nm = document.createElement("span");
+    nm.className = "truncate " + (p.visible ? "" : "line-through text-[var(--muted-foreground)]");
+    nm.textContent = p.name;
+    left.append(sw, nm);
+    left.addEventListener("click", () => {
+      state.selectedId = (state.selectedId === p.id) ? null : p.id;
+      parts.forEach(x => x.highlight = x.id === state.selectedId);
+      partNote.innerHTML = state.selectedId
+        ? `<div class="font-semibold text-[var(--foreground)]">${p.name}</div>
+           <div class="font-mono mt-0.5">尺寸：${p.dim[0]} × ${p.dim[1]} × ${p.dim[2]} mm${p.stl ? " · STL: " + p.stl : ""}</div>
+           <div class="mt-0.5">${p.note}</div>`
+        : "点击任意零件查看精确毫米尺寸、对应 STL 文件名与 V2 紧凑结构说明。";
+      renderPartList();
+    });
+    const eye = document.createElement("button");
+    eye.className = "px-1.5 py-0.5 rounded text-xs border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]";
+    eye.textContent = p.visible ? "显" : "隐";
+    eye.addEventListener("click", e => {
+      e.stopPropagation(); p.visible = !p.visible; renderPartList();
+    });
+    row.append(left, eye);
+    partList.appendChild(row);
+  });
+}
+document.getElementById("btnShowAll").addEventListener("click", () => {
+  parts.forEach(p => { p.visible = true; p.highlight = false; });
+  state.selectedId = null; renderPartList();
+});
+renderPartList();
+
+function isLightTheme() { return document.documentElement.classList.contains("light"); }
+window.addEventListener("themechange", () => {});
+
+function resize() {
+  const wrap = document.getElementById("canvasWrap");
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const w = Math.max(300, wrap.clientWidth), h = Math.max(400, wrap.clientHeight);
+  if (canvas.width !== Math.floor(w * dpr) || canvas.height !== Math.floor(h * dpr)) {
+    canvas.width = Math.floor(w * dpr); canvas.height = Math.floor(h * dpr);
+  }
+}
+window.addEventListener("resize", resize);
+
+// =========================================================================
+// 6. 主渲染循环
+// =========================================================================
+const locPos = gl.getAttribLocation(prog, "aPos"), locNrm = gl.getAttribLocation(prog, "aNrm");
+const uProj = gl.getUniformLocation(prog, "uProj"), uView = gl.getUniformLocation(prog, "uView");
+const uOffset = gl.getUniformLocation(prog, "uOffset"), uColor = gl.getUniformLocation(prog, "uColor");
+const uEye = gl.getUniformLocation(prog, "uEye"), uAlpha = gl.getUniformLocation(prog, "uAlpha");
+const uMetal = gl.getUniformLocation(prog, "uMetal"), uEmissive = gl.getUniformLocation(prog, "uEmissive");
+const uHighlight = gl.getUniformLocation(prog, "uHighlight"), uLightTheme = gl.getUniformLocation(prog, "uLightTheme");
+
+const sLocPos = gl.getAttribLocation(scrProg, "aPos"), sLocUv = gl.getAttribLocation(scrProg, "aUv");
+const sProj = gl.getUniformLocation(scrProg, "uProj"), sView = gl.getUniformLocation(scrProg, "uView");
+const sOffset = gl.getUniformLocation(scrProg, "uOffset"), sAlpha = gl.getUniformLocation(scrProg, "uAlpha");
+
+const gLocPos = gl.getAttribLocation(gridProg, "aPos");
+const gProj = gl.getUniformLocation(gridProg, "uProj"), gView = gl.getUniformLocation(gridProg, "uView");
+const gColor = gl.getUniformLocation(gridProg, "uColor");
+
+function draw(now) {
+  resize();
+  if (state.autoRot && !dragMode) cam.tYaw += 0.0045;
+  if (state.cycle && now - state.lastBandSwitch > 820) {
+    state.bandIdx = (state.bandIdx + 1) % BANDS.length;
+    state.lastBandSwitch = now;
+    updateBandUI();
+  }
+
+  cam.yaw += (cam.tYaw - cam.yaw) * 0.14;
+  cam.pitch += (cam.tPitch - cam.pitch) * 0.14;
+  cam.dist += (cam.tDist - cam.dist) * 0.14;
+  cam.panX += (cam.tPanX - cam.panX) * 0.14;
+  cam.panY += (cam.tPanY - cam.panY) * 0.14;
+
+  const doorOpened = state.door > 0.08 || state.explode > 0.15;
+  const texKey = `${state.bandIdx}_${doorOpened ? 1 : 0}`;
+  if (texKey !== state.lastTexKey) {
+    uploadScreenTex(state.bandIdx, doorOpened);
+    state.lastTexKey = texKey;
+  }
+
+  const light = isLightTheme();
+  gl.viewport(0, 0, canvas.width, canvas.height);
+  if (light) gl.clearColor(0.955, 0.965, 0.98, 1.0);
+  else gl.clearColor(0.085, 0.10, 0.13, 1.0);
+  gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+  gl.enable(gl.DEPTH_TEST);
+  gl.enable(gl.BLEND);
+  gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+
+  const proj = mat4Persp(0.68, canvas.width / canvas.height, 10, 4200);
+  const cp = Math.cos(cam.pitch), sp = Math.sin(cam.pitch);
+  const sy = Math.sin(cam.yaw), cy = Math.cos(cam.yaw);
+  const tgt = [cam.panX, cam.panY, 0];
+  const eye = [tgt[0] + cam.dist * cp * sy, tgt[1] + cam.dist * sp, tgt[2] + cam.dist * cp * cy];
+  const view = mat4LookAt(eye, tgt, [0, 1, 0]);
+
+  // 地面毫米网格
+  gl.useProgram(gridProg);
+  gl.uniformMatrix4fv(gProj, false, proj);
+  gl.uniformMatrix4fv(gView, false, view);
+  gl.uniform4f(gColor, light ? 0.65 : 0.30, light ? 0.70 : 0.35, light ? 0.78 : 0.44, 0.36);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gridBuf);
+  gl.enableVertexAttribArray(gLocPos);
+  gl.vertexAttribPointer(gLocPos, 3, gl.FLOAT, false, 0, 0);
+  gl.drawArrays(gl.LINES, 0, gridLines.length / 3);
+
+  const band = BANDS[state.bandIdx];
+  const opaqueList = [], transList = [];
+  for (const p of parts) {
+    if (!p.visible) continue;
+    let alpha = p.alpha;
+    if (state.xray && (p.group === "enclosure" || p.group === "door")) alpha = 0.20;
+    const item = { p, alpha };
+    if (alpha < 0.99) transList.push(item); else opaqueList.push(item);
+  }
+
+  gl.useProgram(prog);
+  gl.uniformMatrix4fv(uProj, false, proj);
+  gl.uniformMatrix4fv(uView, false, view);
+  gl.uniform3fv(uEye, eye);
+  gl.uniform1f(uLightTheme, light ? 1.0 : 0.0);
+  gl.enableVertexAttribArray(locPos);
+  gl.enableVertexAttribArray(locNrm);
+
+  const drawPass = (arr, depthMask) => {
+    gl.depthMask(depthMask);
+    for (const { p, alpha } of arr) {
+      let ox = p.explode[0] * state.explode;
+      let oy = p.explode[1] * state.explode;
+      let oz = p.explode[2] * state.explode;
+      if (p.role === "door") { oz += state.door * 100; oy += state.door * 44; }
+      else if (p.role === "front_hood") { oz += state.hood * 150; }
+      else if (p.role === "rear_cover") { oz -= state.rear * 135; }
+
+      let col = p.rgb, emis = 0.0;
+      if (p.role === "fx") { col = band.rgb; emis = 0.88; }
+      else if (p.role === "assist") {
+        col = doorOpened ? [1.0, 0.95, 0.78] : [0.22, 0.24, 0.28];
+        emis = doorOpened ? 0.92 : 0.0;
+      }
+      gl.uniform3f(uOffset, ox, oy, oz);
+      gl.uniform3fv(uColor, col);
+      gl.uniform1f(uAlpha, alpha);
+      gl.uniform1f(uMetal, p.metal);
+      gl.uniform1f(uEmissive, emis);
+      gl.uniform1f(uHighlight, p.highlight ? 1.0 : 0.0);
+      gl.bindBuffer(gl.ARRAY_BUFFER, p.posBuf);
+      gl.vertexAttribPointer(locPos, 3, gl.FLOAT, false, 0, 0);
+      gl.bindBuffer(gl.ARRAY_BUFFER, p.nrmBuf);
+      gl.vertexAttribPointer(locNrm, 3, gl.FLOAT, false, 0, 0);
+      gl.drawArrays(gl.TRIANGLES, 0, p.count);
+    }
+  };
+
+  drawPass(opaqueList, true);
+
+  // 绘制 10" 集成触控屏实时软件界面玻璃纹理
+  const scrPart = parts.find(p => p.id === "touch_screen");
+  if (scrPart && scrPart.visible) {
+    const soz = scrPart.explode[2] * state.explode + state.hood * 150;
+    gl.useProgram(scrProg);
+    gl.uniformMatrix4fv(sProj, false, proj);
+    gl.uniformMatrix4fv(sView, false, view);
+    gl.uniform3f(sOffset, 0, 0, soz);
+    gl.uniform1f(sAlpha, state.xray ? 0.45 : 1.0);
+    gl.activeTexture(gl.TEXTURE0);
+    gl.bindTexture(gl.TEXTURE_2D, scrTex);
+    gl.bindBuffer(gl.ARRAY_BUFFER, scrPosBuf);
+    gl.enableVertexAttribArray(sLocPos);
+    gl.vertexAttribPointer(sLocPos, 3, gl.FLOAT, false, 0, 0);
+    gl.bindBuffer(gl.ARRAY_BUFFER, scrUvBuf);
+    gl.enableVertexAttribArray(sLocUv);
+    gl.vertexAttribPointer(sLocUv, 2, gl.FLOAT, false, 0, 0);
+    gl.drawArrays(gl.TRIANGLES, 0, 6);
+  }
+
+  gl.useProgram(prog);
+  drawPass(transList, false);
+  gl.depthMask(true);
+
+  requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+</script>
+</body>
+</html>

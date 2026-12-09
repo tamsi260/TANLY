@@ -1,0 +1,33 @@
+RULE {"ruleState": "DEFAULT", "ruleContext": {"unit": "mm", "track": {"isOpen": true, "content": [{"layerId": 1, "stroDef": 0.254, "stroMax": 2.54, "stroMin": 0.127}]}}}
+RULE {"ruleState": "NORMAL", "ruleContext": {"unit": "mm", "track": {"isOpen": true, "content": [{"layerId": 1, "stroDef": 0.254, "stroMax": 2.54, "stroMin": 0.203}]}}}
+LAYER {"layerId": 1, "layerType": "TOP", "layerName": "Top Layer", "use": true, "show": true, "locked": false, "activeColor": "#ff0000", "activateTransparency": 1, "inactiveColor": "#7f0000", "inactiveTrans
+LAYER {"layerId": 2, "layerType": "BOTTOM", "layerName": "Bottom Layer", "use": true, "show": true, "locked": false, "activeColor": "#0000ff", "activateTransparency": 1, "inactiveColor": "#00007f", "inactiv
+LAYER {"layerId": 3, "layerType": "TOP_SILK", "layerName": "Top Silkscreen Layer", "use": true, "show": true, "locked": false, "activeColor": "#ffcc00", "activateTransparency": 1, "inactiveColor": "#7f6600"
+LAYER {"layerId": 11, "layerType": "OUTLINE", "layerName": "Board Outline Layer", "use": true, "show": true, "locked": false, "activeColor": "#ff00ff", "activateTransparency": 1, "inactiveColor": "#7f007f",
+LAYER {"layerId": 12, "layerType": "MULTI", "layerName": "Multi-Layer", "use": true, "show": true, "locked": false, "activeColor": "#c0c0c0", "activateTransparency": 1, "inactiveColor": "#606060", "inactive
+LAYER {"layerId": 13, "layerType": "DOCUMENT", "layerName": "Document Layer", "use": true, "show": true, "locked": false, "activeColor": "#ffffff", "activateTransparency": 1, "inactiveColor": "#7f7f7f", "in
+PHYS {"material": null, "thickness": 0, "permittivity": null, "lossTangent": null, "isKeepIsland": true, "zIndex": 1}
+PHYS {"material": null, "thickness": 0, "permittivity": null, "lossTangent": null, "isKeepIsland": true, "zIndex": 2}
+PHYS {"material": "", "thickness": 0.394, "permittivity": 3.3, "lossTangent": 0.02, "isKeepIsland": true, "zIndex": 3}
+PHYS {"material": null, "thickness": 1.379, "permittivity": null, "lossTangent": null, "isKeepIsland": true, "zIndex": 1000}
+PHYS {"material": "FR4", "thickness": 59.449, "permittivity": 4.5, "lossTangent": 0, "isKeepIsland": true, "zIndex": 1001}
+PHYS {"material": null, "thickness": 1.378, "permittivity": null, "lossTangent": null, "isKeepIsland": true, "zIndex": 9000}
+PHYS {"material": "", "thickness": 0.394, "permittivity": 3.3, "lossTangent": 0.02, "isKeepIsland": true, "zIndex": 10000}
+PHYS {"material": null, "thickness": 0, "permittivity": null, "lossTangent": null, "isKeepIsland": true, "zIndex": 10001}
+PHYS {"material": null, "thickness": 0, "permittivity": null, "lossTangent": null, "isKeepIsland": true, "zIndex": 10002}
+RULE {"ruleState": "DEFAULT", "ruleContext": {"unit": "mm", "isForAll": "ALL", "safeSpacing": [{"layerId": 1, "isOpen": true, "content": [[4.0157], [5.9843, 5.9843], [5.9843, 5.9843, 5.9843], [5.9843, 5.9843, 5.9843, 5.9843], [5.9843, 5.9843, 5.9843, 5.9843, 5.9843
+RULE {"ruleState": "NORMAL", "ruleContext": {"unit": "mm", "isForAll": "ALL", "safeSpacing": [{"layerId": 1, "isOpen": true, "content": [[7.9921], [5.9843, 5.9843], [5.9843, 5.9843, 5.9843], [5.9843, 5.9843, 5.9843, 5.9843], [5.9843, 5.9843, 5.9843, 5.9843, 5.9843]
+RULE {"ruleState": "DEFAULT", "ruleContext": {"unit": "mm", "deviceClearance": 0, "thru2SmdClearance": 0, "holeClearance": 11.811}}
+RULE {"ruleState": "DEFAULT", "ruleContext": {"unit": "mm", "creepageDistance": 0, "ignoreLayer": true}}
+RULE {"ruleState": "DEFAULT", "ruleContext": {"unit": "mm", "track": {"isOpen": true, "content": [{"layerId": 1, "stroMin": 5, "stroDef": 10, "stroMax": 100}]}}}
+RULE {"ruleState": "NORMAL", "ruleContext": {"unit": "mm", "track": {"isOpen": true, "content": [{"layerId": 1, "stroMin": 7.9921, "stroDef": 10, "stroMax": 100}]}}}
+RULE {"ruleState": "DEFAULT", "ruleContext": {"unit": "mm", "netLenMin": 0, "netLenMax": 0}}
+RULE {"ruleState": "DEFAULT", "ruleContext": {"unit": "mm", "netLengthTolerance": 1000}}
+RULE {"ruleState": "DEFAULT", "ruleContext": {"unit": "mm", "stroWidth": {"isOpen": true, "content": [{"layerId": 1, "stroMin": 5, "stroMax": 100, "stroDef": 10}]}, "spacing": {"isOpen": true, "content": [{"layerId": 1, "spacMin": 6, "spacDef": 6}]}, "differPairLen
+RULE {"ruleState": "DEFAULT", "ruleContext": {"blinds": {"content": []}}}
+RULE {"ruleState": "DEFAULT", "ruleContext": {"unit": "mm", "minRadius": 9.8425, "defRadius": 12.0079, "maxRadius": 196.8504, "minInner": 5.9055, "defInner": 6.0039, "maxInner": 124.0157}}
+RULE {"ruleState": "DEFAULT", "ruleContext": {"unit": "mm", "mulPad": {"isOpen": true, "content": [{"layerId": 1, "connType": "DIVERGENCE", "spoSpac": 10, "spoWidth": 10, "spoAng": 90}]}}}
+RULE {"ruleState": "DEFAULT", "ruleContext": {"unit": "mm", "sglPad": {"isOpen": true, "content": [{"layerId": 1, "connType": "DIVERGENCE", "spoSpac": 10, "spoWidth": 10, "spoAng": 90}]}, "mulPad": {"isOpen": true, "content": [{"layerId": 1, "connType": "DIVERGENCE
+RULE {"ruleState": "DEFAULT", "ruleContext": {"unit": "mm", "padTopExpan": 0, "padBotExpan": 0, "testPointTopExpan": -1000, "testPointBotExpan": -1000}}
+RULE {"ruleState": "DEFAULT", "ruleContext": {"unit": "mm", "padTopExpan": 2, "padBotExpan": 2, "viaTopExpan": -1000, "viaBotExpan": -1000, "testPointTopExpan": 2, "testPointBotExpan": 2}}
+RULE {"ruleState": "DEFAULT", "ruleContext": {"routingCorner": "L45", "isKeep": 1, "viaQuantity": "LESS", "routingEffectPriority": "COMPLETION_FIRST", "layers": [1, 2, 12], "ignoreNets": []}}

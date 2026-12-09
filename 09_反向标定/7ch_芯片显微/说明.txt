@@ -1,0 +1,7 @@
+﻿来源：原图/chip_50x_microscope.jpg
+像元：0.148 µm/px，视场：142.1 × 142.1 µm
+通道：459 nm / 478 nm / 500 nm / 524 nm / 551 nm / 584 nm / 626 nm
+形貌：RMS 2.2 µm，限幅 ±5.0 µm（真值见 depth_gt.png，编码 v/256-114.5）
+焦面表：459 nm@-6.0 µm / 478 nm@-4.0 µm / 500 nm@-2.0 µm / 524 nm@+0.0 µm / 551 nm@+2.0 µm / 584 nm@+4.0 µm / 626 nm@+6.0 µm
+7 张图可直接拖进「七色超景深3D重建.exe」，或用:
+  python reconstruct_7ch_v2.py --input-dir 本目录 --output-dir 输出 --curve-csv 本目录\zemax_axial_curve_测试.csv

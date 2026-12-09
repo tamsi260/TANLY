@@ -1,0 +1,10 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "Chongqing University - Challenge Cup V3 Team",
+  "description": {
+    "": "Builds parametric V2.1 Compact Integrated-Screen Enclosure (252x367x463 mm) with UserParameters and component timeline. Save as .f3d directly."
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

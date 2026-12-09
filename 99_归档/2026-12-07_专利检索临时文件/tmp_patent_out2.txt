@@ -1,0 +1,65 @@
+[K] "匀光棒" "固定" "弹性"  total=93
+   CN107589548B | 2019-12-24 | 青岛海信电器股份有限公司 | 一种<b>匀光棒</b>调节装置和投影机
+   CN205404930U | 2016-07-27 | 海信集团有限公司 | 匀光调节装置
+   CN112764297B | 2022-04-22 | 深圳市火乐科技发展有限公司 | 动态扩散片组件及控制方法、激光消散斑装置、投影仪
+   CN114879437B | 2023-07-25 | 深圳市火乐科技发展有限公司 | 匀光装置、投影光机及投影设备
+   CN111025834A | 2020-04-17 | 中国华录集团有限公司 | 一种rgb三色半导体激光投影显示偏振分光系统
+   CN111427226B | 2023-01-31 | 青岛海信激光显示股份有限公司 | 一种<b>匀光棒固定</b>调节结构及投影机
+   WO2021135957A1 | 2021-07-08 | 深圳光峰科技股份有限公司 | 方棒<b>固定</b>组件及光学设备
+   CN214704189U | 2021-11-12 | 金华飞光科技有限公司 | 实心<b>匀光棒固定</b>装置及匀光装置
+[L] "照明支管"  total=2
+   CN220742554U | 2024-04-09 | 内蒙古电力(集团)有限责任公司包头供电分公司 | 一种变电站多功能操作票夹
+   CN215375138U | 2021-12-31 | 中铁建电气化局集团运营管理有限公司 | 一种干式变压器高低压线圈间清扫裂损检测工具
+[M] "同轴照明" "镜筒" "光源"  total=141
+   CN106920762B | 2020-03-10 | 捷进科技有限公司 | 半导体制造装置、半导体器件的制造方法及芯片贴装机
+   CN104028899B | 2015-07-22 | 三星钻石工业股份有限公司 | 雷射加工方法、被加工物的分割方法及雷射加工装置
+   CN102233484B | 2014-08-13 | 三星钻石工业股份有限公司 | 被加工物的加工方法、分割方法及雷射加工装置
+   CN101274392B | 2011-04-06 | 三星钻石工业株式会社 | 激光加工装置、定位装置、观察装置及观察方法
+   CN105899992B | 2019-11-08 | 迈克罗斯肯科技公司 | 用于标本的三维分析的方法和系统
+   CN114093789B | 2025-08-08 | 捷进科技有限公司 | 芯片贴装装置以及半导体器件的制造方法
+   CN115644795B | 2024-04-09 | 图湃(北京)医疗科技有限公司 | 手术显微镜系统及手术显微镜
+   CN108573901B | 2022-03-29 | 捷进科技有限公司 | 裸芯片接合装置及半导体器件的制造方法
+[N] "匀光棒" "压紧" "LED"  total=13
+   CN108918413A | 2018-11-30 | 迪瑞医疗科技股份有限公司 | 一种多波长凝血测试装置
+   CN224720286U | 2026-09-04 | 深圳市绎立锐光科技开发有限公司 | 一种<b>匀光棒</b>固定装置及光学设备
+[O] "同轴照明器"  total=153
+   CN107636502B | 2021-08-10 | 瑞尔D斯帕克有限责任公司 | 广角成像定向背光源
+   CN111256616B | 2024-08-20 | 阳宇春 | 计量级3d超景深显微系统及检测方法
+   CN101295355B | 2012-05-09 | 株式会社电装 | 面部图像获取装置
+   CN202109889U | 2012-01-11 | 青岛理工大学 | 推力球轴承润滑油膜测量仪
+   CN106062509B | 2019-03-08 | 联达科技设备私人有限公司 | 用于选择性地检验部件侧壁的装置和方法
+   CN104349751B | 2017-08-15 | 艾利克斯研发私人有限公司 | 反射<b>同轴照明器</b>
+   CN115266578A | 2022-11-01 | 株式会社基恩士 | 分析装置
+   CN115266683A | 2022-11-01 | 株式会社基恩士 | 激光诱导击穿分光器
+[P] "匀光棒" "顶丝"  total=8
+   CN116931384A | 2023-10-24 | 成都联江科技有限公司 | 一种镜头照明系统
+   CN119394888A | 2025-02-07 | 上海汉赞迪生命科技有限公司 | 一种细胞计数仪
+[Q] "散热压盖" "LED"  total=1
+   CN210750189U | 2020-06-16 | 浙江烁康机电科技有限公司 | 一种具有冷热敷功能的按摩棒
+[R] "聚四氟乙烯" "积分腔"  total=15
+   CN104487458B | 2017-09-12 | 卡勒拉公司 | 使用电石石灰的方法和系统
+   TWI497039B | 2015-08-21 | Otsuka Denshi Kk | 含有半球型積分球的光學測量裝置
+   CN104956208B | 2018-09-14 | 格兰森斯股份公司 | 光学采样设备以及使用该采样设备的方法
+   CN111867730B | 2022-06-17 | 格兰森斯股份公司 | 在<b>积分腔</b>内使用的样品容器和工具
+   CN121678603B | 2026-05-12 | 中国石油大学(华东) | 一种用于油气录井的抗温压振动甲烷碳同位素检测系统
+   CN118111916A | 2024-05-31 | 中国科学院大学 | 一种基于离轴<b>积分腔</b>光谱技术的碳排放在线监测系统
+   CN102175817B | 2012-10-17 | 中国科学院地理科学与资源研究所 | 水汽氢氧稳定同位素通量的模拟装置与用途
+   CN114235746A | 2022-03-25 | 哈尔滨工业大学 | 一种测量绝对反射率谱的装置及方法
+[S] "light pipe" hexagonal homogenizer microscope  total=104
+   DE102011003569B4 | 2013-03-21 | Leica Microsystems (Schweiz) Ag | Area light source for a transmitted light illumination device of a microscope
+   DE102011003568B4 | 2013-03-21 | Leica Microsystems (Schweiz) Ag | Area light source for a transmitted light illumination device of a microscope
+   US10231626B2 | 2019-03-19 | The Regents Of The University Of California | Imaging system and method for fluorescence guided surgery
+   CN107111046B | 2021-05-07 | 光学创新股份有限公司 | High radiation LED light engine
+   JP5908442B2 | 2016-04-26 | ジョンソン・アンド・ジョンソン・ビジョン・ケア・インコーポレイテッド | Apparatus for forming an ophthalmic lens precursor
+   JP6092181B2 | 2017-03-08 | ジョンソン・アンド・ジョンソン・ビジョン・ケア・インコーポレイテッドＪｏｈｎｓｏｎ ＆ Ｊｏｈｎｓｏｎ Ｖｉｓｉｏｎ Ｃａｒｅ， Ｉｎｃ． | Ophthalmic lens precursor device
+   JP6092176B2 | 2017-03-08 | ジョンソン・アンド・ジョンソン・ビジョン・ケア・インコーポレイテッド | Method for forming an ophthalmic lens
+   WO2019109071A1 | 2019-06-06 | Chroma Technology Corp. | System and method for preparing laser light for microscopy
+[T] "homogenizing rod" microscope illumination mount  total=39
+   CN115524344A | 2022-12-27 | 苏州天准科技股份有限公司 | Fine-focus-adjusting high-precision imaging optical detection system
+   KR101765974B1 | 2017-08-07 | 케이엘에이-텐코 코포레이션 | Ring light illuminator and beam shaper for ring light illuminator
+   CN116249475B | 2026-07-31 | 澳大利亚眼科研究中心有限公司 | Non-mydriatic hyperspectral ocular base camera
+   US9905005B2 | 2018-02-27 | Cellular Research, Inc. | Methods and systems for digitally counting features on arrays
+   AU2025200361B2 | 2026-01-15 | Avedro, Inc. | Photoactivation systems and methods for corneal cross-linking treatments
+   US12543952B2 | 2026-02-10 | The Regents Of The University Of California | Imaging system and method for fluorescence guided surgery
+   EP3234455B1 | 2023-08-23 | Cellomics, Inc | Optic homogenizer
+   US11650404B2 | 2023-05-16 | Roche Molecular Systems, Inc. | Device for thermocycling biological samples, monitoring instrument comprising &hellip;

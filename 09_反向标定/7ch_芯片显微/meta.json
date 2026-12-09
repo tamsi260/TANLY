@@ -1,0 +1,72 @@
+[
+  {
+    "channel": "CH1",
+    "wavelength_nm": 459,
+    "focus_um": -6.0,
+    "mean": 0.5295,
+    "defocus_range_um": [
+      1.0,
+      10.45
+    ]
+  },
+  {
+    "channel": "CH2",
+    "wavelength_nm": 478,
+    "focus_um": -4.0,
+    "mean": 0.5273,
+    "defocus_range_um": [
+      -1.0,
+      8.45
+    ]
+  },
+  {
+    "channel": "CH3",
+    "wavelength_nm": 500,
+    "focus_um": -2.0,
+    "mean": 0.5375,
+    "defocus_range_um": [
+      -3.0,
+      6.45
+    ]
+  },
+  {
+    "channel": "CH4",
+    "wavelength_nm": 524,
+    "focus_um": 0.0,
+    "mean": 0.5635,
+    "defocus_range_um": [
+      -5.0,
+      4.45
+    ]
+  },
+  {
+    "channel": "CH5",
+    "wavelength_nm": 551,
+    "focus_um": 2.0,
+    "mean": 0.5818,
+    "defocus_range_um": [
+      -7.0,
+      2.45
+    ]
+  },
+  {
+    "channel": "CH6",
+    "wavelength_nm": 584,
+    "focus_um": 4.0,
+    "mean": 0.5904,
+    "defocus_range_um": [
+      -9.0,
+      0.45
+    ]
+  },
+  {
+    "channel": "CH7",
+    "wavelength_nm": 626,
+    "focus_um": 6.0,
+    "mean": 0.5967,
+    "defocus_range_um": [
+      -11.0,
+      -1.55
+    ]
+  }
+]
