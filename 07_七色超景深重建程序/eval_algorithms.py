@@ -119,7 +119,7 @@ def run_legacy(raw, channels, cfgL):
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--root", default=r"E:\比赛\挑战杯\08_七色合成数据\output_7ch")
+    ap.add_argument("--root", default=str(Path(__file__).resolve().parent.parent / "05_数据集" / "七色合成与反向标定" / "output_7ch"))
     ap.add_argument("--n", type=int, default=8)
     ap.add_argument("--out", default="")
     args = ap.parse_args()

@@ -43,7 +43,7 @@ def render(img, h, w):
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--root", type=Path, default=Path(r"E:\比赛\挑战杯\08_七色合成数据\output_7ch"))
+    ap.add_argument("--root", type=Path, default=Path(__file__).resolve().parent.parent / "05_数据集" / "七色合成与反向标定" / "output_7ch")
     ap.add_argument("--n", type=int, default=3)
     ap.add_argument("--out", type=Path, default=Path("report_v2"))
     args = ap.parse_args()
