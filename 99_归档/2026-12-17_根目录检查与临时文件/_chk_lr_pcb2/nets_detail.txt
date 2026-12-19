@@ -1,0 +1,399 @@
+﻿
+== comp U2 4220 3440 0 fp 28c563afbbd0a181
+ pad 1 id e8 net GND center 4336.93 3349.45 def {"padType":"RECT","width":98.425,"height":43.307,"radius":0} layer 1 hole null
+ pad 2 id e9 net 3V3 center 4336.93 3440 def {"padType":"RECT","width":98.425,"height":43.307,"radius":0} layer 1 hole null
+ pad 3 id e10 net 5V center 4336.93 3530.55 def {"padType":"RECT","width":98.425,"height":43.307,"radius":0} layer 1 hole null
+ pad 4 id e11 net 3V3 center 4103.07 3440 def {"padType":"RECT","width":92.126,"height":141.732,"radius":0} layer 1 hole null
+
+== comp U1 3600 3440 0 fp ea1b81c337718646
+ pad 1 id e10 net GND center 3653.39 3380.95 def {"padType":"RECT","width":62.008,"height":26.457,"radius":0} layer 1 hole {"holeType":"ROUND","width":0,"height":0}
+ pad 3 id e11 net 12V_IN center 3653.39 3499.05 def {"padType":"RECT","width":62.008,"height":26.457,"radius":0} layer 1 hole {"holeType":"ROUND","width":0,"height":0}
+ pad 2 id e12 net 5V center 3546.61 3439.99 def {"padType":"POLYGON","path":[-89.89,37.395,"L",-16.89,37.395,-15.137,37.353,-13.388,37.23,-11.646,37.025,-9.916,36.739,-8.201,36.371,-6.506,35.924,-4.833,35.398,-3.187,34.794,-1.571,34.113,0.012,33.358,1.557,32.529,3.062,31.628,4.523,30.658,5.937,29.621,7.3,28.519,8.611,27.353,9.865,26.128,11.061,24.845,12.195,23.508,13.265,22.119,14.269,20.681,15.204,19.198,16.069,17.672,16.862,16.108,17.58,12.986,84.404,12.986,84.404,-12.998,17.58,-12.998,16.862,-16.122,16.069,-17.686,15.204,-19.212,14.269,-20.695,13.265,-22.133,12.195,-23.522,11.061,-24.859,9.865,-26.142,8.611,-27.367,7.3,-28.533,5.937,-29.635,4.523,-30.672,3.062,-31.642,1.557,-32.543,0.012,-33.372,-1.571,-34.127,-3.187,-34.808,-4.833,-35.412,-6.506,-35.938,-8.201,-36.385,-9.916,-36.753,-11.646,-37.039,-13.388,-37.244,-15.137,-37.367,-16.89,-37.409,-89.89,-37.409,-91.643,-37.367,-93.392,-37.244,-95.134,-37.039,-96.864,-36.753,-98.579,-36.385,-100.274,-35.938,-101.947,-35.412,-103.593,-34.808,-105.209,-34.127,-106.792,-33.372,-108.337,-32.543,-109.842,-31.642,-111.303,-30.672,-112.717,-29.635,-114.08,-28.533,-115.391,-27.367,-116.645,-26.142,-117.841,-24.859,-118.975,-23.522,-120.045,-22.133,-121.049,-20.695,-121.984,-19.212,-122.849,-17.686,-123.642,-16.122,-124.36,-14.522,-125.003,-12.891,-125.568,-11.231,-126.055,-9.546,-126.462,-7.84,-126.789,-6.118,-127.035,-4.381,-127.199,-2.635,-127.281,-0.884,-127.281,0.87,-127.199,2.621,-127.035,4.367,-126.789,6.104,-126.462,7.826,-126.055,9.532,-125.568,11.217,-125.003,12.877,-124.36,14.508,-123.642,16.108,-122.849,17.672,-121.984,19.198,-121.049,20.681,-120.045,22.119,-118.975,23.508,-117.841,24.845,-116.645,26.128,-115.391,27.353,-114.08,28.519,-112.717,29.621,-111.303,30.658,-109.842,31.628,-108.337,32.529,-106.792,33.358,-105.209,34.113,-103.593,34.794,-101.947,35.398,-100.274,35.924,-98.579,36.371,-96.864,36.739,-95.134,37.025,-93.392,37.23,-91.643,37.353,-89.89,37.395]} layer 1 hole {"holeType":"ROUND","width":0,"height":0}
+
+#### NET 5V
+ VIA 2816 1616 dia 24 drill 12
+ VIA 2816 2432 dia 24 drill 12
+ VIA 2708 1592 dia 24 drill 12
+ LINE layer 1 w 10 (2892,1552)->(2892,1668)
+ LINE layer 1 w 10 (2892,2432)->(2892,2590)
+ LINE layer 1 w 10 (3732,3400)->(4032,3400)
+ LINE layer 1 w 10 (2898,2596)->(2976,2596)
+ LINE layer 1 w 10 (2988,2608)->(2988,3428)
+ LINE layer 1 w 10 (3000,3440)->(3544,3440)
+ LINE layer 1 w 10 (3544,3440)->(3544,3512)
+ LINE layer 1 w 10 (3556,3524)->(3708,3524)
+ LINE layer 1 w 10 (3720,3412)->(3720,3512)
+ LINE layer 1 w 10 (4056,3532)->(4336,3532)
+ LINE layer 1 w 10 (4044,3412)->(4044,3520)
+ LINE layer 1 w 10 (2708,1592)->(2892,1592)
+ LINE layer 1 w 10 (2816,1592)->(2816,1616)
+ LINE layer 2 w 10 (2816,1616)->(2816,2432)
+ LINE layer 1 w 10 (2816,2432)->(2892,2432)
+ LINE layer 1 w 10 (1080,1464)->(1544,1464)
+ LINE layer 1 w 10 (1556,1476)->(1556,1600)
+ LINE layer 1 w 10 (1568,1612)->(1952,1612)
+ LINE layer 2 w 10 (1952,1592)->(1952,1612)
+ LINE layer 2 w 10 (1952,1592)->(2708,1592)
+ LINE layer 1 w 10 (1732,592)->(1756,592)
+ LINE layer 1 w 10 (1756,592)->(1756,1612)
+ LINE layer 1 w 10 (2892,2590)->(2898,2596)
+ LINE layer 1 w 10 (3720,3412)->(3732,3400)
+ LINE layer 1 w 10 (4032,3400)->(4044,3412)
+ LINE layer 1 w 10 (2976,2596)->(2988,2608)
+ LINE layer 1 w 10 (2988,3428)->(3000,3440)
+ LINE layer 1 w 10 (3544,3512)->(3556,3524)
+ LINE layer 1 w 10 (3708,3524)->(3720,3512)
+ LINE layer 1 w 10 (4044,3520)->(4056,3532)
+ LINE layer 1 w 10 (1544,1464)->(1556,1476)
+ LINE layer 1 w 10 (1556,1600)->(1568,1612)
+ PAD C4.1 at 3830 3400.63 layer 1 size 55.512x53.15 shape RECT hole none
+ PAD C5.1 at 3960 3400.63 layer 1 size 55.512x53.15 shape RECT hole none
+ PAD J_MCU_R.18 at 1952 1612 layer 12 size 59.055x59.055 shape ELLIPSE hole {"holeType":"ROUND","width":33.464,"height":33.464}
+ PAD U5.4 at 2890 2549.76 layer 1 size 15.748x66.929 shape RECT hole none
+ PAD J_EXP2.7 at 1080 1462 layer 12 size 59.055x59.055 shape ELLIPSE hole {"holeType":"ROUND","width":39.37,"height":39.37}
+ PAD D_USB.1 at 1731.18 592 layer 1 size 39.37x29.528 shape RECT hole none
+ PAD U2.3 at 4336.93 3530.55 layer 1 size 98.425x43.307 shape RECT hole none
+ PAD U1.2 at 3546.61 3439.99 layer 1 size undefinedxundefined shape POLYGON hole {"holeType":"ROUND","width":0,"height":0}
+ PAD C11.1 at 2890.63 1552 layer 1 size 55.512x53.15 shape RECT hole none
+ PAD U6.4 at 2890 1669.76 layer 1 size 15.748x66.929 shape RECT hole none
+ PAD C10.1 at 2890.63 2432 layer 1 size 55.512x53.15 shape RECT hole none
+
+#### NET USB_VBUS
+ LINE layer 1 w 10 (1640,676)->(1704,676)
+ LINE layer 1 w 10 (1628,592)->(1628,664)
+ LINE layer 1 w 10 (1260,888)->(1260,896)
+ LINE layer 1 w 10 (1220,888)->(1260,888)
+ LINE layer 1 w 10 (1208,724)->(1208,876)
+ LINE layer 1 w 10 (1220,712)->(1236,712)
+ LINE layer 1 w 10 (1236,704)->(1236,712)
+ LINE layer 1 w 10 (1236,704)->(1294,704)
+ LINE layer 1 w 10 (1300,588)->(1300,698)
+ LINE layer 1 w 10 (1312,576)->(1476,576)
+ LINE layer 1 w 10 (1480,580)->(1480,592)
+ LINE layer 1 w 10 (1480,592)->(1628,592)
+ LINE layer 1 w 10 (1628,664)->(1640,676)
+ LINE layer 1 w 10 (1208,876)->(1220,888)
+ LINE layer 1 w 10 (1208,724)->(1220,712)
+ LINE layer 1 w 10 (1294,704)->(1300,698)
+ LINE layer 1 w 10 (1300,588)->(1312,576)
+ LINE layer 1 w 10 (1476,576)->(1480,580)
+ PAD D_USB.2 at 1628.82 592 layer 1 size 39.37x29.528 shape RECT hole none
+ PAD J_USB.B4A9 at 1261.4 705.5 layer 1 size undefinedxundefined shape POLYGON hole {"holeType":"ROUND","width":0,"height":0}
+ PAD J_USB.A4B9 at 1261.4 894.49 layer 1 size undefinedxundefined shape POLYGON hole {"holeType":"ROUND","width":0,"height":0}
+ PAD U7.5 at 1705.61 677 layer 1 size 24.803x73.425 shape OVAL hole none
+
+#### NET GND
+ VIA 3656 2688 dia 24 drill 12
+ VIA 3656 2768 dia 24 drill 12
+ VIA 3656 2152 dia 24 drill 12
+ VIA 3656 2232 dia 24 drill 12
+ VIA 3656 1608 dia 24 drill 12
+ VIA 3656 1688 dia 24 drill 12
+ VIA 3656 1072 dia 24 drill 12
+ VIA 3656 1152 dia 24 drill 12
+ VIA 4356 2472 dia 24 drill 12
+ VIA 4356 2552 dia 24 drill 12
+ VIA 4356 1912 dia 24 drill 12
+ VIA 4356 1992 dia 24 drill 12
+ VIA 4356 1352 dia 24 drill 12
+ VIA 4356 1432 dia 24 drill 12
+ VIA 2256 2912 dia 24 drill 12
+ VIA 2320 2812 dia 24 drill 12
+ VIA 1276 588 dia 24 drill 12
+ VIA 1488 616 dia 24 drill 12
+ VIA 3784 3464 dia 24 drill 12
+ VIA 3452 3416 dia 24 drill 12
+ VIA 1860 908 dia 24 drill 12
+ VIA 1600 908 dia 24 drill 12
+ VIA 3984 3284 dia 24 drill 12
+ VIA 3984 3348 dia 24 drill 12
+ VIA 2032 2092 dia 24 drill 12
+ VIA 2368 2076 dia 24 drill 12
+ VIA 2528 2076 dia 24 drill 12
+ VIA 2528 1992 dia 24 drill 12
+ VIA 2456 2700 dia 24 drill 12
+ VIA 2668 2700 dia 24 drill 12
+ VIA 3412 2256 dia 24 drill 12
+ VIA 3412 2644 dia 24 drill 12
+ VIA 4224 2512 dia 24 drill 12
+ VIA 4844 3020 dia 24 drill 12
+ VIA 4192 1952 dia 24 drill 12
+ VIA 4120 1952 dia 24 drill 12
+ VIA 2528 1904 dia 24 drill 12
+ VIA 2528 2028 dia 24 drill 12
+ VIA 2528 2120 dia 24 drill 12
+ VIA 2368 2120 dia 24 drill 12
+ VIA 2032 2124 dia 24 drill 12
+ LINE layer 1 w 28 (3600,2688)->(3656,2688)
+ LINE layer 1 w 28 (3600,2768)->(3656,2768)
+ LINE layer 1 w 28 (3600,2152)->(3656,2152)
+ LINE layer 1 w 28 (3600,2232)->(3656,2232)
+ LINE layer 1 w 28 (3600,1608)->(3656,1608)
+ LINE layer 1 w 28 (3600,1688)->(3656,1688)
+ LINE layer 1 w 28 (3600,1072)->(3656,1072)
+ LINE layer 1 w 28 (3600,1152)->(3656,1152)
+ LINE layer 1 w 28 (4300,2472)->(4356,2472)
+ LINE layer 1 w 28 (4300,2552)->(4356,2552)
+ LINE layer 1 w 28 (4300,1912)->(4356,1912)
+ LINE layer 1 w 28 (4300,1992)->(4356,1992)
+ LINE layer 1 w 28 (4300,1352)->(4356,1352)
+ LINE layer 1 w 28 (4300,1432)->(4356,1432)
+ LINE layer 1 w 12 (2680,1540)->(2680,2600)
+ LINE layer 1 w 10 (2680,1512)->(2680,1540)
+ LINE layer 1 w 10 (2680,1512)->(2950,1512)
+ LINE layer 1 w 10 (2956,1518)->(2956,1552)
+ LINE layer 1 w 10 (2956,1552)->(3388,1552)
+ LINE layer 1 w 10 (3400,1564)->(3400,1640)
+ LINE layer 1 w 10 (3412,1652)->(3600,1652)
+ LINE layer 1 w 10 (2968,2398)->(2968,2432)
+ LINE layer 1 w 10 (2680,2392)->(2962,2392)
+ LINE layer 1 w 8 (2100,2944)->(2284,2944)
+ LINE layer 1 w 8 (2256,2912)->(2256,2944)
+ LINE layer 2 w 8 (2256,2912)->(2308,2912)
+ LINE layer 2 w 8 (2320,2812)->(2320,2900)
+ LINE layer 1 w 8 (2320,2812)->(2320,2856)
+ LINE layer 1 w 8 (2100,2940)->(2100,2944)
+ LINE layer 1 w 8 (2892,2720)->(2892,2772)
+ LINE layer 1 w 8 (2680,2708)->(2880,2708)
+ LINE layer 1 w 8 (2680,2560)->(2680,2708)
+ LINE layer 1 w 12 (2864,1892)->(2892,1892)
+ LINE layer 1 w 12 (2444,1992)->(2680,1992)
+ LINE layer 1 w 12 (1260,628)->(1260,676)
+ LINE layer 1 w 12 (1260,924)->(1260,936)
+ LINE layer 1 w 12 (1232,936)->(1260,936)
+ LINE layer 1 w 12 (1232,936)->(1232,972)
+ LINE layer 1 w 12 (1068,628)->(1260,628)
+ LINE layer 2 w 12 (1352,1412)->(1352,1512)
+ LINE layer 1 w 12 (4472,3524)->(4610,3524)
+ LINE layer 1 w 12 (1444,616)->(1444,722)
+ LINE layer 1 w 12 (1444,864)->(1444,986)
+ LINE layer 1 w 12 (1450,728)->(1588,728)
+ LINE layer 1 w 12 (3784,3480)->(3960,3480)
+ LINE layer 1 w 12 (3848,3160)->(3848,3184)
+ LINE layer 1 w 12 (3848,3184)->(3984,3184)
+ LINE layer 1 w 12 (4496,3184)->(4768,3184)
+ LINE layer 1 w 12 (1068,972)->(1232,972)
+ LINE layer 1 w 12 (1336,992)->(1438,992)
+ LINE layer 1 w 12 (1328,936)->(1328,984)
+ LINE layer 1 w 12 (1260,924)->(1316,924)
+ LINE layer 1 w 12 (2864,1850)->(2864,1892)
+ LINE layer 1 w 12 (2800,1844)->(2858,1844)
+ LINE layer 1 w 12 (2792,1852)->(2792,1868)
+ LINE layer 1 w 12 (2680,1880)->(2780,1880)
+ LINE layer 1 w 12 (1260,676)->(1276,676)
+ LINE layer 1 w 12 (1276,588)->(1276,676)
+ LINE layer 2 w 12 (1276,588)->(1276,616)
+ LINE layer 2 w 12 (1276,616)->(1488,616)
+ LINE layer 1 w 12 (1444,616)->(1488,616)
+ LINE layer 1 w 12 (3784,3464)->(3784,3480)
+ LINE layer 2 w 12 (3784,3428)->(3784,3464)
+ LINE layer 2 w 12 (3452,3416)->(3772,3416)
+ LINE layer 1 w 12 (3452,3392)->(3452,3416)
+ LINE layer 1 w 12 (3464,3380)->(3652,3380)
+ LINE layer 1 w 12 (4616,3360)->(4616,3518)
+ LINE layer 1 w 12 (3984,3348)->(4604,3348)
+ LINE layer 1 w 12 (4496,3184)->(4496,3348)
+ LINE layer 1 w 12 (1560,728)->(1560,840)
+ LINE layer 1 w 12 (1456,852)->(1548,852)
+ LINE layer 1 w 12 (4768,3160)->(4768,3184)
+ LINE layer 1 w 12 (1080,972)->(1080,1400)
+ LINE layer 1 w 12 (1080,2232)->(1080,2276)
+ LINE layer 1 w 12 (1092,1412)->(1352,1412)
+ LINE layer 1 w 12 (3652,3160)->(3652,3380)
+ LINE layer 1 w 12 (3476,3160)->(3848,3160)
+ LINE layer 1 w 12 (4768,3160)->(4832,3160)
+ LINE layer 1 w 12 (1812,908)->(1860,908)
+ LINE layer 2 w 12 (1600,908)->(1860,908)
+ LINE layer 1 w 12 (1600,740)->(1600,908)
+ LINE layer 1 w 12 (3984,3184)->(3984,3284)
+ LINE layer 2 w 12 (3984,3284)->(3984,3348)
+ LINE layer 1 w 12 (2032,2140)->(2080,2140)
+ LINE layer 1 w 12 (2032,2092)->(2032,2140)
+ LINE layer 2 w 12 (2032,2092)->(2040,2092)
+ LINE layer 2 w 12 (2040,2076)->(2040,2092)
+ LINE layer 2 w 12 (2040,2076)->(2368,2076)
+ LINE layer 1 w 12 (2368,2076)->(2528,2076)
+ LINE layer 1 w 12 (3476,2076)->(3588,2076)
+ LINE layer 2 w 12 (2528,1668)->(2528,1904)
+ LINE layer 2 w 12 (2528,1992)->(2528,2120)
+ LINE layer 1 w 12 (2312,2856)->(2320,2856)
+ LINE layer 1 w 12 (2312,2712)->(2312,2856)
+ LINE layer 1 w 12 (2324,2700)->(2456,2700)
+ LINE layer 2 w 12 (2456,2700)->(2668,2700)
+ LINE layer 1 w 12 (2668,2600)->(2668,2700)
+ LINE layer 1 w 12 (2668,2600)->(2680,2600)
+ LINE layer 1 w 12 (3476,2732)->(3600,2732)
+ LINE layer 1 w 12 (3464,1124)->(3464,1524)
+ LINE layer 1 w 12 (3464,1652)->(3464,2064)
+ LINE layer 1 w 12 (3464,2744)->(3464,3148)
+ LINE layer 1 w 12 (3600,1548)->(3600,1652)
+ LINE layer 1 w 12 (3600,2088)->(3600,2256)
+ LINE layer 1 w 12 (3600,2652)->(3600,2732)
+ LINE layer 1 w 12 (3412,2256)->(3600,2256)
+ LINE layer 2 w 12 (3412,2256)->(3412,2644)
+ LINE layer 1 w 12 (3412,2644)->(3592,2644)
+ LINE layer 1 w 12 (3464,1652)->(3600,1652)
+ LINE layer 1 w 12 (3476,1112)->(3600,1112)
+ LINE layer 1 w 12 (3476,1536)->(3588,1536)
+ LINE layer 1 w 12 (4224,2512)->(4300,2512)
+ LINE layer 2 w 12 (4072,2512)->(4224,2512)
+ LINE layer 2 w 12 (4060,2524)->(4060,3008)
+ LINE layer 2 w 12 (4072,3020)->(4844,3020)
+ LINE layer 1 w 12 (4844,2568)->(4844,3148)
+ LINE layer 1 w 12 (4492,1832)->(4844,1832)
+ LINE layer 1 w 12 (4480,1844)->(4480,1940)
+ LINE layer 1 w 12 (4192,1952)->(4468,1952)
+ LINE layer 2 w 12 (4120,1952)->(4192,1952)
+ LINE layer 1 w 12 (4120,1952)->(4120,2436)
+ LINE layer 1 w 12 (4132,2448)->(4300,2448)
+ LINE layer 1 w 12 (4300,1888)->(4300,1952)
+ LINE layer 1 w 12 (4300,2448)->(4300,2512)
+ LINE layer 1 w 12 (4300,1392)->(4440,1392)
+ LINE layer 1 w 12 (4452,1404)->(4452,1876)
+ LINE layer 1 w 12 (4300,1888)->(4440,1888)
+ LINE layer 2 w 12 (1352,1512)->(1952,1512)
+ LINE layer 2 w 12 (1908,1512)->(1908,1648)
+ LINE layer 2 w 12 (1916,1656)->(2516,1656)
+ LINE layer 1 w 12 (2528,1904)->(2528,2028)
+ LINE layer 1 w 12 (2368,2120)->(2528,2120)
+ LINE layer 2 w 12 (2368,2120)->(2368,2124)
+ LINE layer 2 w 12 (2032,2124)->(2368,2124)
+ LINE layer 1 w 12 (1040,2232)->(1080,2232)
+ LINE layer 1 w 12 (1032,1524)->(1032,2224)
+ LINE layer 1 w 12 (1032,2300)->(1032,3068)
+ LINE layer 1 w 12 (1044,1512)->(1352,1512)
+ LINE layer 1 w 12 (1040,3076)->(1080,3076)
+ LINE layer 1 w 12 (1044,2288)->(1068,2288)
+ LINE layer 1 w 10 (2950,1512)->(2956,1518)
+ LINE layer 1 w 10 (3388,1552)->(3400,1564)
+ LINE layer 1 w 10 (3400,1640)->(3412,1652)
+ LINE layer 1 w 10 (2962,2392)->(2968,2398)
+ LINE layer 2 w 8 (2308,2912)->(2320,2900)
+ LINE layer 1 w 8 (2880,2708)->(2892,2720)
+ LINE layer 1 w 12 (4610,3524)->(4616,3518)
+ LINE layer 1 w 12 (1444,722)->(1450,728)
+ LINE layer 1 w 12 (1444,864)->(1456,852)
+ LINE layer 1 w 12 (1438,992)->(1444,986)
+ LINE layer 1 w 12 (1588,728)->(1600,740)
+ LINE layer 1 w 12 (1328,984)->(1336,992)
+ LINE layer 1 w 12 (1316,924)->(1328,936)
+ LINE layer 1 w 12 (2858,1844)->(2864,1850)
+ LINE layer 1 w 12 (2792,1852)->(2800,1844)
+ LINE layer 1 w 12 (2780,1880)->(2792,1868)
+ LINE layer 2 w 12 (3772,3416)->(3784,3428)
+ LINE layer 1 w 12 (3452,3392)->(3464,3380)
+ LINE layer 1 w 12 (4604,3348)->(4616,3360)
+ LINE layer 1 w 12 (1548,852)->(1560,840)
+ LINE layer 1 w 12 (1080,1400)->(1092,1412)
+ LINE layer 1 w 12 (1068,2288)->(1080,2276)
+ LINE layer 1 w 12 (3464,3148)->(3476,3160)
+ LINE layer 1 w 12 (4832,3160)->(4844,3148)
+ LINE layer 1 w 12 (3464,2064)->(3476,2076)
+ LINE layer 1 w 12 (3588,2076)->(3600,2088)
+ LINE layer 2 w 12 (2516,1656)->(2528,1668)
+ LINE layer 1 w 12 (2312,2712)->(2324,2700)
+ LINE layer 1 w 12 (3464,2744)->(3476,2732)
+ LINE layer 1 w 12 (3464,1124)->(3476,1112)
+ LINE layer 1 w 12 (3464,1524)->(3476,1536)
+ LINE layer 1 w 12 (3588,1536)->(3600,1548)
+ LINE layer 1 w 12 (3592,2644)->(3600,2652)
+ LINE layer 2 w 12 (4060,2524)->(4072,2512)
+ LINE layer 2 w 12 (4060,3008)->(4072,3020)
+ LINE layer 1 w 12 (4480,1844)->(4492,1832)
+ LINE layer 1 w 12 (4468,1952)->(4480,1940)
+ LINE layer 1 w 12 (4120,2436)->(4132,2448)
+ LINE layer 1 w 12 (4440,1392)->(4452,1404)
+ LINE layer 1 w 12 (4440,1888)->(4452,1876)
+ LINE layer 2 w 12 (1908,1648)->(1916,1656)
+ LINE layer 1 w 12 (1032,2224)->(1040,2232)
+ LINE layer 1 w 12 (1032,1524)->(1044,1512)
+ LINE layer 1 w 12 (1032,2300)->(1044,2288)
+ LINE layer 1 w 12 (1032,3068)->(1040,3076)
+ PAD C1.2 at 4496 3182.7 layer 1 size 58.465x68.031 shape RECT hole none
+ PAD C3.2 at 3848 3159.37 layer 1 size 55.512x53.15 shape RECT hole none
+ PAD C4.2 at 3830 3479.37 layer 1 size 55.512x53.15 shape RECT hole none
+ PAD C5.2 at 3960 3479.37 layer 1 size 55.512x53.15 shape RECT hole none
+ PAD C8.2 at 2100 2939.37 layer 1 size 55.512x53.15 shape RECT hole none
+ PAD C9.2 at 2080 2139.37 layer 1 size 55.512x53.15 shape RECT hole none
+ PAD RS1.2 at 3600.72 2730 layer 1 size 50.493x136.063 shape RECT hole none
+ PAD RPD1.2 at 2679.37 2560 layer 1 size 44.588x54.213 shape RECT hole {"holeType":"ROUND","width":0,"height":0}
+ PAD RS2.2 at 3600.72 2190 layer 1 size 50.493x136.063 shape RECT hole none
+ PAD RPD2.2 at 2679.37 2390 layer 1 size 44.588x54.213 shape RECT hole {"holeType":"ROUND","width":0,"height":0}
+ PAD RPD3.2 at 2679.37 2220 layer 1 size 44.588x54.213 shape RECT hole {"holeType":"ROUND","width":0,"height":0}
+ PAD RS4.2 at 3600.72 1110 layer 1 size 50.493x136.063 shape RECT hole none
+ PAD RS5.2 at 4300.72 2510 layer 1 size 50.493x136.063 shape RECT hole none
+ PAD RPD5.2 at 2679.37 1880 layer 1 size 44.588x54.213 shape RECT hole {"holeType":"ROUND","width":0,"height":0}
+ PAD RS6.2 at 4300.72 1950 layer 1 size 50.493x136.063 shape RECT hole none
+ PAD RPD6.2 at 2679.37 1710 layer 1 size 44.588x54.213 shape RECT hole {"holeType":"ROUND","width":0,"height":0}
+ PAD RS7.2 at 4300.72 1390 layer 1 size 50.493x136.063 shape RECT hole none
+ PAD RPD7.2 at 2679.37 1540 layer 1 size 44.588x54.213 shape RECT hole {"holeType":"ROUND","width":0,"height":0}
+ PAD J_MCU_L.19 at 1352 1512 layer 12 size 59.055x59.055 shape ELLIPSE hole {"holeType":"ROUND","width":33.464,"height":33.464}
+ PAD J_MCU_L.20 at 1352 1412 layer 12 size 59.055x59.055 shape ELLIPSE hole {"holeType":"ROUND","width":33.464,"height":33.464}
+ PAD J_MCU_R.19 at 1952 1512 layer 12 size 59.055x59.055 shape ELLIPSE hole {"holeType":"ROUND","width":33.464,"height":33.464}
+ PAD RPD4.2 at 2679.37 2050 layer 1 size 44.588x54.213 shape RECT hole {"holeType":"ROUND","width":0,"height":0}
+ PAD U5.11 at 2890 2770.24 layer 1 size 15.748x66.929 shape RECT hole none
+ PAD RCC1.2 at 1443.37 952 layer 1 size 44.588x54.213 shape RECT hole {"holeType":"ROUND","width":0,"height":0}
+ PAD RCC2.2 at 1443.37 616 layer 1 size 44.588x54.213 shape RECT hole {"holeType":"ROUND","width":0,"height":0}
+ PAD C12.2 at 1812 907.37 layer 1 size 55.512x53.15 shape RECT hole none
+ PAD J_EXP2.8 at 1080 1362 layer 12 size 59.055x59.055 shape ELLIPSE hole {"holeType":"ROUND","width":39.37,"height":39.37}
+ PAD J_USB.A1B12 at 1261.4 925.98 layer 1 size undefinedxundefined shape POLYGON hole {"holeType":"ROUND","width":0,"height":0}
+ PAD J_USB.B1A12 at 1261.4 674.01 layer 1 size undefinedxundefined shape POLYGON hole {"holeType":"ROUND","width":0,"height":0}
+ PAD J_USB.2 at 1066.6 629.72 layer 12 size 47.244x70.866 shape OVAL hole {"holeType":"SLOT","width":47.244,"height":31.496}
+ PAD J_USB.1 at 1231.15 629.72 layer 12 size 47.244x78.74 shape OVAL hole {"holeType":"SLOT","width":59.055,"height":31.496}
+ PAD J_USB.4 at 1231.15 970.28 layer 12 size 47.244x78.74 shape OVAL hole {"holeType":"SLOT","width":59.055,"height":31.496}
+ PAD J_USB.3 at 1066.6 970.28 layer 12 size 47.244x70.866 shape OVAL hole {"holeType":"SLOT","width":47.244,"height":31.496}
+ PAD U3.2 at 2320 2854.76 layer 1 size 20.945x42.205 shape RECT hole none
+ PAD U3.6 at 2282.6 2945.24 layer 1 size 20.945x42.205 shape RECT hole none
+ PAD J_PWR.2 at 4768 3158.43 layer 12 size 86.614x86.614 shape ELLIPSE hole {"holeType":"ROUND","width":55.118,"height":55.118}
+ PAD C6.2 at 4470 3524.37 layer 1 size 55.512x53.15 shape RECT hole none
+ PAD C7.2 at 4575 3524.37 layer 1 size 55.512x53.15 shape RECT hole none
+ PAD U2.1 at 4336.93 3349.45 layer 1 size 98.425x43.307 shape RECT hole none
+ PAD U1.1 at 3653.39 3380.95 layer 1 size 62.008x26.457 shape RECT hole {"holeType":"ROUND","width":0,"height":0}
+ PAD C2.2 at 3984 3182.7 layer 1 size 58.465x68.031 shape RECT hole none
+ PAD J_EXP1.8 at 1080 2232 layer 12 size 59.055x59.055 shape ELLIPSE hole {"holeType":"ROUND","width":39.37,"height":39.37}
+ PAD U7.3 at 1494.39 727 layer 1 size 24.803x73.425 shape OVAL hole none
+ PAD J_TRIG.3 at 1080 3076 layer 12 size 59.055x59.055 shape ELLIPSE hole {"holeType":"ROUND","width":39.37,"height":39.37}
+ PAD C11.2 at 2969.37 1552 layer 1 size 55.512x53.15 shape RECT hole none
+ PAD J_LED.10 at 4843.03 1833.86 layer 1 size 31.496x125.984 shape RECT hole none
+ PAD J_LED.9 at 4843.03 2566.14 layer 1 size 31.496x125.984 shape RECT hole none
+ PAD U6.11 at 2890 1890.24 layer 1 size 15.748x66.929 shape RECT hole none
+ PAD U6.12 at 2864.41 1890.24 layer 1 size 15.748x66.929 shape RECT hole none
+ PAD C10.2 at 2969.37 2432 layer 1 size 55.512x53.15 shape RECT hole none
+ PAD RS3.2 at 3600.72 1650 layer 1 size 50.493x136.063 shape RECT hole none
+ PAD U4.7 at 2445 1992.3 layer 1 size 23.701x77.598 shape OVAL hole none
+ PAD U4.8 at 2495 1992.3 layer 1 size 23.701x77.598 shape OVAL hole none
+
+#### NET VREF_4
+ LINE layer 1 w 8 (2344,2064)->(2344,2208)
+ LINE layer 1 w 8 (2356,2052)->(2600,2052)
+ LINE layer 1 w 8 (2864,2732)->(2864,2772)
+ LINE layer 1 w 8 (2656,2724)->(2856,2724)
+ LINE layer 1 w 8 (2644,2192)->(2644,2712)
+ LINE layer 1 w 8 (2612,2180)->(2632,2180)
+ LINE layer 1 w 8 (2600,2052)->(2600,2168)
+ LINE layer 1 w 8 (2344,2064)->(2356,2052)
+ LINE layer 1 w 8 (2856,2724)->(2864,2732)
+ LINE layer 1 w 8 (2644,2712)->(2656,2724)
+ LINE layer 1 w 8 (2632,2180)->(2644,2192)
+ LINE layer 1 w 8 (2600,2168)->(2612,2180)
+ PAD RPD4.1 at 2600.63 2050 layer 1 size 44.588x54.213 shape RECT hole {"holeType":"ROUND","width":0,"height":0}
+ PAD U5.12 at 2864.41 2770.24 layer 1 size 15.748x66.929 shape RECT hole none
+ PAD U4.12 at 2345 2207.7 layer 1 size 23.701x77.598 shape OVAL hole none
+
+== J_USB fp 5322eecf00ae4b0c comp 1164 800 -90 pads: 16
+  PAD B8 id e27 net - local -68.9 97.405 wh 11.811x51.181 padType RECT layer 1 hole {"holeType":"ROUND","width":0,"height":0} plated true
+  PAD A5 id e28 net USB_CC1 local -49.21 97.405 wh 11.811x51.181 padType RECT layer 1 hole {"holeType":"ROUND","width":0,"height":0} plated true
+  PAD B7 id e29 net USB_DM local -29.53 97.405 wh 11.811x51.181 padType RECT layer 1 hole {"holeType":"ROUND","width":0,"height":0} plated true
+  PAD A6 id e30 net USB_DP local -9.84 97.405 wh 11.811x51.181 padType RECT layer 1 hole {"holeType":"ROUND","width":0,"height":0} plated true
+  PAD A7 id e31 net USB_DM local 9.84 97.405 wh 11.811x51.181 padType RECT layer 1 hole {"holeType":"ROUND","width":0,"height":0} plated true
+  PAD B6 id e32 net USB_DP local 29.53 97.405 wh 11.811x51.181 padType RECT layer 1 hole {"holeType":"ROUND","width":0,"height":0} plated true
+  PAD A8 id e33 net - local 49.2 97.405 wh 11.811x51.181 padType RECT layer 1 hole {"holeType":"ROUND","width":0,"height":0} plated true
+  PAD B5 id e34 net USB_CC2 local 68.9 97.405 wh 11.811x51.181 padType RECT layer 1 hole {"holeType":"ROUND","width":0,"height":0} plated true
+  PAD A1B12 id e35 net GND local -125.98 97.405 wh undefinedxundefined padType POLYGON layer 1 hole {"holeType":"ROUND","width":0,"height":0} plated true
+  PAD B1A12 id e36 net GND local 125.99 97.405 wh undefinedxundefined padType POLYGON layer 1 hole {"holeType":"ROUND","width":0,"height":0} plated true
+  PAD B4A9 id e37 net USB_VBUS local 94.5 97.405 wh undefinedxundefined padType POLYGON layer 1 hole {"holeType":"ROUND","width":0,"height":0} plated true
+  PAD A4B9 id e38 net USB_VBUS local -94.49 97.405 wh undefinedxundefined padType POLYGON layer 1 hole {"holeType":"ROUND","width":0,"height":0} plated true
+  PAD 2 id e57 net GND local 170.28 -97.405 wh 47.244x70.866 padType OVAL layer 12 hole {"holeType":"SLOT","width":47.244,"height":31.496} plated true
+  PAD 1 id e58 net GND local 170.28 67.155 wh 47.244x78.74 padType OVAL layer 12 hole {"holeType":"SLOT","width":59.055,"height":31.496} plated true
+  PAD 4 id e59 net GND local -170.28 67.155 wh 47.244x78.74 padType OVAL layer 12 hole {"holeType":"SLOT","width":59.055,"height":31.496} plated true
+  PAD 3 id e60 net GND local -170.28 -97.405 wh 47.244x70.866 padType OVAL layer 12 hole {"holeType":"SLOT","width":47.244,"height":31.496} plated true

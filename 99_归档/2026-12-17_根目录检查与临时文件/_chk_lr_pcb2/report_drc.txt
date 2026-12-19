@@ -1,0 +1,109 @@
+PCB record types: {"META":1,"PRIMITIVE":54,"CANVAS":1,"LAYER":60,"LAYER_PHYS":9,"RULE_TEMPLATE":1,"RULE":16,"SILK_OPTS":2,"D3_ATTRIBUTE":1,"PREFERENCE":1,"PANELIZE":1,"NET":80,"ELE_PLACEHOLDER":404,"PAD":4,"COMPONENT":78,"PAD_NET":285,"ATTR":264,"RULE_SELECTOR":2,"POLY":1,"POUR":1,"STRING":31,"IMAGE":3,"ACTIVE_LAYER":1,"FILL":14,"VIA":176,"LINE":859}
+copper items: 1334 holes: 245
+POUR: {"net":"GND","layer":2,"pts":5,"props":["partitionId","groupId","netName","layerId","width","name","order","path","pourType","keepIsland","locked","zIndex"]}
+NET count with items: 80 declared: 80
+
+===== CONNECTIVITY =====
+NET : pads=18 lines=0 vias=0 fills=0 groups=18 group pads=[J_MCU_L.1] others=0 | group pads=[J_MCU_L.2] others=0 | group pads=[J_MCU_L.3] others=0 | group pads=[J_MCU_L.4] others=0 | group pads=[J_MCU_L.17] others=0 | group pads=[J_MCU_L.18] others=0 | group pads=[J_MCU_R.5] others=0 | group pads=[J_MCU_R.8] others=0 | group pads=[J_MCU_R.9] others=0 | group pads=[J_MCU_R.10] others=0 | group pads=[J_MCU_R.11] others=0 | group pads=[J_MCU_R.12] others=0 | group pads=[J_MCU_R.13] others=0 | group pads=[J_MCU_R.20] others=0 | group pads=[J_USB.B8] others=0 | group pads=[J_USB.A8] others=0 | group pads=[U7.4] others=0 | group pads=[U4.4] others=0 
+
+===== NET SUMMARY =====
+: pads=18 lines=0 vias=0 fills=0
+12V_IN: pads=4 lines=11 vias=0 fills=0
+3V3: pads=12 lines=31 vias=7 fills=0
+5V: pads=11 lines=32 vias=3 fills=0
+CH1_N: pads=2 lines=11 vias=10 fills=2
+CH2_N: pads=2 lines=9 vias=10 fills=2
+CH340_RXD: pads=2 lines=7 vias=2 fills=0
+CH340_TXD: pads=2 lines=6 vias=2 fills=0
+CH340_V3: pads=2 lines=6 vias=2 fills=0
+CH3_N: pads=2 lines=8 vias=10 fills=2
+CH4_N: pads=2 lines=8 vias=10 fills=2
+CH5_N: pads=2 lines=5 vias=8 fills=2
+CH6_N: pads=2 lines=5 vias=8 fills=2
+CH7_N: pads=2 lines=11 vias=8 fills=2
+FB_1: pads=3 lines=7 vias=2 fills=0
+FB_2: pads=3 lines=8 vias=0 fills=0
+FB_3: pads=3 lines=8 vias=2 fills=0
+FB_4: pads=3 lines=4 vias=2 fills=0
+FB_5: pads=3 lines=10 vias=2 fills=0
+FB_6: pads=3 lines=8 vias=2 fills=0
+FB_7: pads=3 lines=8 vias=2 fills=0
+GATE_1: pads=2 lines=1 vias=0 fills=0
+GATE_2: pads=2 lines=1 vias=0 fills=0
+GATE_3: pads=2 lines=1 vias=0 fills=0
+GATE_4: pads=2 lines=1 vias=0 fills=0
+GATE_5: pads=2 lines=1 vias=0 fills=0
+GATE_6: pads=2 lines=1 vias=0 fills=0
+GATE_7: pads=2 lines=1 vias=0 fills=0
+GND: pads=53 lines=185 vias=41 fills=0
+I2C_SCL: pads=3 lines=16 vias=0 fills=0
+I2C_SDA: pads=3 lines=18 vias=0 fills=0
+ISENSE_1: pads=3 lines=6 vias=0 fills=0
+ISENSE_2: pads=3 lines=6 vias=0 fills=0
+ISENSE_3: pads=3 lines=6 vias=0 fills=0
+ISENSE_4: pads=3 lines=6 vias=0 fills=0
+ISENSE_5: pads=3 lines=6 vias=0 fills=0
+ISENSE_6: pads=3 lines=6 vias=0 fills=0
+ISENSE_7: pads=3 lines=6 vias=0 fills=0
+MUX_EN_N: pads=3 lines=15 vias=3 fills=0
+MUX_S0: pads=2 lines=9 vias=1 fills=0
+MUX_S1: pads=2 lines=9 vias=1 fills=0
+MUX_S2: pads=2 lines=9 vias=3 fills=0
+OPOUT_1: pads=3 lines=12 vias=2 fills=0
+OPOUT_2: pads=3 lines=11 vias=0 fills=0
+OPOUT_3: pads=3 lines=18 vias=2 fills=0
+OPOUT_4: pads=3 lines=13 vias=2 fills=0
+OPOUT_5: pads=3 lines=20 vias=4 fills=0
+OPOUT_6: pads=3 lines=14 vias=2 fills=0
+OPOUT_7: pads=3 lines=14 vias=2 fills=0
+PA2: pads=2 lines=5 vias=0 fills=0
+PA3: pads=2 lines=5 vias=0 fills=0
+PA4: pads=2 lines=5 vias=0 fills=0
+PA5: pads=2 lines=5 vias=0 fills=0
+PA6: pads=2 lines=5 vias=0 fills=0
+PA7: pads=2 lines=5 vias=0 fills=0
+PB12: pads=2 lines=5 vias=0 fills=0
+PB13: pads=2 lines=5 vias=0 fills=0
+PB14: pads=2 lines=5 vias=0 fills=0
+PB15: pads=2 lines=5 vias=0 fills=0
+PB8: pads=2 lines=5 vias=0 fills=0
+PB9: pads=2 lines=5 vias=0 fills=0
+TRIG_IN: pads=2 lines=5 vias=0 fills=0
+TRIG_OUT: pads=2 lines=5 vias=0 fills=0
+U6D_BUF: pads=2 lines=1 vias=0 fills=0
+USART1_RX: pads=2 lines=9 vias=0 fills=0
+USART1_TX: pads=2 lines=19 vias=1 fills=0
+USB_CC1: pads=2 lines=3 vias=0 fills=0
+USB_CC2: pads=2 lines=3 vias=0 fills=0
+USB_DM: pads=3 lines=9 vias=0 fills=0
+USB_DP: pads=3 lines=12 vias=0 fills=0
+USB_VBUS: pads=4 lines=18 vias=0 fills=0
+VREF_1: pads=3 lines=8 vias=2 fills=0
+VREF_2: pads=3 lines=8 vias=6 fills=0
+VREF_3: pads=3 lines=19 vias=4 fills=0
+VREF_4: pads=3 lines=12 vias=0 fills=0
+VREF_5: pads=3 lines=12 vias=4 fills=0
+VREF_6: pads=3 lines=8 vias=2 fills=0
+VREF_7: pads=3 lines=13 vias=2 fills=0
+V_COM: pads=4 lines=14 vias=0 fills=0
+V_DAC: pads=2 lines=6 vias=0 fills=0
+DECLARED NETS WITHOUT COPPER: []
+PADS WITH NO NET: ["J_MCU_L.1","J_MCU_L.2","J_MCU_L.3","J_MCU_L.4","J_MCU_L.17","J_MCU_L.18","J_MCU_R.5","J_MCU_R.8","J_MCU_R.9","J_MCU_R.10","J_MCU_R.11","J_MCU_R.12","J_MCU_R.13","J_MCU_R.20","J_USB.B8","J_USB.A8","U7.4","U4.4"]
+
+===== DRC: line width < 5mil =====
+ none
+
+===== DRC: copper clearance < 5mil (different net, same layer) =====
+clearance violations (<5mil): 0
+
+===== DRC: trace width distribution =====
+{"1:w32":60,"1:w8":385,"1:w28":14,"1:w6":27,"1:w10":80,"1:w16":7,"2:w32":22,"1:w12":120,"2:w8":103,"2:w10":13,"2:w12":28}
+
+===== DRC: via sizes =====
+{"24mil":176}
+
+===== DRC: hole-to-hole < 11.811mil (0.3mm, all pads/vias, incl same net) =====
+hole-to-hole violations: 0
+
+===== BOARD =====
+copper overall bbox (mil): 1026.0 571.0 4906.0 3552.2

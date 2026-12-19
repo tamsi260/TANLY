@@ -1,0 +1,355 @@
+﻿DOCS: FOOTPRINT|35bb52f6a121461e||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"35bb52f6a121461e","updateTime":1796436892595,"version":"1755150526000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072
+FOOTPRINT|f9f92af3269aaba2||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"f9f92af3269aaba2","updateTime":1796436892595,"version":"1718762982000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072
+FOOTPRINT|2045c626374cc6a4||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"2045c626374cc6a4","updateTime":1797347615502,"version":"1767768316000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+FOOTPRINT|00b39fdf5037d16a||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"00b39fdf5037d16a","updateTime":1797347615502,"version":"1652416732000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+FOOTPRINT|28c563afbbd0a181||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"28c563afbbd0a181","updateTime":1797347615502,"version":"1652420799000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+FOOTPRINT|2ed3f22c479dd5ba||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"2ed3f22c479dd5ba","updateTime":1797347615502,"version":"1763792854000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+FOOTPRINT|337a67fb10319447||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"337a67fb10319447","updateTime":1797347615502,"version":"1778027708000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+FOOTPRINT|3516691711176d52||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"3516691711176d52","updateTime":1797347615502,"version":"1680917675000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+FOOTPRINT|362e629a07b6ecb8||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"362e629a07b6ecb8","updateTime":1797347615502,"version":"1720420805000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+FOOTPRINT|5322eecf00ae4b0c||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"5322eecf00ae4b0c","updateTime":1797347615502,"version":"1785894168000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+FOOTPRINT|56ac2d9aea1445cf||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"56ac2d9aea1445cf","updateTime":1797347615502,"version":"1667381300000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+FOOTPRINT|56f8c949a09636b3||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"56f8c949a09636b3","updateTime":1797347615502,"version":"1663650970000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+FOOTPRINT|6d4b9ddd19fff67d||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"6d4b9ddd19fff67d","updateTime":1797347615502,"version":"1654589932000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+FOOTPRINT|8268edcc9e19e9e7||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"8268edcc9e19e9e7","updateTime":1797347615502,"version":"1675328481000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+FOOTPRINT|b44b7360e0d23932||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"b44b7360e0d23932","updateTime":1797347615502,"version":"1688977430000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+FOOTPRINT|b5cdc0c3155bf2ec||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"b5cdc0c3155bf2ec","updateTime":1797347615502,"version":"1652422055000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+FOOTPRINT|b88aa43dce517e80||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"b88aa43dce517e80","updateTime":1797347615502,"version":"1747016180000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+FOOTPRINT|d1c8b5e984db83fc||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"d1c8b5e984db83fc","updateTime":1797347615502,"version":"1730711571000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+FOOTPRINT|d21940a0c9140309||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"d21940a0c9140309","updateTime":1797347615502,"version":"1657269413000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+FOOTPRINT|ea1b81c337718646||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"ea1b81c337718646","updateTime":1797347615502,"version":"1784516489000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+FOOTPRINT|eda49a651927ffa9||{"docType":"FOOTPRINT","client":"fb2f26b1afbeaa33","uuid":"eda49a651927ffa9","updateTime":1797347615502,"version":"1709519069000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469
+SYMBOL|0203d29435b9e58f||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"0203d29435b9e58f","updateTime":1796436892595,"version":"1755150670000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072}}
+SYMBOL|2896bbdd7466b51e||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"2896bbdd7466b51e","updateTime":1796436892595,"version":"1782458773000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072}}
+SYMBOL|513c7688a9cbb63e||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"513c7688a9cbb63e","updateTime":1796436892595,"version":"1768986321000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072}}
+SYMBOL|537797444e6f58f8||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"537797444e6f58f8","updateTime":1796436892595,"version":"1742838302000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072}}
+SYMBOL|61a1180f249e0ceb||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"61a1180f249e0ceb","updateTime":1796436892595,"version":"1725068469000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072}}
+SYMBOL|b5cf17f79ad3a38d||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"b5cf17f79ad3a38d","updateTime":1796436892595,"version":"1755150645000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072}}
+SYMBOL|c402a0a01ad62091||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"c402a0a01ad62091","updateTime":1796436892595,"version":"1768986320000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072}}
+SYMBOL|fb625ae74eb24819||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"fb625ae74eb24819","updateTime":1796436892595,"version":"1729150248000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072}}
+SYMBOL|f603ea22ab1a1455||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"f603ea22ab1a1455","updateTime":1797347615502,"version":"1776263727000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|15a0f94043472e07||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"15a0f94043472e07","updateTime":1797347615502,"version":"1726193578000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|1c3a5bc7588169b5||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"1c3a5bc7588169b5","updateTime":1797347615502,"version":"1744296973000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|274dc3515ddfca5a||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"274dc3515ddfca5a","updateTime":1797347615502,"version":"1744296912000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|36bfeb294696524b||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"36bfeb294696524b","updateTime":1797347615502,"version":"1736570452000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|42ac0d9682ad0172||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"42ac0d9682ad0172","updateTime":1797347615502,"version":"1744296507000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|5b51cda07483267d||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"5b51cda07483267d","updateTime":1797347615502,"version":"1698742815000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|5d76c15209538e8d||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"5d76c15209538e8d","updateTime":1797347615502,"version":"1683511023000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|7027cabb18a8f158||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"7027cabb18a8f158","updateTime":1797347615502,"version":"1764264952000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|72877a514e8895da||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"72877a514e8895da","updateTime":1797347615502,"version":"1711734968000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|7614a3cede4bf17f||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"7614a3cede4bf17f","updateTime":1797347615502,"version":"1732099919000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|87a755ed03891925||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"87a755ed03891925","updateTime":1797347615502,"version":"1735207250000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|91c53d152def9a77||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"91c53d152def9a77","updateTime":1797347615502,"version":"1740985818000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|957dd2fc19880cb0||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"957dd2fc19880cb0","updateTime":1797347615502,"version":"1722013312000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|969fb98452c585df||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"969fb98452c585df","updateTime":1797347615502,"version":"1701239756000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|a78cea4b220a4069||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"a78cea4b220a4069","updateTime":1797347615502,"version":"1795515004000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|a96f2e7019957010||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"a96f2e7019957010","updateTime":1797347615502,"version":"1757297676000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|afcae1af20734edd||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"afcae1af20734edd","updateTime":1797347615502,"version":"1737024030000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|bea8e1e6a05b767c||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"bea8e1e6a05b767c","updateTime":1797347615502,"version":"1708683341000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|c78bf689a6b23ae2||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"c78bf689a6b23ae2","updateTime":1797347615502,"version":"1713801115000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|d07130cf53640da7||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"d07130cf53640da7","updateTime":1797347615502,"version":"1713799412000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|d97f6a6ff552afd3||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"d97f6a6ff552afd3","updateTime":1797347615502,"version":"1701762327000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|f3b61d2d965dbacf||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"f3b61d2d965dbacf","updateTime":1797347615502,"version":"1709514006000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|fc24188bb64b191b||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"fc24188bb64b191b","updateTime":1797347615502,"version":"1747074490000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|fe06b345f488c864||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"fe06b345f488c864","updateTime":1797347615502,"version":"1746725566000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+SYMBOL|ad87a322c030092a||{"docType":"SYMBOL","client":"fb2f26b1afbeaa33","uuid":"ad87a322c030092a","updateTime":1796434909742,"version":"1767178156000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":6147}}
+DEVICE|03810166d55a9db6||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"03810166d55a9db6","updateTime":1796436892595,"version":"1724985641000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072}}
+DEVICE|0f3b7d3ed5f89f79||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"0f3b7d3ed5f89f79","updateTime":1796436892595,"version":"1724834403000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072}}
+DEVICE|323cae9af5b1b988||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"323cae9af5b1b988","updateTime":1796436892595,"version":"1768987228000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072}}
+DEVICE|9370b52cd8af8168||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"9370b52cd8af8168","updateTime":1796436892595,"version":"1782459611000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072}}
+DEVICE|a81b813d22ca151a||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"a81b813d22ca151a","updateTime":1796436892595,"version":"1768987206000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072}}
+DEVICE|b867812397c4cc5e||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"b867812397c4cc5e","updateTime":1796436892595,"version":"1726030804000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072}}
+DEVICE|dd431704a50c6708||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"dd431704a50c6708","updateTime":1796436892595,"version":"1725069601000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072}}
+DEVICE|e537f257e88b8dc1||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"e537f257e88b8dc1","updateTime":1796436892595,"version":"1725068402000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072}}
+DEVICE|3d57a48c1962edc5||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"3d57a48c1962edc5","updateTime":1797347615502,"version":"1776264005000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|173f38b8ab7a5a71||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"173f38b8ab7a5a71","updateTime":1797347615502,"version":"1654897369000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|1d11d0d2df7915a1||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"1d11d0d2df7915a1","updateTime":1797347615502,"version":"1658090549000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|297ed31053917f55||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"297ed31053917f55","updateTime":1797347615502,"version":"1658174810000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|2c647d5b85033288||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"2c647d5b85033288","updateTime":1797347615502,"version":"1764225622000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|30384b60ea7c3ce0||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"30384b60ea7c3ce0","updateTime":1797347615502,"version":"1656188749000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|43f994e3278d16f1||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"43f994e3278d16f1","updateTime":1797347615502,"version":"1656188704000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|4659b42f430ae396||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"4659b42f430ae396","updateTime":1797347615502,"version":"1757127602000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|4a373a0fae7634c0||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"4a373a0fae7634c0","updateTime":1797347615502,"version":"1652697604000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|4c26e93d87fa6f30||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"4c26e93d87fa6f30","updateTime":1797347615502,"version":"1658090551000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|4ccf0512b8ff697e||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"4ccf0512b8ff697e","updateTime":1797347615502,"version":"1654893759000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|5856cecd52473ebd||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"5856cecd52473ebd","updateTime":1797347615502,"version":"1652988018000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|688dc94f297e6afe||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"688dc94f297e6afe","updateTime":1797347615502,"version":"1658090553000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|9617cd5c3d41bf0f||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"9617cd5c3d41bf0f","updateTime":1797347615502,"version":"1654803742000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|971ad395c7caf015||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"971ad395c7caf015","updateTime":1797347615502,"version":"1657657617000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|98eac0b11cc4cf73||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"98eac0b11cc4cf73","updateTime":1797347615502,"version":"1658090551000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|9a291ebc0effd62f||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"9a291ebc0effd62f","updateTime":1797347615502,"version":"1681470378000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|a3b5d5776fa6db7d||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"a3b5d5776fa6db7d","updateTime":1797347615502,"version":"1654897320000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|a5970a4abc295a8b||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"a5970a4abc295a8b","updateTime":1797347615502,"version":"1658348572000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|ac44f3753811344b||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"ac44f3753811344b","updateTime":1797347615502,"version":"1693018801000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|c34bb1bfff782283||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"c34bb1bfff782283","updateTime":1797347615502,"version":"1654803836000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|d54643c8fc358ede||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"d54643c8fc358ede","updateTime":1797347615502,"version":"1656793287000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|e8aa57b6ee2671ca||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"e8aa57b6ee2671ca","updateTime":1797347615502,"version":"1657397237000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|f583b79b396b71e8||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"f583b79b396b71e8","updateTime":1797347615502,"version":"1654803878000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|fa2c4d83ff7d2e8e||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"fa2c4d83ff7d2e8e","updateTime":1797347615502,"version":"1658090551000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+DEVICE|ecf81f3e21045eaf||{"docType":"DEVICE","client":"fb2f26b1afbeaa33","uuid":"ecf81f3e21045eaf","updateTime":1796434909742,"version":"1767178156000","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":6147}}
+BOARD|ece2f743079ac143||{"docType":"BOARD","client":"fb2f26b1afbeaa33","uuid":"ece2f743079ac143","updateTime":1797407599601,"version":"1797407599601","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD"}}
+BOARD|324de222e5d1d7e6||{"docType":"BOARD","client":"fb2f26b1afbeaa33","uuid":"324de222e5d1d7e6","updateTime":1797407599602,"version":"1797407599602","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD"}}
+SCH|effa1d0ea792b7f7||{"docType":"SCH","client":"fb2f26b1afbeaa33","uuid":"effa1d0ea792b7f7","updateTime":1796392902731,"version":"1796392902731","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD"}}
+SCH|c593ec6c30c6307e||{"docType":"SCH","client":"fb2f26b1afbeaa33","uuid":"c593ec6c30c6307e","updateTime":1796448346012,"version":"1796448346012","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD"}}
+SCH|d3aa5f63c1c41c8e||{"docType":"SCH","client":"fb2f26b1afbeaa33","uuid":"d3aa5f63c1c41c8e","updateTime":1796448583033,"version":"1796448583033","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD"}}
+SCH_PAGE|e5f8e46e71dc0646||{"docType":"SCH_PAGE","client":"fb2f26b1afbeaa33","uuid":"e5f8e46e71dc0646","updateTime":1796434909742,"version":"1796434909742","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":6147}}
+SCH_PAGE|682ed45dda3eca22||{"docType":"SCH_PAGE","client":"fb2f26b1afbeaa33","uuid":"682ed45dda3eca22","updateTime":1796448346334,"version":"1796448346334","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD"}}
+SCH_PAGE|81f817f4de4c638f||{"docType":"SCH_PAGE","client":"fb2f26b1afbeaa33","uuid":"81f817f4de4c638f","updateTime":1797347615502,"version":"1797347615502","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}
+PCB|4c85113f2f6b52e8||{"docType":"PCB","client":"fb2f26b1afbeaa33","uuid":"4c85113f2f6b52e8","updateTime":1796436892595,"version":"1796436892595","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072}}
+PCB|000e899bbf339f4e||{"docType":"PCB","client":"fb2f26b1afbeaa33","uuid":"000e899bbf339f4e","updateTime":1797347614778,"version":"1797347614778","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57468}}
+CONFIG|CONFIG||{"docType":"CONFIG","client":"fb2f26b1afbeaa33","uuid":"CONFIG","updateTime":1797407599599,"version":"1797407599599","editVersion":"4.1.78","user":{"uuid":"41f86d9fbb5c4cc7bbb54a5d87709b75","nickname"
+PANEL|92071fc54c02524f||{"docType":"PANEL","client":"fb2f26b1afbeaa33","uuid":"92071fc54c02524f","updateTime":1797347389285,"version":"1797347389285","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57457}}
+FONT|FONT||{"docType":"FONT","client":"fb2f26b1afbeaa33","uuid":"FONT","updateTime":1797347614778,"version":"1797347614778","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57468}}
+
+== META {"title":"PCB2","parent":"","source":"","board":"324de222e5d1d7e6","zIndex":null}
+
+== CANVAS {"originX":0,"originY":0,"unit":"mil","gridXSize":5,"gridYSize":5,"snapXSize":5,"snapYSize":5,"altSnapXSize":1,"altSnapYSize":1,"gridType":"OUTLETS","multiGridType":"NONE","multiGridRatio":5,"highlightValue":0.5,"layerBrightness":"NORMAL"}
+
+== POUR {"partitionId":"","groupId":0,"netName":"GND","layerId":2,"width":0.2,"name":"GND_BOT_POUR","order":1,"path":[[1020,548,"L",1020,3657,4917,3657,4917,548,1020,548]],"pourType":{"pourType":"SOLID","fineness":8},"keepIsland":false,"locked":false,"zIndex":-1}
+
+== PRIMITIVE {"display":true,"pick":false,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":0,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":0,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":0,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":0.5,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":0.3,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":0.3,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":0,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":0.5,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":false,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":false,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":false,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":false,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":null,"viewMode":null}
+
+== PRIMITIVE {"display":true,"pick":true}
+
+== PRIMITIVE {"display":false,"pick":false}
+
+== PRIMITIVE {"display":true,"pick":true,"transparency":0.35}
+
+== PRIMITIVE {"display":false,"pick":false,"transparency":1}
+
+== PRIMITIVE {"display":false,"pick":false,"transparency":0}
+
+== PRIMITIVE {"display":false,"pick":false,"transparency":0}
+
+== PRIMITIVE {"display":true,"color":null}
+
+== PRIMITIVE {"color":"#FFCC00"}
+
+== PRIMITIVE {"color":"#9966FF"}
+
+== PRIMITIVE {"color":"#6D6A69"}
+
+== PRIMITIVE {"color":"#C0C0C0"}
+
+== PRIMITIVE {"display":true,"color":"#00ffff"}
+
+== PRIMITIVE {"display":true,"color":"#000000"}
+
+== PRIMITIVE {"display":true,"color":"#ffffff"}
+
+== PRIMITIVE {"display":true,"color":"#ffffff"}
+
+== PRIMITIVE {"display":true,"color":"#ffffff"}
+
+== PRIMITIVE {"display":true,"color":"#00ffff"}
+
+== PRIMITIVE {"display":false,"color":null}
+
+== PREFERENCE {"startTrackWidthFollowLast":false,"lastTrackWidth":10,"startViaSizeFollowLast":false,"lastViaInnerDiameter":12.0078,"lastViaDiameter":24.0158,"snap":true,"routingMode":"SURROUND","routingCorner":"L45","removeLoop":true,"rotatingObject":false,"trackFollow":false,"stretchTrackMinCorner":1,"realTimeUpdateUnusedLayers":false,"unusedPadRange":"VIA","pushVia":"OPTIMIZA_OPEN","pathOptimization4BePushed":"SINGLE","currentPathOptimization4BePushed":"OPTIMIZA_WEAK","removeCircuitsContainingVias":true,"removeAntenna":true}
+
+== SILK_OPTS {"defaultColor":"#000000","baseColor":"#FFFFFF"}
+
+== SILK_OPTS {"defaultColor":"#000000","baseColor":"#FFFFFF"}
+
+== RULE_SELECTOR ""
+
+== RULE_SELECTOR ""
+
+== POLY {"partitionId":"","groupId":0,"netName":"","layerId":11,"width":10,"path":[1000,528,"L",1000,3677,4937,3677,4937,528,1000,528],"locked":false,"zIndex":-1,"polyType":"NORMAL"}
+
+== D3_ATTRIBUTE {"materials":"substrate_yellow","silkTechnology":"standardSilk","backgroundColor":"#000000","boardColor":"blue","sprayColor":"gold","layerExpose":0,"substrateHeight":0}
+
+== PANELIZE {"on":false,"row":1,"column":1,"rowSpacing":0,"columnSpacing":0,"onlyOutline":true,"horizontalStamp":{"on":false,"stampHoleGroupQuantity":1,"stampHoleDiameter":21.6535,"stampHoleQuantityPerGroup":8,"stampHoleSpacing":33.4646,"center_percent":null},"verticalStamp":{"on":false,"stampHoleGroupQuantity":1,"stampHoleDiameter":21.6535,"stampHoleQuantityPerGroup":8,"stampHoleSpacing":33.4646,"center_percent":null},"horizontalSize":{"direction":0,"on":false,"sideHeight":236.2205,"positionHoleDiameter":78.7402,"markDiameter":39.3701,"markExpansion":19.685,"borderRadius":39.3701},"verticalSize":{"direction":1,"on":true,"sideHeight":236.2205,"positionHoleDiameter":78.7402,"markDiameter":39.3701,"markExpansion":19.685,"borderRadius":39.3701},"mirrorBoard":false,"mirrorEvenRow":false,"mirrorEvenCol":false,"evenRowRotation":0,"evenColRotation":0,"showVCutIndicator":true,"vCutLayer":13,"markPosition":n
+
+== ACTIVE_LAYER {"layerId":1}
+
+ELE_PLACEHOLDER sample: [{"dataType":"PAD","max":4},{"dataType":"VIA","max":839},{"dataType":"LINE","max":5367}]
+ELE_PLACEHOLDER groups: [ 'dataType,max' ]
+
+VIA sample: {"partitionId":"","groupId":0,"netName":"GND","ruleName":"","centerX":3656,"centerY":2688,"holeDiameter":12,"viaDiameter":24,"viaType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"locked":false,"unusedInnerLayers":[],"propagationDelay":0}
+VIA all: [ '24/12' ]
+
+LINE sample L1: {"partitionId":"","groupId":0,"netName":"ISENSE_1","layerId":1,"startX":3360,"startY":2728,"endX":3360,"endY":2892,"width":32,"locked":false,"zIndex":-1}
+STRING count: 31
+STR 3 4592 2915 "+12V" {"partitionId":"","groupId":0,"layerId":3,"x":4592,"y":2915,"text":"+12V","fontFamily":"default","fontSize":32,"strokeWi
+STR 3 1150 2917 "PA2" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":2917,"text":"PA2","fontFamily":"default","fontSize":30,"strokeWid
+STR 3 1150 2817 "PA3" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":2817,"text":"PA3","fontFamily":"default","fontSize":30,"strokeWid
+STR 3 1150 2717 "PA4" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":2717,"text":"PA4","fontFamily":"default","fontSize":30,"strokeWid
+STR 3 1150 2617 "PA5" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":2617,"text":"PA5","fontFamily":"default","fontSize":30,"strokeWid
+STR 3 1150 2517 "PA6" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":2517,"text":"PA6","fontFamily":"default","fontSize":30,"strokeWid
+STR 3 1150 2417 "PA7" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":2417,"text":"PA7","fontFamily":"default","fontSize":30,"strokeWid
+STR 3 1150 2317 "3V3" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":2317,"text":"3V3","fontFamily":"default","fontSize":30,"strokeWid
+STR 3 1150 2217 "GND" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":2217,"text":"GND","fontFamily":"default","fontSize":30,"strokeWid
+STR 3 1700 2100 "STM32F103C8T6" {"partitionId":"","groupId":0,"layerId":3,"x":1700,"y":2100,"text":"STM32F103C8T6","fontFamily":"default","fontSize":44,
+STR 3 1400 1120 "USB-C  (CH340N)" {"partitionId":"","groupId":0,"layerId":3,"x":1400,"y":1120,"text":"USB-C  (CH340N)","fontFamily":"default","fontSize":3
+STR 3 1150 2047 "PB12" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":2047,"text":"PB12","fontFamily":"default","fontSize":30,"strokeWi
+STR 3 1150 1947 "PB13" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":1947,"text":"PB13","fontFamily":"default","fontSize":30,"strokeWi
+STR 3 1150 1847 "PB14" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":1847,"text":"PB14","fontFamily":"default","fontSize":30,"strokeWi
+STR 3 1150 1747 "PB15" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":1747,"text":"PB15","fontFamily":"default","fontSize":30,"strokeWi
+STR 3 1150 1647 "PB8" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":1647,"text":"PB8","fontFamily":"default","fontSize":30,"strokeWid
+STR 3 1150 1547 "PB9" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":1547,"text":"PB9","fontFamily":"default","fontSize":30,"strokeWid
+STR 3 1150 1447 "5V" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":1447,"text":"5V","fontFamily":"default","fontSize":30,"strokeWidt
+STR 3 1150 1347 "GND" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":1347,"text":"GND","fontFamily":"default","fontSize":30,"strokeWid
+STR 3 1150 3261 "OUT" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":3261,"text":"OUT","fontFamily":"default","fontSize":30,"strokeWid
+STR 3 4520 2640 "LED  1-8" {"partitionId":"","groupId":0,"layerId":3,"x":4520,"y":2640,"text":"LED  1-8","fontFamily":"default","fontSize":35,"stro
+STR 3 4000 865 "LED电驱板" {"partitionId":"","groupId":0,"layerId":3,"x":4000,"y":865,"text":"LED电驱板","fontFamily":"黑体","fontSize":200,"strokeWidth
+STR 3 4380 755 "向进教授 指导" {"partitionId":"","groupId":0,"layerId":3,"x":4380,"y":755,"text":"向进教授 指导","fontFamily":"黑体","fontSize":80,"strokeWidth
+STR 3 4455 645 "唐刘亿 制作" {"partitionId":"","groupId":0,"layerId":3,"x":4455,"y":645,"text":"唐刘亿 制作","fontFamily":"黑体","fontSize":80,"strokeWidth"
+STR 3 3770 560 "2026 ALL RIGHTS RESERVED" {"partitionId":"","groupId":0,"layerId":3,"x":3770,"y":560,"text":"2026 ALL RIGHTS RESERVED","fontFamily":"AniMe Vision 
+STR 3 2420 3585 "7-CH LED DRIVER  100x80mm" {"partitionId":"","groupId":0,"layerId":3,"x":2420,"y":3585,"text":"7-CH LED DRIVER  100x80mm","fontFamily":"default","f
+STR 3 1150 3161 "IN" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":3161,"text":"IN","fontFamily":"default","fontSize":30,"strokeWidt
+STR 3 1150 3061 "GND" {"partitionId":"","groupId":0,"layerId":3,"x":1150,"y":3061,"text":"GND","fontFamily":"default","fontSize":30,"strokeWid
+STR 3 4592 3110 "GND" {"partitionId":"","groupId":0,"layerId":3,"x":4592,"y":3110,"text":"GND","fontFamily":"default","fontSize":32,"strokeWid
+STR 3 4510 1790 "1  V_COM" {"partitionId":"","groupId":0,"layerId":3,"x":4510,"y":1790,"text":"1  V_COM","fontFamily":"default","fontSize":30,"stro
+STR 3 4490 2540 "8  CH7" {"partitionId":"","groupId":0,"layerId":3,"x":4490,"y":2540,"text":"8  CH7","fontFamily":"default","fontSize":30,"stroke
+
+COMPONENTS 78
+C1	CL31A226KAHNNNE	8268edcc9e19e9e7	(4496.0,3120.0)	90	L1
+C10	CC0805KRX7R9BB104	362e629a07b6ecb8	(2930.0,2432.0)	0	L1
+C11	CC0805KRX7R9BB104	362e629a07b6ecb8	(2930.0,1552.0)	0	L1
+C12	CC0805KRX7R9BB104	362e629a07b6ecb8	(1812.0,868.0)	90	L1
+C2	CL31A226KAHNNNE	8268edcc9e19e9e7	(3984.0,3120.0)	90	L1
+C3	CC0805KRX7R9BB104	362e629a07b6ecb8	(3848.0,3120.0)	90	L1
+C4	CL21A106KAYNNNE_C15850	362e629a07b6ecb8	(3830.0,3440.0)	90	L1
+C5	CC0805KRX7R9BB104	362e629a07b6ecb8	(3960.0,3440.0)	90	L1
+C6	CL21A106KAYNNNE_C15850	362e629a07b6ecb8	(4470.0,3485.0)	90	L1
+C7	CC0805KRX7R9BB104	362e629a07b6ecb8	(4575.0,3485.0)	90	L1
+C8	CC0805KRX7R9BB104	362e629a07b6ecb8	(2100.0,2900.0)	90	L1
+C9	CC0805KRX7R9BB104	362e629a07b6ecb8	(2080.0,2100.0)	90	L1
+CFB1	CL21C101JBANNNC	362e629a07b6ecb8	(3190.0,2840.0)	0	L1
+CFB2	CL21C101JBANNNC	362e629a07b6ecb8	(3190.0,2300.0)	0	L1
+CFB3	CL21C101JBANNNC	362e629a07b6ecb8	(3190.0,1760.0)	0	L1
+CFB4	CL21C101JBANNNC	362e629a07b6ecb8	(3190.0,1220.0)	0	L1
+CFB5	CL21C101JBANNNC	362e629a07b6ecb8	(3890.0,2620.0)	0	L1
+CFB6	CL21C101JBANNNC	362e629a07b6ecb8	(3890.0,2060.0)	0	L1
+CFB7	CL21C101JBANNNC	362e629a07b6ecb8	(3890.0,1500.0)	0	L1
+D_USB	1N5819WS	56f8c949a09636b3	(1680.0,592.0)	180	L1
+J_EXP1	PZ254V-11-08P	b44b7360e0d23932	(1080.0,2582.0)	-90	L1
+J_EXP2	PZ254V-11-08P	b44b7360e0d23932	(1080.0,1712.0)	-90	L1
+J_LED	WAFER-PH2.0-8PWT-W1-P	2045c626374cc6a4	(4720.0,2200.0)	90	L1
+J_MCU_L	PM254-1-20-Z-3.0-C	b88aa43dce517e80	(1352.0,2362.0)	-90	L1
+J_MCU_R	PM254-1-20-Z-3.0-C	b88aa43dce517e80	(1952.0,2362.0)	-90	L1
+J_PWR	KF301-5.0-2P	2ed3f22c479dd5ba	(4768.0,3060.0)	90	L1
+J_TRIG	排母2.54mm 1X3pin	eda49a651927ffa9	(1080.0,3176.0)	-90	L1
+J_USB	TYPE-C-31-M-12	5322eecf00ae4b0c	(1164.0,800.0)	-90	L1
+L1	SWPA6045S100MT	6d4b9ddd19fff67d	(4240.0,3120.0)	180	L1
+Q1	AOD4184A	00b39fdf5037d16a	(3480.0,2980.0)	0	L1
+Q2	AOD4184A	00b39fdf5037d16a	(3480.0,2440.0)	0	L1
+Q3	AOD4184A	00b39fdf5037d16a	(3480.0,1900.0)	0	L1
+Q4	AOD4184A	00b39fdf5037d16a	(3480.0,1360.0)	0	L1
+Q5	AOD4184A	00b39fdf5037d16a	(4180.0,2760.0)	0	L1
+Q6	AOD4184A	00b39fdf5037d16a	(4180.0,2200.0)	0	L1
+Q7	AOD4184A	00b39fdf5037d16a	(4180.0,1640.0)	0	L1
+R1	0805W8F4701T5E	56ac2d9aea1445cf	(2520.0,2980.0)	0	L1
+R2	0805W8F4701T5E	56ac2d9aea1445cf	(2520.0,2870.0)	0	L1
+R3	10kΩ 0805	56ac2d9aea1445cf	(2520.0,2760.0)	0	L1
+RCC1	0805W8F5101T5E	56ac2d9aea1445cf	(1404.0,952.0)	0	L1
+RCC2	0805W8F5101T5E	56ac2d9aea1445cf	(1404.0,616.0)	0	L1
+RFB1	0805W8F1001T5E	56ac2d9aea1445cf	(3190.0,2945.0)	0	L1
+RFB2	0805W8F1001T5E	56ac2d9aea1445cf	(3190.0,2405.0)	0	L1
+RFB3	0805W8F1001T5E	56ac2d9aea1445cf	(3190.0,1865.0)	0	L1
+RFB4	0805W8F1001T5E	56ac2d9aea1445cf	(3190.0,1325.0)	0	L1
+RFB5	0805W8F1001T5E	56ac2d9aea1445cf	(3890.0,2725.0)	0	L1
+RFB6	0805W8F1001T5E	56ac2d9aea1445cf	(3890.0,2165.0)	0	L1
+RFB7	0805W8F1001T5E	56ac2d9aea1445cf	(3890.0,1605.0)	0	L1
+RG1	0805W8F1000T5E	56ac2d9aea1445cf	(3190.0,3050.0)	0	L1
+RG2	0805W8F1000T5E	56ac2d9aea1445cf	(3190.0,2510.0)	0	L1
+RG3	0805W8F1000T5E	56ac2d9aea1445cf	(3190.0,1970.0)	0	L1
+RG4	0805W8F1000T5E	56ac2d9aea1445cf	(3190.0,1430.0)	0	L1
+RG5	0805W8F1000T5E	56ac2d9aea1445cf	(3890.0,2830.0)	0	L1
+RG6	0805W8F1000T5E	56ac2d9aea1445cf	(3890.0,2270.0)	0	L1
+RG7	0805W8F1000T5E	56ac2d9aea1445cf	(3890.0,1710.0)	0	L1
+RPD1	10kΩ 0805	56ac2d9aea1445cf	(2640.0,2560.0)	0	L1
+RPD2	10kΩ 0805	56ac2d9aea1445cf	(2640.0,2390.0)	0	L1
+RPD3	10kΩ 0805	56ac2d9aea1445cf	(2640.0,2220.0)	0	L1
+RPD4	10kΩ 0805	56ac2d9aea1445cf	(2640.0,2050.0)	0	L1
+RPD5	10kΩ 0805	56ac2d9aea1445cf	(2640.0,1880.0)	0	L1
+RPD6	10kΩ 0805	56ac2d9aea1445cf	(2640.0,1710.0)	0	L1
+RPD7	10kΩ 0805	56ac2d9aea1445cf	(2640.0,1540.0)	0	L1
+RRX1	0805W8F1001T5E	56ac2d9aea1445cf	(2040.0,652.0)	0	L1
+RS1	HoJLR2512-2W-500mR-1%-50ppm_C9900241972	b5cdc0c3155bf2ec	(3480.0,2730.0)	0	L1
+RS2	HoJLR2512-2W-500mR-1%-50ppm_C9900241972	b5cdc0c3155bf2ec	(3480.0,2190.0)	0	L1
+RS3	HoJLR2512-2W-500mR-1%-50ppm_C9900241972	b5cdc0c3155bf2ec	(3480.0,1650.0)	0	L1
+RS4	HoJLR2512-2W-500mR-1%-50ppm_C9900241972	b5cdc0c3155bf2ec	(3480.0,1110.0)	0	L1
+RS5	HoJLR2512-2W-500mR-1%-50ppm_C9900241972	b5cdc0c3155bf2ec	(4180.0,2510.0)	0	L1
+RS6	HoJLR2512-2W-500mR-1%-50ppm_C9900241972	b5cdc0c3155bf2ec	(4180.0,1950.0)	0	L1
+RS7	HoJLR2512-2W-500mR-1%-50ppm_C9900241972	b5cdc0c3155bf2ec	(4180.0,1390.0)	0	L1
+RTX1	0805W8F1001T5E	56ac2d9aea1445cf	(2040.0,764.0)	0	L1
+U1	AMS1117-5.0	ea1b81c337718646	(3600.0,3440.0)	0	L1
+U2	AMS1117-3.3	28c563afbbd0a181	(4220.0,3440.0)	0	L1
+U3	MCP4725A0T-E/CH	3516691711176d52	(2320.0,2900.0)	0	L1
+U4	CD74HC4051M	d21940a0c9140309	(2320.0,2100.0)	0	L1
+U5	TLV9064IPWR	d1c8b5e984db83fc	(2890.0,2660.0)	0	L1
+U6	TLV9064IPWR	d1c8b5e984db83fc	(2890.0,1780.0)	0	L1
+U7	CH340N	337a67fb10319447	(1600.0,752.0)	-90	L1
+

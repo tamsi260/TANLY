@@ -1,0 +1,127 @@
+total copper items: 1334 holes: 245
+item types {"PAD":285,"FILL":14,"VIA":176,"LINE":859}
+lines layers {"1":693,"2":166}
+fills layers {"1":7,"2":7}
+pads layers {"1":220,"1+2":65}
+pour outline {"net":"GND","layer":2,"pts":[[1020,548],[1020,3657],[4917,3657],[4917,548],[1020,548]]}
+nets with items: 80  total NET decls: 80
+
+===== CONNECTIVITY ISSUES (without pour) =====
+NET GND: pads=53 lines=185 vias=41 fills=0 groups=3
+   SEPARATE GROUP pads=[C1.2(CL31A226KAHNNNE),C3.2(CC0805KRX7R9BB104),C4.2(CL21A106KAYNNNE_C15850),C5.2(CC0805KRX7R9BB104),C8.2(CC0805KRX7R9BB104),C9.2(CC0805KRX7R9BB104),RS1.2(HoJLR2512-2W-500mR-1%-50ppm_C9900241972),RPD1.2(10kΩ 0805),RS2.2(HoJLR2512-2W-500mR-1%-50ppm_C9900241972),RPD2.2(10kΩ 0805),RPD3.2(10kΩ 0805),RS4.2(HoJLR2512-2W-500mR-1%-50ppm_C9900241972),RS5.2(HoJLR2512-2W-500mR-1%-50ppm_C9900241972),RPD5.2(10kΩ 0805),RS6.2(HoJLR2512-2W-500mR-1%-50ppm_C9900241972),RPD6.2(10kΩ 0805),RS7.2(HoJLR2512-2W-500mR-1%-50ppm_C9900241972),RPD7.2(10kΩ 0805),J_MCU_L.19(PM254-1-20-Z-3.0-C),J_MCU_L.20(PM254-1-20-Z-3.0-C),J_MCU_R.19(PM254-1-20-Z-3.0-C),RPD4.2(10kΩ 0805),U5.11(TLV9064IPWR),RCC1.2(0805W8F5101T5E),RCC2.2(0805W8F5101T5E),C12.2(CC0805KRX7R9BB104),J_EXP2.8(PZ254V-11-08P),J_USB.2(TYPE-C-31-M-12),J_USB.1(TYPE-C-31-M-12),J_USB.4(TYPE-C-31-M-12),J_USB.3(TYPE-C-31-M-12),U3.2(MCP4725A0T-E/CH),U3.6(MCP4725A0T-E/CH),J_PWR.2(KF301-5.0-2P),C6.2(CL21A106KAYNNNE_C15850),C7.2(CC0805KRX7R9BB104),U2.1(AMS1117-3.3),U1.1(AMS1117-5.0),C2.2(CL31A226KAHNNNE),J_EXP1.8(PZ254V-11-08P),U7.3(CH340N),J_TRIG.3(排母2.54mm 1X3pin),C11.2(CC0805KRX7R9BB104),J_LED.10(WAFER-PH2.0-8PWT-W1-P),J_LED.9(WAFER-PH2.0-8PWT-W1-P),U6.11(TLV9064IPWR),U6.12(TLV9064IPWR),C10.2(CC0805KRX7R9BB104),RS3.2(HoJLR2512-2W-500mR-1%-50ppm_C9900241972),U4.7(CD74HC4051M),U4.8(CD74HC4051M)] copper={"VIA":41,"LINE":185}
+   SEPARATE GROUP pads=[J_USB.A1B12(TYPE-C-31-M-12)] copper={}
+   SEPARATE GROUP pads=[J_USB.B1A12(TYPE-C-31-M-12)] copper={}
+NET 5V: pads=11 lines=32 vias=3 fills=0 groups=2
+   SEPARATE GROUP pads=[C4.1(CL21A106KAYNNNE_C15850),C5.1(CC0805KRX7R9BB104),J_MCU_R.18(PM254-1-20-Z-3.0-C),U5.4(TLV9064IPWR),J_EXP2.7(PZ254V-11-08P),D_USB.1(1N5819WS),U2.3(AMS1117-3.3),C11.1(CC0805KRX7R9BB104),U6.4(TLV9064IPWR),C10.1(CC0805KRX7R9BB104)] copper={"VIA":3,"LINE":32}
+   SEPARATE GROUP pads=[U1.2(AMS1117-5.0)] copper={}
+NET : pads=18 lines=0 vias=0 fills=0 groups=18
+   SEPARATE GROUP pads=[J_MCU_L.1(PM254-1-20-Z-3.0-C)] copper={}
+   SEPARATE GROUP pads=[J_MCU_L.2(PM254-1-20-Z-3.0-C)] copper={}
+   SEPARATE GROUP pads=[J_MCU_L.3(PM254-1-20-Z-3.0-C)] copper={}
+   SEPARATE GROUP pads=[J_MCU_L.4(PM254-1-20-Z-3.0-C)] copper={}
+   SEPARATE GROUP pads=[J_MCU_L.17(PM254-1-20-Z-3.0-C)] copper={}
+   SEPARATE GROUP pads=[J_MCU_L.18(PM254-1-20-Z-3.0-C)] copper={}
+   SEPARATE GROUP pads=[J_MCU_R.5(PM254-1-20-Z-3.0-C)] copper={}
+   SEPARATE GROUP pads=[J_MCU_R.8(PM254-1-20-Z-3.0-C)] copper={}
+   SEPARATE GROUP pads=[J_MCU_R.9(PM254-1-20-Z-3.0-C)] copper={}
+   SEPARATE GROUP pads=[J_MCU_R.10(PM254-1-20-Z-3.0-C)] copper={}
+   SEPARATE GROUP pads=[J_MCU_R.11(PM254-1-20-Z-3.0-C)] copper={}
+   SEPARATE GROUP pads=[J_MCU_R.12(PM254-1-20-Z-3.0-C)] copper={}
+   SEPARATE GROUP pads=[J_MCU_R.13(PM254-1-20-Z-3.0-C)] copper={}
+   SEPARATE GROUP pads=[J_MCU_R.20(PM254-1-20-Z-3.0-C)] copper={}
+   SEPARATE GROUP pads=[J_USB.B8(TYPE-C-31-M-12)] copper={}
+   SEPARATE GROUP pads=[J_USB.A8(TYPE-C-31-M-12)] copper={}
+   SEPARATE GROUP pads=[U7.4(CH340N)] copper={}
+   SEPARATE GROUP pads=[U4.4(CD74HC4051M)] copper={}
+NET USB_VBUS: pads=4 lines=18 vias=0 fills=0 groups=3
+   SEPARATE GROUP pads=[D_USB.2(1N5819WS),U7.5(CH340N)] copper={"LINE":18}
+   SEPARATE GROUP pads=[J_USB.B4A9(TYPE-C-31-M-12)] copper={}
+   SEPARATE GROUP pads=[J_USB.A4B9(TYPE-C-31-M-12)] copper={}
+
+===== GND POUR CONNECTIVITY =====
+GND groups with pour: {"groups":3,"notWithPour":["J_USB.A1B12(TYPE-C-31-M-12)","J_USB.B1A12(TYPE-C-31-M-12)"]}
+
+===== NET SUMMARY (all) =====
+	pads=18	lines=0	vias=0	fills=0	groups=18
+12V_IN	pads=4	lines=11	vias=0	fills=0	groups=1
+3V3	pads=12	lines=31	vias=7	fills=0	groups=1
+5V	pads=11	lines=32	vias=3	fills=0	groups=2
+CH1_N	pads=2	lines=11	vias=10	fills=2	groups=1
+CH2_N	pads=2	lines=9	vias=10	fills=2	groups=1
+CH3_N	pads=2	lines=8	vias=10	fills=2	groups=1
+CH340_RXD	pads=2	lines=7	vias=2	fills=0	groups=1
+CH340_TXD	pads=2	lines=6	vias=2	fills=0	groups=1
+CH340_V3	pads=2	lines=6	vias=2	fills=0	groups=1
+CH4_N	pads=2	lines=8	vias=10	fills=2	groups=1
+CH5_N	pads=2	lines=5	vias=8	fills=2	groups=1
+CH6_N	pads=2	lines=5	vias=8	fills=2	groups=1
+CH7_N	pads=2	lines=11	vias=8	fills=2	groups=1
+FB_1	pads=3	lines=7	vias=2	fills=0	groups=1
+FB_2	pads=3	lines=8	vias=0	fills=0	groups=1
+FB_3	pads=3	lines=8	vias=2	fills=0	groups=1
+FB_4	pads=3	lines=4	vias=2	fills=0	groups=1
+FB_5	pads=3	lines=10	vias=2	fills=0	groups=1
+FB_6	pads=3	lines=8	vias=2	fills=0	groups=1
+FB_7	pads=3	lines=8	vias=2	fills=0	groups=1
+GATE_1	pads=2	lines=1	vias=0	fills=0	groups=1
+GATE_2	pads=2	lines=1	vias=0	fills=0	groups=1
+GATE_3	pads=2	lines=1	vias=0	fills=0	groups=1
+GATE_4	pads=2	lines=1	vias=0	fills=0	groups=1
+GATE_5	pads=2	lines=1	vias=0	fills=0	groups=1
+GATE_6	pads=2	lines=1	vias=0	fills=0	groups=1
+GATE_7	pads=2	lines=1	vias=0	fills=0	groups=1
+GND	pads=53	lines=185	vias=41	fills=0	groups=3
+I2C_SCL	pads=3	lines=16	vias=0	fills=0	groups=1
+I2C_SDA	pads=3	lines=18	vias=0	fills=0	groups=1
+ISENSE_1	pads=3	lines=6	vias=0	fills=0	groups=1
+ISENSE_2	pads=3	lines=6	vias=0	fills=0	groups=1
+ISENSE_3	pads=3	lines=6	vias=0	fills=0	groups=1
+ISENSE_4	pads=3	lines=6	vias=0	fills=0	groups=1
+ISENSE_5	pads=3	lines=6	vias=0	fills=0	groups=1
+ISENSE_6	pads=3	lines=6	vias=0	fills=0	groups=1
+ISENSE_7	pads=3	lines=6	vias=0	fills=0	groups=1
+MUX_EN_N	pads=3	lines=15	vias=3	fills=0	groups=1
+MUX_S0	pads=2	lines=9	vias=1	fills=0	groups=1
+MUX_S1	pads=2	lines=9	vias=1	fills=0	groups=1
+MUX_S2	pads=2	lines=9	vias=3	fills=0	groups=1
+OPOUT_1	pads=3	lines=12	vias=2	fills=0	groups=1
+OPOUT_2	pads=3	lines=11	vias=0	fills=0	groups=1
+OPOUT_3	pads=3	lines=18	vias=2	fills=0	groups=1
+OPOUT_4	pads=3	lines=13	vias=2	fills=0	groups=1
+OPOUT_5	pads=3	lines=20	vias=4	fills=0	groups=1
+OPOUT_6	pads=3	lines=14	vias=2	fills=0	groups=1
+OPOUT_7	pads=3	lines=14	vias=2	fills=0	groups=1
+PA2	pads=2	lines=5	vias=0	fills=0	groups=1
+PA3	pads=2	lines=5	vias=0	fills=0	groups=1
+PA4	pads=2	lines=5	vias=0	fills=0	groups=1
+PA5	pads=2	lines=5	vias=0	fills=0	groups=1
+PA6	pads=2	lines=5	vias=0	fills=0	groups=1
+PA7	pads=2	lines=5	vias=0	fills=0	groups=1
+PB12	pads=2	lines=5	vias=0	fills=0	groups=1
+PB13	pads=2	lines=5	vias=0	fills=0	groups=1
+PB14	pads=2	lines=5	vias=0	fills=0	groups=1
+PB15	pads=2	lines=5	vias=0	fills=0	groups=1
+PB8	pads=2	lines=5	vias=0	fills=0	groups=1
+PB9	pads=2	lines=5	vias=0	fills=0	groups=1
+TRIG_IN	pads=2	lines=5	vias=0	fills=0	groups=1
+TRIG_OUT	pads=2	lines=5	vias=0	fills=0	groups=1
+U6D_BUF	pads=2	lines=1	vias=0	fills=0	groups=1
+USART1_RX	pads=2	lines=9	vias=0	fills=0	groups=1
+USART1_TX	pads=2	lines=19	vias=1	fills=0	groups=1
+USB_CC1	pads=2	lines=3	vias=0	fills=0	groups=1
+USB_CC2	pads=2	lines=3	vias=0	fills=0	groups=1
+USB_DM	pads=3	lines=9	vias=0	fills=0	groups=1
+USB_DP	pads=3	lines=12	vias=0	fills=0	groups=1
+USB_VBUS	pads=4	lines=18	vias=0	fills=0	groups=3
+V_COM	pads=4	lines=14	vias=0	fills=0	groups=1
+V_DAC	pads=2	lines=6	vias=0	fills=0	groups=1
+VREF_1	pads=3	lines=8	vias=2	fills=0	groups=1
+VREF_2	pads=3	lines=8	vias=6	fills=0	groups=1
+VREF_3	pads=3	lines=19	vias=4	fills=0	groups=1
+VREF_4	pads=3	lines=12	vias=0	fills=0	groups=1
+VREF_5	pads=3	lines=12	vias=4	fills=0	groups=1
+VREF_6	pads=3	lines=8	vias=2	fills=0	groups=1
+VREF_7	pads=3	lines=13	vias=2	fills=0	groups=1
+
+DECLARED NETS WITHOUT COPPER: []
+PADS WITH NO NET: ["J_MCU_L.1(PM254-1-20-Z-3.0-C)","J_MCU_L.2(PM254-1-20-Z-3.0-C)","J_MCU_L.3(PM254-1-20-Z-3.0-C)","J_MCU_L.4(PM254-1-20-Z-3.0-C)","J_MCU_L.17(PM254-1-20-Z-3.0-C)","J_MCU_L.18(PM254-1-20-Z-3.0-C)","J_MCU_R.5(PM254-1-20-Z-3.0-C)","J_MCU_R.8(PM254-1-20-Z-3.0-C)","J_MCU_R.9(PM254-1-20-Z-3.0-C)","J_MCU_R.10(PM254-1-20-Z-3.0-C)","J_MCU_R.11(PM254-1-20-Z-3.0-C)","J_MCU_R.12(PM254-1-20-Z-3.0-C)","J_MCU_R.13(PM254-1-20-Z-3.0-C)","J_MCU_R.20(PM254-1-20-Z-3.0-C)","J_USB.B8(TYPE-C-31-M-12)","J_USB.A8(TYPE-C-31-M-12)","U7.4(CH340N)","U4.4(CD74HC4051M)"]

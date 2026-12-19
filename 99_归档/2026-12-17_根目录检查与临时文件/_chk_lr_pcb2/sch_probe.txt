@@ -1,0 +1,51 @@
+﻿
+==== BOARD ece2f743079ac143 title= undefined recs= 1
+types: {"META":1}
+head: {"docType":"BOARD","client":"fb2f26b1afbeaa33","uuid":"ece2f743079ac143","updateTime":1797407599601,"version":"1797407599601","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD"}}
+BOARD recs sample: [{"t":"META","d":{"title":"Board1","zIndex":1}}]
+
+==== BOARD 324de222e5d1d7e6 title= undefined recs= 1
+types: {"META":1}
+head: {"docType":"BOARD","client":"fb2f26b1afbeaa33","uuid":"324de222e5d1d7e6","updateTime":1797407599602,"version":"1797407599602","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD"}}
+BOARD recs sample: [{"t":"META","d":{"title":"Board2","zIndex":2}}]
+
+==== SCH effa1d0ea792b7f7 title= undefined recs= 3
+types: {"META":1,"RULE":2}
+head: {"docType":"SCH","client":"fb2f26b1afbeaa33","uuid":"effa1d0ea792b7f7","updateTime":1796392902731,"version":"1796392902731","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD"}}
+comps: 0
+
+==== SCH c593ec6c30c6307e title= undefined recs= 1
+types: {"META":1}
+head: {"docType":"SCH","client":"fb2f26b1afbeaa33","uuid":"c593ec6c30c6307e","updateTime":1796448346012,"version":"1796448346012","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD"}}
+comps: 0
+
+==== SCH d3aa5f63c1c41c8e title= undefined recs= 3
+types: {"META":1,"RULE":2}
+head: {"docType":"SCH","client":"fb2f26b1afbeaa33","uuid":"d3aa5f63c1c41c8e","updateTime":1796448583033,"version":"1796448583033","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD"}}
+comps: 0
+
+==== SCH_PAGE e5f8e46e71dc0646 title= undefined recs= 875
+types: {"META":1,"ELE_PLACEHOLDER":14,"COMPONENT":18,"ATTR":737,"WIRE":43,"LINE":62}
+head: {"docType":"SCH_PAGE","client":"fb2f26b1afbeaa33","uuid":"e5f8e46e71dc0646","updateTime":1796434909742,"version":"1796434909742","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":6147}}
+comps: 18
+
+==== SCH_PAGE 682ed45dda3eca22 title= undefined recs= 1
+types: {"META":1}
+head: {"docType":"SCH_PAGE","client":"fb2f26b1afbeaa33","uuid":"682ed45dda3eca22","updateTime":1796448346334,"version":"1796448346334","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD"}}
+comps: 0
+
+==== SCH_PAGE 81f817f4de4c638f title= undefined recs= 3679
+types: {"META":1,"LINE":402,"ELE_PLACEHOLDER":7,"COMPONENT":84,"ATTR":2926,"WIRE":259}
+head: {"docType":"SCH_PAGE","client":"fb2f26b1afbeaa33","uuid":"81f817f4de4c638f","updateTime":1797347615502,"version":"1797347615502","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57469}}
+comps: 84
+
+==== PCB 4c85113f2f6b52e8 title= undefined recs= 1266
+types: {"META":1,"PRIMITIVE":53,"CANVAS":1,"LAYER":60,"LAYER_PHYS":9,"ACTIVE_LAYER":1,"RULE_TEMPLATE":1,"RULE":16,"SILK_OPTS":2,"D3_ATTRIBUTE":1,"PREFERENCE":1,"PANELIZE":1,"RULE_SELECTOR":19,"NET":19,"ELE_PLACEHOLDER":41,"POLY":2,"PAD":4,"COMPONENT":17,"PAD_NET":58,"ATTR":57,"VIA":115,"LINE":785,"POUR":1,"STRING":1}
+head: {"docType":"PCB","client":"fb2f26b1afbeaa33","uuid":"4c85113f2f6b52e8","updateTime":1796436892595,"version":"1796436892595","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":12072}}
+comps: 17
+
+==== PCB 000e899bbf339f4e title= undefined recs= 2350
+types: {"META":1,"PRIMITIVE":54,"CANVAS":1,"LAYER":60,"LAYER_PHYS":9,"RULE_TEMPLATE":1,"RULE":16,"SILK_OPTS":2,"D3_ATTRIBUTE":1,"PREFERENCE":1,"PANELIZE":1,"NET":80,"ELE_PLACEHOLDER":404,"PAD":4,"COMPONENT":78,"PAD_NET":285,"ATTR":264,"RULE_SELECTOR":2,"POLY":1,"POUR":1,"STRING":31,"IMAGE":3,"ACTIVE_LAYER":1,"FILL":14,"VIA":176,"LINE":859}
+head: {"docType":"PCB","client":"fb2f26b1afbeaa33","uuid":"000e899bbf339f4e","updateTime":1797347614778,"version":"1797347614778","editVersion":"4.1.78","user":{},"_h":{"type":"DOCHEAD","ticket":57468}}
+comps: 78
+

@@ -1,0 +1,4 @@
+﻿const fs=require('fs');const dir='E:/比赛/挑战杯/_chk_lr_pcb2';const epru=fs.readdirSync(dir).find(f=>f.endsWith('.epru'));const s=fs.readFileSync(dir+'/'+epru,'utf8');
+const docs=[];let cur=null;for(const L of s.split(/\r?\n/)){if(!L)continue;const i=L.indexOf('||');if(i<0)continue;const h=JSON.parse(L.slice(0,i));const ds=L.slice(i+2).replace(/\|\s*$/,'');let d;try{d=JSON.parse(ds)}catch(e){d=ds}if(h.type==='DOCHEAD'){cur={head:{...d,_h:h},recs:[]};docs.push(cur)}else if(cur)cur.recs.push({h,d})}
+const pcb=docs.find(x=>x.head.docType==='PCB'&&x.head.uuid==='000e899bbf339f4e').recs;
+for(const r of pcb.filter(r=>r.h.type==='LINE'&&['12V_IN','V_COM','USB_VBUS','5V'].includes(r.d.netName))){const d=r.d;console.log(d.netName,d.layerId,'w'+d.width,'('+d.startX+','+d.startY+')->('+d.endX+','+d.endY+')')}

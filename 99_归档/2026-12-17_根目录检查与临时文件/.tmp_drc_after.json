@@ -1,0 +1,164 @@
+﻿{
+    "success":  true,
+    "result":  [
+                   {
+                       "name":  "Connection Error",
+                       "list":  [
+                                    {
+                                        "name":  "3V3",
+                                        "list":  [
+                                                     {
+                                                         "visible":  true,
+                                                         "errorType":  "Connection Error",
+                                                         "errorObjType":  "Track",
+                                                         "ruleName":  "Common",
+                                                         "obj1":  {
+                                                                      "typeName":  "Track",
+                                                                      "suffix":  "(3V3): e22169"
+                                                                  },
+                                                         "isFree":  false,
+                                                         "net":  "3V3",
+                                                         "explanation":  {
+                                                                             "str":  "{obj1} is disconnected from other objects of the same network",
+                                                                             "param":  {
+                                                                                           "obj1":  "Object 1",
+                                                                                           "type":  "ConnectError"
+                                                                                       },
+                                                                             "errData":  {
+                                                                                             "globalIndex":  "err6",
+                                                                                             "position":  {
+                                                                                                              "x":  195,
+                                                                                                              "y":  212
+                                                                                                          },
+                                                                                             "name":  "Common",
+                                                                                             "obj1":  "4654cad54e2eccd0",
+                                                                                             "obj1Type":  "Track",
+                                                                                             "net":  "3V3",
+                                                                                             "isFree":  false,
+                                                                                             "layerIds":  [
+                                                                                                              2
+                                                                                                          ],
+                                                                                             "errorType":  "No Connection",
+                                                                                             "obj1Suffix":  "(3V3): e22169"
+                                                                                         }
+                                                                         },
+                                                         "objs":  [
+                                                                      "4654cad54e2eccd0"
+                                                                  ],
+                                                         "globalIndex":  "err6",
+                                                         "pos":  {
+                                                                     "x":  195,
+                                                                     "y":  212
+                                                                 },
+                                                         "parentId":  "DRCTab|_|Errors|_|Connection Error|_|3V3"
+                                                     },
+                                                     {
+                                                         "visible":  true,
+                                                         "errorType":  "Connection Error",
+                                                         "errorObjType":  "SMD Pad",
+                                                         "ruleName":  "Common",
+                                                         "obj1":  {
+                                                                      "typeName":  "SMD Pad",
+                                                                      "suffix":  "(3V3): U4_16"
+                                                                  },
+                                                         "isFree":  false,
+                                                         "net":  "3V3",
+                                                         "explanation":  {
+                                                                             "str":  "{obj1} is disconnected from other objects of the same network",
+                                                                             "param":  {
+                                                                                           "obj1":  "Object 1",
+                                                                                           "type":  "ConnectError"
+                                                                                       },
+                                                                             "errData":  {
+                                                                                             "globalIndex":  "err7",
+                                                                                             "position":  {
+                                                                                                              "x":  207,
+                                                                                                              "y":  205.77
+                                                                                                          },
+                                                                                             "name":  "Common",
+                                                                                             "obj1":  "25697ef71b695396e44",
+                                                                                             "obj1Type":  "SMD Pad",
+                                                                                             "net":  "3V3",
+                                                                                             "isFree":  false,
+                                                                                             "layerIds":  [
+                                                                                                              1
+                                                                                                          ],
+                                                                                             "errorType":  "No Connection",
+                                                                                             "obj1Suffix":  "(3V3): U4_16"
+                                                                                         }
+                                                                         },
+                                                         "objs":  [
+                                                                      "25697ef71b695396e44"
+                                                                  ],
+                                                         "globalIndex":  "err7",
+                                                         "pos":  {
+                                                                     "x":  207,
+                                                                     "y":  205.77
+                                                                 },
+                                                         "parentId":  "DRCTab|_|Errors|_|Connection Error|_|3V3"
+                                                     }
+                                                 ],
+                                        "doNotTranslate":  true,
+                                        "count":  2,
+                                        "title":  "3V3 (2)",
+                                        "visible":  true
+                                    }
+                                ],
+                       "visible":  true,
+                       "count":  2,
+                       "title":  [
+                                     "Connection Error",
+                                     "(2)"
+                                 ]
+                   },
+                   {
+                       "name":  "Netlist Error",
+                       "list":  [
+                                    {
+                                        "name":  "Netlist Error",
+                                        "list":  [
+                                                     {
+                                                         "visible":  true,
+                                                         "errorType":  "Netlist Error",
+                                                         "errorObjType":  "Netlist Error",
+                                                         "ruleName":  "Import Changes",
+                                                         "ruleTypeName":  "Import Changes",
+                                                         "obj1":  {
+                                                                      "typeName":  "Schematic Netlist",
+                                                                      "suffix":  ""
+                                                                  },
+                                                         "obj2":  {
+                                                                      "typeName":  "PCB Netlist",
+                                                                      "suffix":  ""
+                                                                  },
+                                                         "objs":  [
+                                                                      "err5"
+                                                                  ],
+                                                         "explanation":  {
+                                                                             "str":  "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+                                                                             "param":  {
+
+                                                                                       }
+                                                                         },
+                                                         "globalIndex":  "err5",
+                                                         "parentId":  "DRCTab|_|Errors|_|Netlist Error|_|Netlist Error"
+                                                     }
+                                                 ],
+                                        "count":  1,
+                                        "title":  [
+                                                      "Netlist Error",
+                                                      "(1)"
+                                                  ],
+                                        "visible":  true
+                                    }
+                                ],
+                       "visible":  true,
+                       "count":  1,
+                       "title":  [
+                                     "Netlist Error",
+                                     "(1)"
+                                 ]
+                   }
+               ],
+    "windowId":  "cd807b0a-d9a8-4b48-896c-4007e360442f"
+}

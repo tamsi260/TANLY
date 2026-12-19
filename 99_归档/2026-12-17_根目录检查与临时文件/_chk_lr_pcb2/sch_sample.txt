@@ -1,0 +1,67 @@
+﻿SYMBOL sample doc keys 34
+
+COMP {"type":"COMPONENT","ticket":17894,"id":"237d129d5a305f4d"} {"partId":"KF301-5.0-2P.1","x":150,"y":-820,"rotation":0,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":null,"FootprintName":null,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":null}
+
+COMP {"type":"COMPONENT","ticket":18084,"id":"ec14ab6a45692d9d"} {"partId":"SWPA6045S100MT.1","x":260,"y":-840,"rotation":0,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":null,"FootprintName":null,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":3}
+
+COMP {"type":"COMPONENT","ticket":18128,"id":"a9a5a8ac59cd4130"} {"partId":"CL31A226KAHNNNE.1","x":220,"y":-770,"rotation":270,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":null,"FootprintName":null,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":6}
+
+COMP {"type":"COMPONENT","ticket":18169,"id":"7d6c4f12499f0814"} {"partId":"CL31A226KAHNNNE.1","x":310,"y":-770,"rotation":270,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":null,"FootprintName":null,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":9}
+
+ATTR {"type":"ATTR","ticket":17895,"id":"3f83008ecf33723f"} {"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":false,"italic":false,"underline":false,"align":null,"value":"5b51cda07483267d","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"237d129d5a305f4d","zIndex":1,"locked":false}
+
+ATTR {"type":"ATTR","ticket":17896,"id":"3e83e2ff20181f43"} {"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"c34bb1bfff782283","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"237d129d5a305f4d","zIndex":-2}
+
+ATTR {"type":"ATTR","ticket":17898,"id":"0643904cad0ee2c7"} {"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"yes","keyVisible":null,"valueVisible":null,"key":"Add into BOM","fillColor":null,"parentId":"237d129d5a305f4d","zIndex":-4}
+
+ATTR {"type":"ATTR","ticket":17899,"id":"127475d912b2c226"} {"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"yes","keyVisible":null,"valueVisible":null,"key":"Convert to PCB","fillColor":null,"parentId":"237d129d5a305f4d","zIndex":-3}
+
+ATTR {"type":"ATTR","ticket":17900,"id":"2aa9319ff81d020d"} {"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Footprint","fillColor":null,"parentId":"237d129d5a305f4d","zIndex":-1}
+
+ATTR {"type":"ATTR","ticket":17901,"id":"6c805e37ba28a2f1"} {"x":140,"y":-835,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":false,"italic":false,"underline":false,"align":null,"value":"J_PWR","keyVisible":null,"valueVisible":true,"key":"Designator","fillColor":null,"parentId":"237d129d5a305f4d","zIndex":2,"locked":false}
+
+ATTR {"type":"ATTR","ticket":17902,"id":"d546ed2ee68afb1b"} {"x":140,"y":-795,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"={Manufacturer Part}","keyVisible":null,"valueVisible":true,"key":"Name","fillColor":null,"parentId":"237d129d5a305f4d","zIndex":35}
+
+ATTR {"type":"ATTR","ticket":17903,"id":"8a91dfc486fdd064"} {"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Reuse Block","fillColor":null,"parentId":"237d129d5a305f4d","zIndex":37}
+
+ATTR {"type":"ATTR","ticket":17904,"id":"0019f1cb140d7ce8"} {"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Group ID","fillColor":null,"parentId":"237d129d5a305f4d","zIndex":38}
+
+ATTR {"type":"ATTR","ticket":17905,"id":"d04fd849ae941e41"} {"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Channel ID","fillColor":null,"parentId":"237d129d5a305f4d","zIndex":39}
+
+ATTR {"type":"ATTR","ticket":17913,"id":"e5b22a0f004b34b2"} {"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"KEFA(科发)","keyVisible":null,"valueVisible":null,"key":"Manufacturer","fillColor":null,"parentId":"237d129d5a305f4d","zIndex":12}
+
+ATTR {"type":"ATTR","ticket":17914,"id":"c7c30d663c3ea62e"} {"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"KF301-5.0-2P","keyVisible":null,"valueVisible":null,"key":"Manufacturer Part","fillColor":null,"parentId":"237d129d5a305f4d","zIndex":13}
+
+ATTR {"type":"ATTR","ticket":17915,"id":"8ae0d85848a12a49"} {"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"LCSC","keyVisible":null,"valueVisible":null,"key":"Supplier","fillColor":null,"parentId":"237d129d5a305f4d","zIndex":17}
+
+ATTR {"type":"ATTR","ticket":17916,"id":"ed23acdd7c5cf51d"} {"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"C474881","keyVisible":null,"valueVisible":null,"key":"Supplier Part","fillColor":null,"parentId":"237d129d5a305f4d","zIndex":11}
+
+WIRE {"type":"WIRE","ticket":17937,"id":"41ca2d8bb108d46a"} {"zIndex":null}
+
+WIRE {"type":"WIRE","ticket":17941,"id":"f2f106818a5b2a39"} {"zIndex":null}
+
+WIRE {"type":"WIRE","ticket":18120,"id":"b117194cebf0051f"} {"zIndex":4}
+
+WIRE {"type":"WIRE","ticket":18124,"id":"edf71d0b05b921e2"} {"zIndex":5}
+
+WIRE {"type":"WIRE","ticket":18161,"id":"96010b0ddcabf5b8"} {"zIndex":7}
+
+LINE {"type":"LINE","ticket":12569,"id":"5e8012ca9d3151f2"} ""
+
+LINE {"type":"LINE","ticket":12573,"id":"77e9dacb2ca56ee9"} ""
+
+LINE {"type":"LINE","ticket":12616,"id":"ebdfcf58e2d47de2"} ""
+
+LINE {"type":"LINE","ticket":12620,"id":"503e06134573a97a"} ""
+
+ELEP {"type":"ELE_PLACEHOLDER","ticket":17893,"id":"placeholder1"} {"dataType":"COMPONENT","max":57}
+
+ELEP {"type":"ELE_PLACEHOLDER","ticket":17894,"id":"placeholder2"} {"dataType":"ATTR","max":2700}
+
+ELEP {"type":"ELE_PLACEHOLDER","ticket":18119,"id":"placeholder3"} {"dataType":"WIRE","max":138}
+
+ELEP {"type":"ELE_PLACEHOLDER","ticket":39324,"id":"placeholder4"} {"dataType":"ATTR","max":240}
+
+comps: 84
+symbol field sample: {"partId":"KF301-5.0-2P.1","x":150,"y":-820,"rotation":0,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":null,"FootprintName":null,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":null}
+

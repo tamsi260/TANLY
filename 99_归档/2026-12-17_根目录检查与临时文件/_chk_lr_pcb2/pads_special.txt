@@ -1,0 +1,225 @@
+﻿
+===== FP U1_ams1117 ea1b81c337718646 recs 120
+PAD id e10 num 1 cx 53.395 cy -59.055 padAngle 0 relAngle 0 layer 1
+  defaultPad {"padType":"RECT","width":62.008,"height":26.457,"radius":0}
+  specialPad [] padOffset 0.003 0.005 hole {"holeType":"ROUND","width":0,"height":0}
+PAD id e11 num 3 cx 53.395 cy 59.055 padAngle 0 relAngle 0 layer 1
+  defaultPad {"padType":"RECT","width":62.008,"height":26.457,"radius":0}
+  specialPad [] padOffset 0.003 0.005 hole {"holeType":"ROUND","width":0,"height":0}
+PAD id e12 num 2 cx -53.395 cy -0.005 padAngle 90 relAngle 90 layer 1
+  defaultPad {"padType":"POLYGON","path":[-89.89,37.395,"L",-16.89,37.395,-15.137,37.353,-13.388,37.23,-11.646,37.025,-9.916,36.739,-8.201,36.371,-6.506,35.924,-4.833,35.398,-3.187,34.794,-1.571,34.113,0.012,33.358,1.557,32.529,3.062,31.628,4.523,30.658,5.937,29.621,7.3,28.519,8.611,27.353,9.865,26.128,11.061,24.845,12.195,23.508,13.265,22.119,14.269,20.681,15.204,19.198,16.069,17.672,16.862,16.108,17.58,12.986,84.404,12.986,84.404,-12.998,17.58,-12.998,16.862,-16.122,16.069,-17.686,15.204,-19.212,14.269,-20.695,13.265,-22.133,12.195,-23.522,11.061,-24.859,9.865,-26.142,8.611,-27.367,7.3,-28.533,5.937,-29.635,4.523,-30.672,3.062,-31.642,1.557,-32.543,0.012,-33.372,-1.571,-34.127,-3.187,-34.808,-4.833,-35
+  specialPad [] padOffset -0.001 -0.004 hole {"holeType":"ROUND","width":0,"height":0}
+
+===== FP J_USB_typeC 5322eecf00ae4b0c recs 172
+PAD id e27 num B8 cx -68.9 cy 97.405 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":11.811,"height":51.181,"radius":0}
+  specialPad [] padOffset 0 0.001 hole {"holeType":"ROUND","width":0,"height":0}
+PAD id e28 num A5 cx -49.21 cy 97.405 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":11.811,"height":51.181,"radius":0}
+  specialPad [] padOffset 0 0.001 hole {"holeType":"ROUND","width":0,"height":0}
+PAD id e29 num B7 cx -29.53 cy 97.405 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":11.811,"height":51.181,"radius":0}
+  specialPad [] padOffset 0 0.002 hole {"holeType":"ROUND","width":0,"height":0}
+PAD id e30 num A6 cx -9.84 cy 97.405 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":11.811,"height":51.181,"radius":0}
+  specialPad [] padOffset 0 0.001 hole {"holeType":"ROUND","width":0,"height":0}
+PAD id e31 num A7 cx 9.84 cy 97.405 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":11.811,"height":51.181,"radius":0}
+  specialPad [] padOffset 0 0.002 hole {"holeType":"ROUND","width":0,"height":0}
+PAD id e32 num B6 cx 29.53 cy 97.405 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":11.811,"height":51.181,"radius":0}
+  specialPad [] padOffset 0 0.001 hole {"holeType":"ROUND","width":0,"height":0}
+PAD id e33 num A8 cx 49.2 cy 97.405 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":11.811,"height":51.181,"radius":0}
+  specialPad [] padOffset 0 0.001 hole {"holeType":"ROUND","width":0,"height":0}
+PAD id e34 num B5 cx 68.9 cy 97.405 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":11.811,"height":51.181,"radius":0}
+  specialPad [] padOffset 0 0.001 hole {"holeType":"ROUND","width":0,"height":0}
+PAD id e35 num A1B12 cx -125.98 cy 97.405 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"POLYGON","path":[-114.172,71.817,"L",-114.172,122.999,-125.983,122.999,-125.983,122.993,-137.793,122.993,-137.793,71.811,-125.982,71.811,-125.982,71.817,-114.172,71.817]}
+  specialPad [] padOffset -0.002 0 hole {"holeType":"ROUND","width":0,"height":0}
+PAD id e36 num B1A12 cx 125.99 cy 97.405 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"POLYGON","path":[114.173,122.999,"L",114.173,71.819,125.984,71.819,125.985,71.819,137.796,71.819,137.796,122.999,125.985,122.999,125.984,122.999,114.173,122.999]}
+  specialPad [] padOffset -0.005 0.004 hole {"holeType":"ROUND","width":0,"height":0}
+PAD id e37 num B4A9 cx 94.5 cy 97.405 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"POLYGON","path":[106.306,71.819,"L",106.306,122.999,94.495,122.999,94.494,122.999,82.683,122.999,82.683,71.819,94.494,71.819,94.495,71.819,106.306,71.819]}
+  specialPad [] padOffset -0.005 0.004 hole {"holeType":"ROUND","width":0,"height":0}
+PAD id e38 num A4B9 cx -94.49 cy 97.405 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"POLYGON","path":[-82.676,71.813,"L",-82.676,122.993,-94.488,122.993,-94.488,122.992,-106.297,122.992,-106.297,71.812,-94.485,71.812,-94.485,71.813,-82.676,71.813]}
+  specialPad [] padOffset 0.004 -0.002 hole {"holeType":"ROUND","width":0,"height":0}
+PAD id e57 num 2 cx 170.28 cy -97.405 padAngle 0 relAngle 90 layer 12
+  defaultPad {"padType":"OVAL","width":47.244,"height":70.866}
+  specialPad [] padOffset -0.006 -0.007 hole {"holeType":"SLOT","width":47.244,"height":31.496}
+PAD id e58 num 1 cx 170.28 cy 67.155 padAngle 0 relAngle 90 layer 12
+  defaultPad {"padType":"OVAL","width":47.244,"height":78.74}
+  specialPad [] padOffset -0.006 -0.003 hole {"holeType":"SLOT","width":59.055,"height":31.496}
+PAD id e59 num 4 cx -170.28 cy 67.155 padAngle 0 relAngle 90 layer 12
+  defaultPad {"padType":"OVAL","width":47.244,"height":78.74}
+  specialPad [] padOffset 0.006 -0.004 hole {"holeType":"SLOT","width":59.055,"height":31.496}
+PAD id e60 num 3 cx -170.28 cy -97.405 padAngle 0 relAngle 90 layer 12
+  defaultPad {"padType":"OVAL","width":47.244,"height":70.866}
+  specialPad [] padOffset 0.006 -0.007 hole {"holeType":"SLOT","width":47.244,"height":31.496}
+
+===== FP J_LED 2045c626374cc6a4 recs 73
+PAD id e12 num 8 cx 275.59 cy 123.031 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":35.433,"height":118.11,"radius":0}
+  specialPad [] padOffset 0.003 -0.003 hole null
+PAD id e13 num 7 cx 196.85 cy 123.031 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":35.433,"height":118.11,"radius":0}
+  specialPad [] padOffset 0.003 -0.003 hole null
+PAD id e14 num 6 cx 118.11 cy 123.031 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":35.433,"height":118.11,"radius":0}
+  specialPad [] padOffset -0.002 -0.001 hole null
+PAD id e15 num 5 cx 39.37 cy 123.031 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":35.433,"height":118.11,"radius":0}
+  specialPad [] padOffset -0.002 -0.001 hole null
+PAD id e16 num 10 cx -366.143 cy -123.03 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":31.496,"height":125.984,"radius":0}
+  specialPad [] padOffset -0.002 0.002 hole null
+PAD id e17 num 9 cx 366.143 cy -123.031 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":31.496,"height":125.984,"radius":0}
+  specialPad [] padOffset -0.004 0.002 hole null
+PAD id e18 num 4 cx -39.37 cy 123.031 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":35.433,"height":118.11,"radius":0}
+  specialPad [] padOffset -0.002 0 hole null
+PAD id e19 num 3 cx -118.11 cy 123.031 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":35.433,"height":118.11,"radius":0}
+  specialPad [] padOffset 0.005 0 hole null
+PAD id e20 num 2 cx -196.85 cy 123.031 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":35.433,"height":118.11,"radius":0}
+  specialPad [] padOffset 0.005 0 hole null
+PAD id e21 num 1 cx -275.59 cy 123.031 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":35.433,"height":118.11,"radius":0}
+  specialPad [] padOffset 0.005 0 hole null
+
+===== FP J_TRIG eda49a651927ffa9 recs 44
+PAD id e11 num 1 cx -100 cy 0 padAngle 0 relAngle 0 layer 12
+  defaultPad {"padType":"RECT","width":59.055,"height":59.055,"radius":0}
+  specialPad [] padOffset 0 0 hole {"holeType":"ROUND","width":39.37,"height":39.37}
+PAD id e12 num 2 cx 0 cy 0 padAngle 0 relAngle 0 layer 12
+  defaultPad {"padType":"ELLIPSE","width":59.055,"height":59.055}
+  specialPad [] padOffset 0 0 hole {"holeType":"ROUND","width":39.37,"height":39.37}
+PAD id e13 num 3 cx 100 cy 0 padAngle 0 relAngle 0 layer 12
+  defaultPad {"padType":"ELLIPSE","width":59.055,"height":59.055}
+  specialPad [] padOffset 0 0 hole {"holeType":"ROUND","width":39.37,"height":39.37}
+
+===== FP PZ254 b44b7360e0d23932 recs 53
+PAD id e16 num 1 cx -350 cy 0 padAngle 0 relAngle 0 layer 12
+  defaultPad {"padType":"RECT","width":59.055,"height":59.055,"radius":0}
+  specialPad [] padOffset 0 0 hole {"holeType":"ROUND","width":39.37,"height":39.37}
+PAD id e17 num 2 cx -250 cy 0 padAngle 0 relAngle 0 layer 12
+  defaultPad {"padType":"ELLIPSE","width":59.055,"height":59.055}
+  specialPad [] padOffset 0 0 hole {"holeType":"ROUND","width":39.37,"height":39.37}
+PAD id e18 num 3 cx -150 cy 0 padAngle 0 relAngle 0 layer 12
+  defaultPad {"padType":"ELLIPSE","width":59.055,"height":59.055}
+  specialPad [] padOffset 0 0 hole {"holeType":"ROUND","width":39.37,"height":39.37}
+PAD id e19 num 4 cx -50 cy 0 padAngle 0 relAngle 0 layer 12
+  defaultPad {"padType":"ELLIPSE","width":59.055,"height":59.055}
+  specialPad [] padOffset 0 0 hole {"holeType":"ROUND","width":39.37,"height":39.37}
+PAD id e20 num 5 cx 50 cy 0 padAngle 0 relAngle 0 layer 12
+  defaultPad {"padType":"ELLIPSE","width":59.055,"height":59.055}
+  specialPad [] padOffset 0 0 hole {"holeType":"ROUND","width":39.37,"height":39.37}
+PAD id e21 num 6 cx 150 cy 0 padAngle 0 relAngle 0 layer 12
+  defaultPad {"padType":"ELLIPSE","width":59.055,"height":59.055}
+  specialPad [] padOffset 0 0 hole {"holeType":"ROUND","width":39.37,"height":39.37}
+PAD id e22 num 7 cx 250 cy 0 padAngle 0 relAngle 0 layer 12
+  defaultPad {"padType":"ELLIPSE","width":59.055,"height":59.055}
+  specialPad [] padOffset 0 0 hole {"holeType":"ROUND","width":39.37,"height":39.37}
+PAD id e23 num 8 cx 350 cy 0 padAngle 0 relAngle 0 layer 12
+  defaultPad {"padType":"ELLIPSE","width":59.055,"height":59.055}
+  specialPad [] padOffset 0 0 hole {"holeType":"ROUND","width":39.37,"height":39.37}
+
+===== FP U4 d21940a0c9140309 recs 88
+PAD id e36 num 1 cx -175 cy -107.7 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"OVAL","width":23.701,"height":77.598}
+  specialPad [] padOffset 0 0.003 hole null
+PAD id e37 num 2 cx -125 cy -107.7 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"OVAL","width":23.701,"height":77.598}
+  specialPad [] padOffset 0 0.003 hole null
+PAD id e38 num 3 cx -75 cy -107.7 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"OVAL","width":23.701,"height":77.598}
+  specialPad [] padOffset 0 0.003 hole null
+PAD id e39 num 4 cx -25 cy -107.7 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"OVAL","width":23.701,"height":77.598}
+  specialPad [] padOffset 0 0.003 hole null
+PAD id e40 num 5 cx 25 cy -107.7 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"OVAL","width":23.701,"height":77.598}
+  specialPad [] padOffset 0 0.003 hole null
+PAD id e41 num 6 cx 75 cy -107.7 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"OVAL","width":23.701,"height":77.598}
+  specialPad [] padOffset 0 0.003 hole null
+PAD id e42 num 7 cx 125 cy -107.7 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"OVAL","width":23.701,"height":77.598}
+  specialPad [] padOffset 0 0.003 hole null
+PAD id e43 num 8 cx 175 cy -107.7 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"OVAL","width":23.701,"height":77.598}
+  specialPad [] padOffset 0 0.003 hole null
+PAD id e44 num 16 cx -175 cy 107.7 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"OVAL","width":23.701,"height":77.598}
+  specialPad [] padOffset 0 -0.003 hole null
+PAD id e45 num 15 cx -125 cy 107.7 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"OVAL","width":23.701,"height":77.598}
+  specialPad [] padOffset 0 -0.003 hole null
+PAD id e46 num 14 cx -75 cy 107.7 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"OVAL","width":23.701,"height":77.598}
+  specialPad [] padOffset 0 -0.003 hole null
+PAD id e47 num 13 cx -25 cy 107.7 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"OVAL","width":23.701,"height":77.598}
+  specialPad [] padOffset 0 -0.003 hole null
+PAD id e48 num 12 cx 25 cy 107.7 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"OVAL","width":23.701,"height":77.598}
+  specialPad [] padOffset 0 -0.003 hole null
+PAD id e49 num 11 cx 75 cy 107.7 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"OVAL","width":23.701,"height":77.598}
+  specialPad [] padOffset 0 -0.003 hole null
+PAD id e50 num 10 cx 125 cy 107.7 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"OVAL","width":23.701,"height":77.598}
+  specialPad [] padOffset 0 -0.003 hole null
+PAD id e51 num 9 cx 175 cy 107.7 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"OVAL","width":23.701,"height":77.598}
+  specialPad [] padOffset 0 -0.003 hole null
+
+===== FP TLV9064 d1c8b5e984db83fc recs 83
+PAD id e32 num 1 cx -76.77 cy -110.24 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":15.748,"height":66.929,"radius":0}
+  specialPad [] padOffset 0.003 0.002 hole null
+PAD id e33 num 2 cx -51.18 cy -110.24 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":15.748,"height":66.929,"radius":0}
+  specialPad [] padOffset 0.003 0.001 hole null
+PAD id e34 num 3 cx -25.59 cy -110.24 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":15.748,"height":66.929,"radius":0}
+  specialPad [] padOffset 0.003 0.001 hole null
+PAD id e35 num 4 cx 0 cy -110.24 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":15.748,"height":66.929,"radius":0}
+  specialPad [] padOffset 0.003 0 hole null
+PAD id e36 num 5 cx 25.59 cy -110.24 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":15.748,"height":66.929,"radius":0}
+  specialPad [] padOffset 0.003 -0.001 hole null
+PAD id e37 num 6 cx 51.18 cy -110.24 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":15.748,"height":66.929,"radius":0}
+  specialPad [] padOffset 0.003 -0.001 hole null
+PAD id e38 num 7 cx 76.77 cy -110.24 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":15.748,"height":66.929,"radius":0}
+  specialPad [] padOffset 0.004 -0.002 hole null
+PAD id e39 num 8 cx 76.77 cy 110.24 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":15.748,"height":66.929,"radius":0}
+  specialPad [] padOffset -0.004 -0.002 hole null
+PAD id e40 num 9 cx 51.18 cy 110.24 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":15.748,"height":66.929,"radius":0}
+  specialPad [] padOffset -0.003 -0.001 hole null
+PAD id e41 num 10 cx 25.59 cy 110.24 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":15.748,"height":66.929,"radius":0}
+  specialPad [] padOffset -0.003 -0.001 hole null
+PAD id e42 num 11 cx 0 cy 110.24 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":15.748,"height":66.929,"radius":0}
+  specialPad [] padOffset -0.003 0 hole null
+PAD id e43 num 12 cx -25.59 cy 110.24 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":15.748,"height":66.929,"radius":0}
+  specialPad [] padOffset -0.003 0.001 hole null
+PAD id e44 num 13 cx -51.18 cy 110.24 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":15.748,"height":66.929,"radius":0}
+  specialPad [] padOffset -0.003 0.001 hole null
+PAD id e45 num 14 cx -76.77 cy 110.24 padAngle 0 relAngle 90 layer 1
+  defaultPad {"padType":"RECT","width":15.748,"height":66.929,"radius":0}
+  specialPad [] padOffset -0.003 0.002 hole null
+

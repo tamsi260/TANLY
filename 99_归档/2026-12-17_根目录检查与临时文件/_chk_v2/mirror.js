@@ -1,0 +1,5 @@
+﻿const fs=require('fs');const dir='E:/比赛/挑战杯/_chk_v2';const epru=fs.readdirSync(dir).find(f=>f.endsWith('.epru'));const s=fs.readFileSync(dir+'/'+epru,'utf8');
+const docs=[];let cur=null;for(const L of s.split(/\r?\n/)){if(!L)continue;const i=L.indexOf('||');if(i<0)continue;const h=JSON.parse(L.slice(0,i));const ds=L.slice(i+2).replace(/\|\s*$/,'');let d;try{d=JSON.parse(ds)}catch(e){d=ds}if(h.type==='DOCHEAD'){cur={head:{...d,_h:h},recs:[]};docs.push(cur)}else if(cur)cur.recs.push({h,d})}
+const page=docs.find(x=>x.head.docType==='SCH_PAGE' && x.head.uuid==='81f817f4de4c638f');
+const attrsByParent={}; for(const r of page.recs.filter(r=>r.h.type==='ATTR'&&r.d)){(attrsByParent[r.d.parentId]=attrsByParent[r.d.parentId]||[]).push(r.d)}
+for(const c of page.recs.filter(r=>r.h.type==='COMPONENT')){ const at=attrsByParent[c.h.id]||[]; const g=k=>{const a=at.find(x=>x.key===k);return a?a.value:null}; const des=g('Designator'); if(['J_MCU_L','J_MCU_R','J_USB','U7','J_LED','J_PWR','U4','U5','U6','RPD4','L1'].includes(des)) console.log(des,'x',c.d.x,'y',c.d.y,'rot',c.d.rotation,'mirror',c.d.isMirror,'partId',c.d.partId); }

@@ -1,0 +1,91 @@
+﻿=== board-level PAD recs ===
+{"type":"PAD","ticket":23552,"id":"3f0fab6bba65f5ba"} {"partitionId":"","groupId":0,"netName":"","layerId":12,"num":"MH1","centerX":1170,"centerY":1170,"padAngle":0,"hole":{"holeType":"ROUND","width":126,"height":126,"cornerRadius":11.811},"defaultPad":{"padType":"ELLIPSE","width":140,"height":140},"specialPad":[],"padOffsetX":0,"padOffsetY":0,"relativeAngle":0,"plated":false,"padType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"topPasteExpansion":null,"bottomPasteExpansion":null,"locked":false,"zIndex":-1,"connectMode":null,"s
+{"type":"PAD","ticket":23553,"id":"c3cef4f9f0b242eb"} {"partitionId":"","groupId":0,"netName":"","layerId":12,"num":"MH2","centerX":4767,"centerY":1170,"padAngle":0,"hole":{"holeType":"ROUND","width":126,"height":126,"cornerRadius":11.811},"defaultPad":{"padType":"ELLIPSE","width":140,"height":140},"specialPad":[],"padOffsetX":0,"padOffsetY":0,"relativeAngle":0,"plated":false,"padType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"topPasteExpansion":null,"bottomPasteExpansion":null,"locked":false,"zIndex":-1,"connectMode":null,"s
+{"type":"PAD","ticket":23554,"id":"834f0b8db50d45c3"} {"partitionId":"","groupId":0,"netName":"","layerId":12,"num":"MH3","centerX":4767,"centerY":3507,"padAngle":0,"hole":{"holeType":"ROUND","width":126,"height":126,"cornerRadius":11.811},"defaultPad":{"padType":"ELLIPSE","width":140,"height":140},"specialPad":[],"padOffsetX":0,"padOffsetY":0,"relativeAngle":0,"plated":false,"padType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"topPasteExpansion":null,"bottomPasteExpansion":null,"locked":false,"zIndex":-1,"connectMode":null,"s
+{"type":"PAD","ticket":23555,"id":"24431c3b896b15d7"} {"partitionId":"","groupId":0,"netName":"","layerId":12,"num":"MH4","centerX":1170,"centerY":3507,"padAngle":0,"hole":{"holeType":"ROUND","width":126,"height":126,"cornerRadius":11.811},"defaultPad":{"padType":"ELLIPSE","width":140,"height":140},"specialPad":[],"padOffsetX":0,"padOffsetY":0,"relativeAngle":0,"plated":false,"padType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"topPasteExpansion":null,"bottomPasteExpansion":null,"locked":false,"zIndex":-1,"connectMode":null,"s
+=== RULE records ===
+["RULE","SAFE","copperThickness1oz"] {"ruleState":"DEFAULT","ruleContext":{"unit":"mm","isForAll":"ALL","safeSpacing":[{"layerId":1,"isOpen":true,"content":[[4.0157],[5.9843,5.9843],[5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843
+["RULE","SAFE","copperThickness2oz"] {"ruleState":"NORMAL","ruleContext":{"unit":"mm","isForAll":"ALL","safeSpacing":[{"layerId":1,"isOpen":true,"content":[[7.9921],[5.9843,5.9843],[5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,5.9843,5.9843,5.9843],[5.9843,5.9843,5.9843,
+["RULE","OTHER","otherClearance"] {"ruleState":"DEFAULT","ruleContext":{"unit":"mm","deviceClearance":0,"thru2SmdClearance":0,"holeClearance":11.811}}
+["RULE","CREEPAGE","creepage"] {"ruleState":"DEFAULT","ruleContext":{"unit":"mm","creepageDistance":0,"ignoreLayer":true}}
+["RULE","TRACK","copperThickness1oz"] {"ruleState":"DEFAULT","ruleContext":{"unit":"mm","track":{"isOpen":true,"content":[{"layerId":1,"stroMin":5,"stroDef":10,"stroMax":100}]}}}
+["RULE","TRACK","copperThickness2oz"] {"ruleState":"NORMAL","ruleContext":{"unit":"mm","track":{"isOpen":true,"content":[{"layerId":1,"stroMin":7.9921,"stroDef":10,"stroMax":100}]}}}
+["RULE","NET_LENGTH","netLength"] {"ruleState":"DEFAULT","ruleContext":{"unit":"mm","netLenMin":0,"netLenMax":0}}
+["RULE","NET_LENGTH_TOLERANCE","netLengthTolerance"] {"ruleState":"DEFAULT","ruleContext":{"unit":"mm","netLengthTolerance":1000}}
+["RULE","DIFFER_ENTAIL","differentialPair"] {"ruleState":"DEFAULT","ruleContext":{"unit":"mm","stroWidth":{"isOpen":true,"content":[{"layerId":1,"stroMin":5,"stroMax":100,"stroDef":10}]},"spacing":{"isOpen":true,"content":[{"layerId":1,"spacMin":6,"spacDef":6}]},"differPairLenTolerMax":10,"toleranceUnit":"mm"}}
+["RULE","BLIND","blindVia"] {"ruleState":"DEFAULT","ruleContext":{"blinds":{"content":[]}}}
+["RULE","RADIUS","viaSize"] {"ruleState":"DEFAULT","ruleContext":{"unit":"mm","minRadius":9.8425,"defRadius":12.0079,"maxRadius":196.8504,"minInner":5.9055,"defInner":6.0039,"maxInner":124.0157}}
+["RULE","PLANE","innerPlane"] {"ruleState":"DEFAULT","ruleContext":{"unit":"mm","mulPad":{"isOpen":true,"content":[{"layerId":1,"connType":"DIVERGENCE","spoSpac":10,"spoWidth":10,"spoAng":90}]}}}
+["RULE","COPPER","copperRegion"] {"ruleState":"DEFAULT","ruleContext":{"unit":"mm","sglPad":{"isOpen":true,"content":[{"layerId":1,"connType":"DIVERGENCE","spoSpac":10,"spoWidth":10,"spoAng":90}]},"mulPad":{"isOpen":true,"content":[{"layerId":1,"connType":"DIVERGENCE","spoSpac":10,"spoWidth":10,"spoAng":90}]},"track":{"isOpen":true
+["RULE","PASTE","pasteMaskExpansion"] {"ruleState":"DEFAULT","ruleContext":{"unit":"mm","padTopExpan":0,"padBotExpan":0,"testPointTopExpan":-1000,"testPointBotExpan":-1000}}
+["RULE","SOLDER","solderMaskExpansion"] {"ruleState":"DEFAULT","ruleContext":{"unit":"mm","padTopExpan":2,"padBotExpan":2,"viaTopExpan":-1000,"viaBotExpan":-1000,"testPointTopExpan":2,"testPointBotExpan":2}}
+["RULE","AUTO_ROUTER","Common"] {"ruleState":"DEFAULT","ruleContext":{"routingCorner":"L45","isKeep":1,"viaQuantity":"LESS","routingEffectPriority":"COMPLETION_FIRST","layers":[1,2,12],"ignoreNets":[]}}
+=== RULE_SELECTOR ===
+["RULE_SELECTOR",["NET","VREF_4"]] ""
+["RULE_SELECTOR",["REGION","db6305cd1ae039a5"]] ""
+=== per-net line widths ===
+12V_IN {"L1:w32":4,"L1:w16":7}
+V_COM {"L1:w32":14}
+5V {"L1:w10":29,"L2:w10":3}
+3V3 {"L1:w10":21,"L2:w10":10}
+GND {"L1:w28":14,"L1:w12":120,"L1:w10":12,"L1:w8":8,"L2:w8":3,"L2:w12":28}
+CH1_N {"L1:w32":6,"L2:w32":5}
+CH2_N {"L1:w32":3,"L2:w32":6}
+CH3_N {"L1:w32":2,"L2:w32":6}
+CH4_N {"L1:w32":3,"L2:w32":5}
+CH5_N {"L1:w32":5}
+CH6_N {"L1:w32":5}
+CH7_N {"L1:w32":11}
+ISENSE_1 {"L1:w32":1,"L1:w8":5}
+ISENSE_5 {"L1:w32":1,"L1:w8":5}
+GATE_1 {"L1:w8":1}
+FB_1 {"L1:w8":4,"L2:w8":3}
+VREF_1 {"L1:w8":7,"L2:w8":1}
+V_DAC {"L1:w8":6}
+USB_VBUS {"L1:w10":18}
+USB_DP {"L1:w6":12}
+USB_DM {"L1:w6":9}
+USART1_TX {"L1:w8":6,"L2:w8":13}
+USART1_RX {"L1:w8":9}
+I2C_SDA {"L1:w8":18}
+I2C_SCL {"L1:w8":16}
+=== strings ===
+L3 4592 2915 "+12V" size 32 rot undefined
+L3 1150 2917 "PA2" size 30 rot undefined
+L3 1150 2817 "PA3" size 30 rot undefined
+L3 1150 2717 "PA4" size 30 rot undefined
+L3 1150 2617 "PA5" size 30 rot undefined
+L3 1150 2517 "PA6" size 30 rot undefined
+L3 1150 2417 "PA7" size 30 rot undefined
+L3 1150 2317 "3V3" size 30 rot undefined
+L3 1150 2217 "GND" size 30 rot undefined
+L3 1700 2100 "STM32F103C8T6" size 44 rot undefined
+L3 1400 1120 "USB-C  (CH340N)" size 36 rot undefined
+L3 1150 2047 "PB12" size 30 rot undefined
+L3 1150 1947 "PB13" size 30 rot undefined
+L3 1150 1847 "PB14" size 30 rot undefined
+L3 1150 1747 "PB15" size 30 rot undefined
+L3 1150 1647 "PB8" size 30 rot undefined
+L3 1150 1547 "PB9" size 30 rot undefined
+L3 1150 1447 "5V" size 30 rot undefined
+L3 1150 1347 "GND" size 30 rot undefined
+L3 1150 3261 "OUT" size 30 rot undefined
+L3 4520 2640 "LED  1-8" size 35 rot undefined
+L3 4000 865 "LED电驱板" size 200 rot undefined
+L3 4380 755 "向进教授 指导" size 80 rot undefined
+L3 4455 645 "唐刘亿 制作" size 80 rot undefined
+L3 3770 560 "2026 ALL RIGHTS RESERVED" size 60 rot undefined
+L3 2420 3585 "7-CH LED DRIVER  100x80mm" size 38 rot undefined
+L3 1150 3161 "IN" size 30 rot undefined
+L3 1150 3061 "GND" size 30 rot undefined
+L3 4592 3110 "GND" size 32 rot undefined
+L3 4510 1790 "1  V_COM" size 30 rot undefined
+L3 4490 2540 "8  CH7" size 30 rot undefined
+=== IMAGE ===
+{"partitionId":"","groupId":0,"layerId":4,"startX":4875,"startY":1190,"width":635.664,"height":636.106,"angle":0,"mirror":false,"path":[[-12,762.8658,"C",-195.159,748.9042,-345.7878,690.0167,-476.1507,581.4087,"C",-915.8811,215.06,-837.7782,-481.0505,-328,-739.0186,"C",116.8585,-964.1348,659.5626,-726.3554,794.563,-247.1809,"C",936.973,258.2933,560.5827,759.8579,36.5,762.9872,"C",12.575,763.1301,-
+{"partitionId":"","groupId":0,"layerId":4,"startX":4185,"startY":1185,"width":1675,"height":638.2284,"angle":0,"mirror":false,"path":[[-695.1075,375.1458,"C",-701.3683,372.5703,-704.3428,370.6135,-714.5,362.388,"C",-726.8989,352.3471,-730.7172,342.9976,-731.4167,320.9658,"C",-732.0282,301.7065,-733.7883,297.5983,-751.9226,273.1045,"C",-768.9816,250.0632,-774.1453,242.7281,-795.9944,210.5,"C",-807.
+{"partitionId":"","groupId":0,"layerId":4,"startX":3060,"startY":3610,"width":1982.9528,"height":1955,"angle":0,"mirror":false,"path":[[460.4969,889.6718,"C",451.4587,886.1281,439.1792,877.1041,429.4931,866.8876,"C",418.9666,855.7847,405.0838,840.4209,397.969,832.0003,"C",394.4836,827.8753,389.8016,822.468,387.5645,819.9841,"C",385.3274,817.5001,379.2382,810.4126,374.033,804.2341,"C",365.074,793.5
+=== components near/over edge (outline 1000,528 - 4937,3677) ===
+EDGE/OVER: J_USB 5322eecf00ae4b0c bbox(963,606,1287,1001) pos 1164 800
+EDGE/OVER: J_PWR 2ed3f22c479dd5ba bbox(4611,2858,4948,3285) pos 4768 3060
+
