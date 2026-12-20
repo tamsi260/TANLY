@@ -48,7 +48,7 @@ FW_VERSION = "LEDCTL 1.0"
 BAUDRATE = 115200
 SEQ_SLOT_MIN_US = 250.0    # 与固件 SEQ_SLOT_MIN_US 一致
 MAX_MA = 1000
-AVG_MA_MAX = 300           # 与固件 LED_AVG_MA_MAX 一致：常亮等效平均电流上限
+AVG_MA_MAX = 600           # 与固件 LED_AVG_MA_MAX 一致：常亮等效平均电流上限
 
 # (通道号, 名称, 波长/颜色, 显示名, 颜色)
 CHANNELS = [
@@ -63,8 +63,8 @@ CHANNELS = [
 
 DEFAULT_SETTINGS = {
     "port": "",
-    "ma": [700, 700, 700, 700, 700, 700, 700],
-    "mask": [True, True, True, True, True, True, True],
+    "ma": [235, 400, 550, 440, 43, 55, 290],
+    "mask": [True, True, True, False, True, True, True],
     "seq_hz": 210.0,
     "blink_ch": 1,
     "blink_hz": 1.0,

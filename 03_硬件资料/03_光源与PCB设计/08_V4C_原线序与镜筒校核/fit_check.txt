@@ -1,0 +1,45 @@
+1X图纸 近红外可见光.stp valid True 1
+head, cap, rod distance 2.10001 2.10004 0.5359
+lift 0 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 0.2 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 2 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 6.8 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 7.4 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 12 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 16.8 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 25 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 36.8 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 50 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 80 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 110 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 145 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 180 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+M3 straight tool angle 0 clearance 3.01 seat 0.01
+M3 straight tool angle 90 clearance 3.01 seat 0.01
+M2.5 vertical tool 18.1 18.1 clearance 47.07 cap 0.01
+M2.5 vertical tool -18.1 18.1 clearance 13.2896 cap 0.01
+M2.5 vertical tool -18.1 -18.1 clearance 13.2896 cap 0.01
+M2.5 vertical tool 18.1 -18.1 clearance 47.07 cap 0.01
+assembly solid count 24
+镜筒 模型.stp valid True 1
+head, cap, rod distance 2.10001 2.10004 0.5359
+lift 0 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 0.2 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 2 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 6.8 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 7.4 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 12 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 16.8 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 25 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 36.8 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 50 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 80 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 110 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 145 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+lift 180 overlap_mm3_seat_rod_cap 0.0 0.0 0.0
+M3 straight tool angle 0 clearance 3.01 seat 0.01
+M3 straight tool angle 90 clearance 3.01 seat 0.01
+M2.5 vertical tool 18.1 18.1 clearance 47.07 cap 0.01
+M2.5 vertical tool -18.1 18.1 clearance 13.2896 cap 0.01
+M2.5 vertical tool -18.1 -18.1 clearance 13.2896 cap 0.01
+M2.5 vertical tool 18.1 -18.1 clearance 47.07 cap 0.01

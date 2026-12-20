@@ -1,0 +1,2 @@
+
+{"ok":true,"value":[18,{"async":true,"primitiveType":"Pad","layer":1,"padNumber":"T14","x":1463,"y":2000,"rotation":0,"pad":["ELLIPSE",48,48],"net":"CH7_M1","hole":null,"holeOffsetX":0,"holeOffsetY":0,"holeRotation":null,"metallization":true,"padType":0,"specialPad":[],"solderMaskAndPasteMaskExpansion":{"topSolderMask":2,"bottomSolderMask":0,"topPasteMask":0,"bottomPasteMask":0},"heatWelding":null,"primitiveLock":false,"primitiveId":"3598f4312e314c88"},0],"logs":[],"durationMs":3}

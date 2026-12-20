@@ -1,0 +1,8 @@
+﻿通道,厂牌,订货料号,分档目标_nm_需确认供货,典型FWHM_nm,装机数量,数据手册
+1,Lumileds,L1C1-RYL1000000000,50 / 450–455 峰值,20,2,https://lumileds.com/wp-content/uploads/files/DS144-luxeon-c-color-line-datasheet.pdf
+2,Lumileds,L1C1-BLU1000000000,20 / 465–470 主波长,20,2,https://lumileds.com/wp-content/uploads/files/DS144-luxeon-c-color-line-datasheet.pdf
+3,Lumileds,L1C1-CYN1000000000,20 / 496–500 主波长,30,2,https://lumileds.com/wp-content/uploads/files/DS144-luxeon-c-color-line-datasheet.pdf
+4,Lumileds,L1C1-GRN1000000000,20 / 525–530 主波长,30,2,https://lumileds.com/wp-content/uploads/files/DS144-luxeon-c-color-line-datasheet.pdf
+5,Roithner,SMB1N-550H,540–560 峰值，选 550 附近,35,2,https://www.roithner-laser.com/datasheets/led_highsingle/smb1n-550h.pdf
+6,Lumileds,L1C1-AMB1000000000,10 / 585–590 主波长,20,2,https://lumileds.com/wp-content/uploads/files/DS144-luxeon-c-color-line-datasheet.pdf
+7,Lumileds,L1C1-RED1000000000,40 / 624–634 主波长,20,2,https://lumileds.com/wp-content/uploads/files/DS144-luxeon-c-color-line-datasheet.pdf

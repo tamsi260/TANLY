@@ -65,7 +65,7 @@ for _s in (sys.stdout, sys.stderr):
 
 ROOT = Path(__file__).resolve().parent
 DATASET_DIR = ROOT.parent / "CCCID_V2_20807462"
-ZEMAX_CSV = ROOT.parent.parent / "07_七色超景深重建程序" / "zemax_axial_curve.csv"
+ZEMAX_CSV = ROOT.parent.parent / "07_七色超景深重建程序" / "01_核心程序源码" / "zemax_axial_curve.csv"
 OUT_DIR = ROOT / "output_7ch"
 
 BAND_NM = (459.0, 478.0, 500.0, 524.0, 551.0, 584.0, 626.0)

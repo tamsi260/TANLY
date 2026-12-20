@@ -1,0 +1,13 @@
+01_PTFE_mixer solids 1 volume_mm3 13173.218
+02_Al_mount solids 1 volume_mm3 50797.207
+03_Al_cap solids 1 volume_mm3 20977.99
+04_PTFE_retainer solids 1 volume_mm3 1561.709
+05_diffuser solids 1 volume_mm3 240.145
+06_PCB_blank solids 1 volume_mm3 2580.695
+07_thermal_pad solids 1 volume_mm3 318.086
+08_spring_envelope solids 1 volume_mm3 108.385
+09_quartz_ref solids 1 volume_mm3 1558.846
+10_PH2_envelope solids 1 volume_mm3 1377.6
+00_V4D_assembly solids 24 volume_mm3 93052.146
+Solid pair checks: 276 all overlaps <= 0.0001 mm3 at nominal positions.
+Excluded: wires, fasteners, solder, clamp O-rings, threads, microscope, tolerances, optics, heat.

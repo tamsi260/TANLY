@@ -1,0 +1,80 @@
+{
+  "input_dir": "e:\\比赛\\挑战杯\\10_实拍与光谱测量数据\\02_相机实拍_FITS_1220\\002",
+  "active_channels": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+  ],
+  "files": [
+    "01.fit",
+    "02.fit",
+    "03.fit",
+    "05.fit",
+    "06.fit",
+    "07.fit"
+  ],
+  "pixel_um": 0.29592,
+  "elapsed_s": 4.65,
+  "valid_ratio": 0.5368,
+  "height_min_um": 0.0,
+  "height_max_um": 139.21,
+  "registration": [
+    {
+      "ch": "CH1",
+      "is_anchor": false,
+      "scale": 1.005,
+      "dy": -8.0,
+      "dx": -4.0,
+      "ncc": 4.4,
+      "unclipped_pct": 99.6
+    },
+    {
+      "ch": "CH2",
+      "is_anchor": false,
+      "scale": 1.005,
+      "dy": -12.0,
+      "dx": -4.0,
+      "ncc": 4.9,
+      "unclipped_pct": 100.0
+    },
+    {
+      "ch": "CH3",
+      "is_anchor": false,
+      "scale": 1.005,
+      "dy": -10.0,
+      "dx": 0.0,
+      "ncc": 5.1,
+      "unclipped_pct": 100.0
+    },
+    {
+      "ch": "CH5",
+      "is_anchor": false,
+      "scale": 0.987,
+      "dy": -4.0,
+      "dx": -40.0,
+      "ncc": 4.9,
+      "unclipped_pct": 66.4
+    },
+    {
+      "ch": "CH6",
+      "is_anchor": false,
+      "scale": 1.005,
+      "dy": -8.0,
+      "dx": 2.0,
+      "ncc": 4.1,
+      "unclipped_pct": 72.4
+    },
+    {
+      "ch": "CH7",
+      "is_anchor": true,
+      "scale": 1.0,
+      "dy": 0.0,
+      "dx": 0.0,
+      "ncc": 1.0,
+      "unclipped_pct": 90.9
+    }
+  ]
+}

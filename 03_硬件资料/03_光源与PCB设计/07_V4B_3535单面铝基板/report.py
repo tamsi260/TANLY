@@ -1,0 +1,120 @@
+from layout import *
+import numpy as np
+from reportlab.pdfgen.canvas import Canvas
+from reportlab.pdfbase import pdfmetrics as ft
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.lib.colors import HexColor as C
+for k,n in [('R','Deng'),('B','Dengb')]:ft.registerFont(TTFont(k,'C:/Windows/Fonts/'+n+'.ttf'))
+filename=out/'V4B_3535单面铝基板设计评审.pdf'
+p=Canvas(str(filename),pagesize=(1100,780))
+p.setTitle('V4B | 七通道光源与遮光装配台 • 设计评审')
+ink='#142f40';teal='#006d6c';slate='#496477';soft='#edf4f5';warn='#ac4717';orange='#eb8548';blue='#29718f'
+def txt(x,y,v,size=15,c=ink,b=False,align='left',limit=None):
+    f='B' if b else 'R';w=ft.stringWidth(v,f,size)
+    if limit and w>limit:size*=limit/w;w=limit
+    assert x+w<=1095 or align!='left',(x,y,v,w)
+    p.setFont(f,size);p.setFillColor(C(c));getattr(p,{'left':'drawString','mid':'drawCentredString','right':'drawRightString'}[align])(x,780-y,v)
+def rect(x,y,w,h,c):
+    p.setFillColor(C(c));p.rect(x,780-y-h,w,h,fill=1,stroke=0)
+def line(x,y,u,v,c=slate,w=1):
+    p.setStrokeColor(C(c));p.setLineWidth(w);p.line(x,780-y,u,780-v)
+def polygon(vertices,color,edge=ink):
+    q=p.beginPath()
+    for i,(x,y) in enumerate(vertices):(q.lineTo if i else q.moveTo)(x,780-y)
+    q.close();p.setLineWidth(.65);p.setStrokeColor(C(edge));p.setFillColor(C(color));p.drawPath(q,fill=1)
+def circle(x,y,r,col,fill=None):
+    p.setLineWidth(.85);p.setStrokeColor(C(col));p.setFillColor(C(fill or col));p.circle(x,780-y,r,fill=int(bool(fill)),stroke=1)
+def header(i,title,sub):
+    rect(0,0,1100,7,teal)
+    txt(44,38,'TANLY    /    OPTOMECHANICS      +      V4B     •     2026.12.20',13,teal,True)
+    txt(1055,38,'样机评审稿     /     单位 mm     /     不按图量取尺寸',13,slate,False,'right')
+    txt(44,83,title,30,ink,True);txt(44,116,sub,16,slate)
+    line(44,137,1056,137,'#b8ccce')
+    line(44,735,1056,735,'#b8ccce')
+    txt(44,758,'保留 Board2 恒流驱动、同轴镜筒与 6 × 50 六角棒     /     需完成首件试装、温升和实拍验证',12,slate)
+    txt(1055,758,'V4B      /      0'+str(i)+'    —    04',13,teal,True,'right')
+def block(x,y,h,body,w=455):
+    txt(x,y,h,18,teal,True)
+    for j,l in enumerate(body):txt(x,y+27+j*22,l,15,ink,False,limit=w)
+def note(y,v):
+    rect(44,y,1012,47,soft);txt(61,y+29,v,16,teal,True,limit=974)
+def table(x,y,widths,rows,h=37):
+    for i,row in enumerate(rows):
+        rect(x,y+i*h,sum(widths),h,ink if i==0 else (soft if i%2 else '#fafbfb'))
+        u=x
+        for j,l in enumerate(row):
+            txt(u+10,y+i*h+h*.65,l,14,'#ffffff' if i==0 else ink,j==0 or not i,limit=widths[j]-18);u+=widths[j]
+palette=['#4650b0','#1276ca','#00949a','#2d8c4f','#819510','#ce7910','#bc393c']
+def col(n):
+ if n==V:return '#6f2b7c'
+ if n.startswith('TH'):return '#b2b9bf'
+ return palette[int(n[2])-1]
+import math
+def board(X,Y,k,highlight=0):
+ def xy2(x,y):return X+x*k,Y-y*k
+ t=math.degrees(math.acos(-26/28))
+ polygon([xy2(*xy(28,u)) for u in np.linspace(-t,t,400)],'#f8f9f5')
+ for x,y in holes:circle(*xy2(x,y),1.4*k,slate,'#d3dce3')
+ for n,w,pts in tracks:
+  cc=col(n) if not highlight or n in (V,N(highlight),M(highlight)) else '#dadfe2'
+  p.setLineCap(1)
+  for pt,qt in zip(pts,pts[1:]):line(*xy2(*pt),*xy2(*qt),cc,w*k)
+ for d,j,n,pts in pads:
+  cc=col(n)
+  if highlight and n not in (V,N(highlight),M(highlight)):cc='#d0d7de'
+  polygon([xy2(*pt) for pt in pts],cc,cc)
+ for d,ch,b,t,x,y,a,k1 in leds:
+  u,v=xy2(*xy(9.0,t));circle(u,v,9,'#ffffff','#ffffff');txt(u,v+4,str(ch),12,palette[ch-1],True,'mid')
+  u,v=xy2(*xy(18.75,t));txt(u,v+3,'−',10,ink,True,'mid')
+ for j,(x,y) in enumerate(wires):
+  u,v=xy2(x-1.75,y)
+  txt(u,v+3,'+' if j==4 else str(channel(sorder[j])),9,ink,True,'mid')
+header(1,'14 颗同款 3535，七路各两串，单面铝基板','下图按实际焊盘与铜线坐标绘制。灯面朝上，平边在左，线束在右。彩色表示不同通道，实物建议采用高反射白色阻焊。')
+board(325,407,9.15)
+block(610,181,'01    只有灯面一层铜',['Φ56，左侧 X = −26 削平，厚 1.0，铜厚目标 35 μm。','4 × Φ2.8 非金属化孔，节圆 Φ51.2，起角 45°。','背面铝芯不导电接线，不使用过孔、飞线或零欧跨接。'],442)
+block(610,305,'02    相同颜色对置 180°',['灯心半径 16.2，间隔 25.714°。内侧数字为通道。','紫色为共阳。灰色散热岛逐颗浮置。奇数位号的负极','沿灯间通道接至对侧偶数位号正极，外圈为独立回线。'],442)
+block(610,429,'03    导出后的单铜层检查',['15 个电气网络与 14 个散热岛合计 29 块连通铜区。','线宽最小 0.220，异网间距最小 0.230。','铜到板边至少 0.726，铜到机械孔至少 1.132。','板厂若要求更大间距，须先改线复核。'],442)
+for j,c in enumerate(palette):
+ rect(610+62*j,560,42,5,c);txt(610+62*j,585,'CH'+str(j+1),13,c,True)
+txt(610,626,'源文件可编辑，CAM 仅供工艺评审。',15,warn,True)
+note(675,'注意板端共阳为从上往下第 5 个焊盘。原驱动板侧共阳仍为 J1-1，线束必须重排，不能按原顺序直连。')
+p.showPage()
+header(2,'按已有色焦移曲线选七档灯珠','商品编号 1099795270382，波长和电压取自用户提供的商家截图。估算以每档中值作为波长，实际焦位以实测光谱和标定为准。')
+data=np.array([[450,-130],[459,-114.5],[479,-86],[500,-57.5],[524,-29],[551,-1],[583,27.5],[624,56],[650,69]])
+z=[np.interp(np.mean([float(u) for u in b.split('-')]),data[:,0],data[:,1]) for b,*_ in bands]
+rows=[['通道','灯珠位号','商家选项 / nm','两串电压 / V','估算焦移 / μm','层间距 / μm','建议买 / 装']]
+for j,(b,c,u,v) in enumerate(bands):
+ rows.append([f'CH{j+1}',f'D{2*j+1}、D{2*j+2}',c+'  '+b,f'{2*u:.1f}–{2*v:.1f}',f'{z[j]:+.1f}',f'{z[j]-z[j-1]:.1f}' if j else '—','4 / 2'])
+table(44,162,[90,129,188,142,157,157,149],rows,37)
+line(85,512,1010,512,'#c6d4d4',3)
+for j,u in enumerate(z):
+ x=85+925*(u-z[0])/(z[-1]-z[0]);circle(x,512,6,palette[j],palette[j]);txt(x,496,f'{u:.1f}',14,ink,True,'mid')
+txt(46,553,f'预计覆盖 {z[-1]-z[0]:.1f} μm，六段间距约 {min(np.diff(z)):.1f}–{max(np.diff(z)):.1f} μm。仅用于比较档位，不能替代成像标定。',16,teal,True)
+txt(46,590,'商家表中各档上限均为 ≤700 mA，没有给出光谱半高宽。优先测 CH5 黄绿色与 CH6 金丝黄是否出现宽谱、蓝泵峰或双峰。',15,ink)
+txt(46,620,'选无星形小板的裸灯珠。推荐同批各买 4 颗，选出亮度、光谱接近的两颗对装。先小电流逐路测光，避免过曝。',15,ink)
+txt(46,649,'点击打开淘宝原商品',13,teal,True);p.linkURL('https://item.taobao.com/item.htm?id=1099795270382',(45,124,241,150))
+note(675,'不要沿用 1 A 峰值设置。建议假负载核验后从 20 mA 开始。使用原 12 V 线性驱动时，还要实测低正向电压通道的驱动管温升。')
+p.showPage()
+header(3,'从板端到驱动板，按网络接线','下图单独突出 CH5。每个封装的外侧为 1 脚 K，内侧为 2 脚 A。外侧短线表示负极，极性按商家尺寸图的二极管符号解释。')
+board(285,411,8.38,5)
+rows=[['板端上至下','网络','旧 J1 针号','Y / mm']]
+for j,(x,y) in enumerate(wires):
+ ch=channel(sorder[j]) if j!=4 else 0
+ rows.append([str(j+1),N(ch) if ch else V,str(ch+1),f'{y:+.1f}'])
+table(561,159,[120,146,120,107],rows,31)
+block(561,477,'焊盘按商家图重建，需实物确认',['灯体 3.45 × 3.45，高 2.00。中心散热岛总长 4.60，','主体长 3.70、宽 1.10。电极长 3.40，含凸头总跨 3.65。','图中未完全标注的电极边界按距中心 0.925 至 1.65','建模。开窗单边外扩 0.04。散热岛与电极不得桥连。','先用样品核实标记、底部尺寸和热焊盘电气属性。'],486)
+note(675,'推荐先做 1:1 试放，再交板厂确认铝基板加工能力。未生成钢网层，未进行贴片回流验证，位号表角度不可直接作为机贴角度。')
+p.showPage()
+header(4,'积分腔和装配台随板框扩大','保留原镜筒接口和 6 × 50 石英棒。平边朝向相邻主镜筒，线槽朝外。与 V4A 的上座、盖和 PTFE 腔不可混装。')
+p.drawImage(str(out/'V4B_装配与剖切.png'),38,203,width=548,height=418)
+block(594,181,'防漏光结构',['白色 PTFE 外径 45.90，灯侧内径 38.00。','入口单边厚 3.95，片槽处 3.25。连续铝壁隔光，','出线槽内侧保留 1.00 金属。上座外径 58.4，','靠主镜筒侧削平至 X = −27.5。'],460)
+block(594,328,'可拆薄片',['扩散片 Φ39.10 × 0.20，先空槽测试。','灯体连焊料按高 2.15 包络，距膜余 0.90。','棒顶 Z = 33.20，喉口 Z = 33.55，间隙 0.35。','复核压紧量、定位误差、端面平行度与温升。'],460)
+block(594,478,'亮度与实际光谱需另测',['假设腔壁反射率 95%、板面 78%，无片点源模型','估算直接过孔 0.87%，总到孔 7.13%。若板面反射率','提高到 92%，总到孔约 12.42%。未含镜筒及真实','透镜配光。先验证最暗通道和可接受的曝光时间。'],460)
+txt(45,625,'STEP 回读 23 个实体，253 对名义几何无重叠。未模拟线束、紧固件、焊料实际形状、镜筒周边器件和热变形。',15,slate)
+note(675,'遮光层阻止外逸，不能保证回收透过 PTFE 的光。先验证裸棒、空槽白场和芯片高光，再决定是否加入扩散片。')
+p.showPage();p.save()
+import pypdfium2 as pp
+doc=pp.PdfDocument(str(filename))
+for j in [0,2]:doc[j].render(scale=1.55).to_pil().save(out/f'V4B_{j+1}.png')
+print(z)
+

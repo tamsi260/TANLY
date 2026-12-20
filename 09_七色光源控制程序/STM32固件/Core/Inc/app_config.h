@@ -53,7 +53,7 @@
 /* 软件热限幅：12V 直供时 MOSFET 为线性耗散，常亮(占空比 100%)按等效平均电流
  * 上限 300 mA 限制（约 1.8 W/路，ΔT≈40~50°C）。BLINK/SEQ 按占空比折算放宽：
  * I × duty ≤ LED_AVG_MA_MAX。7 路全开分时（每路 1/7 占空）可放到 1000 mA。 */
-#define LED_AVG_MA_MAX      300U         /* 等效平均电流上限 (mA) */
+#define LED_AVG_MA_MAX      600U         /* 等效平均电流上限 (mA) */
 
 /* ---------------- MCP4725 ---------------- */
 #define MCP4725_ADDR7       0x60U
