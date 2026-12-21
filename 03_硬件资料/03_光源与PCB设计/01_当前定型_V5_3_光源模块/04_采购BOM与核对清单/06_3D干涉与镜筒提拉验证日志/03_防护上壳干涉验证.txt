@@ -1,0 +1,4 @@
+11_V5_3_shroud solids=1 volume=18253.0 mm3 (~22.8 g PETG/resin)
+Internal + FFC interference fails = 0 []
+1X图纸 近红外可见光.stp: min_dist=3.4000 mm, lift_overlaps=[(0, 0.0), (2, 0.0), (7, 0.0), (12, 0.0), (20, 0.0), (40, 0.0)]
+镜筒 模型.stp: min_dist=3.4000 mm, lift_overlaps=[(0, 0.0), (2, 0.0), (7, 0.0), (12, 0.0), (20, 0.0), (40, 0.0)]

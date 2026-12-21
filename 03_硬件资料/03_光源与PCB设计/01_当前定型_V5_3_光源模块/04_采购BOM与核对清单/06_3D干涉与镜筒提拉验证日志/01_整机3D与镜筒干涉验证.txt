@@ -1,0 +1,29 @@
+01_PTFE solids 1 volume_mm3 7787.059
+02_V5_seat solids 1 volume_mm3 39714.75
+03_fin_cap solids 1 volume_mm3 11954.052
+04_rim solids 1 volume_mm3 847.382
+05_diffuser solids 1 volume_mm3 157.848
+06_PCB1 solids 1 volume_mm3 1689.986
+07_TIM solids 1 volume_mm3 194.628
+08_spring solids 1 volume_mm3 108.385
+09_rod solids 1 volume_mm3 1558.846
+10_PCB3 solids 1 volume_mm3 2197.77
+pairs 666 fail 0
+fin-PCB3 gap 3.0 fin-post 0.0 led-rim 0.9708 led-diffuser 0.65
+00_V5_3_assembly solids 37 volume_mm3 70542.165
+1X图纸 近红外可见光.stp
+lift 0 overlap 0.0
+lift 2 overlap 0.0
+lift 7 overlap 0.0
+lift 12 overlap 0.0
+lift 20 overlap 0.0
+lift 40 overlap 0.0
+tube gaps rod / PCB3 / JA3 / JB3 0.5359 7.1001 24.2028 24.2028
+镜筒 模型.stp
+lift 0 overlap 0.0
+lift 2 overlap 0.0
+lift 7 overlap 0.0
+lift 12 overlap 0.0
+lift 20 overlap 0.0
+lift 40 overlap 0.0
+tube gaps rod / PCB3 / JA3 / JB3 0.5359 7.1001 24.2028 24.2028

@@ -1,0 +1,78 @@
+{
+  "ffc": {
+    "R_ffc_20_mOhm": 13.23,
+    "R_ffc_60_mOhm": 15.38,
+    "R_line_total_mOhm": 65.38,
+    "V_drop_line_mV": 45.77,
+    "P_loss_line_mW": 32.04,
+    "P_loss_channel_mW": 64.08
+  },
+  "thermal": [
+    {
+      "name": "500 mA 7路轮询",
+      "I_mA": 500,
+      "V_2s": 5.71,
+      "P_elec": 2.86,
+      "P_heat": 2.14,
+      "T_cap_bare": 56.1,
+      "T_j_bare": 68.7,
+      "T_cap_anod": 46.0,
+      "T_j_anod": 58.6,
+      "T_cap_fan": 31.9,
+      "T_j_fan": 44.5,
+      "T_j_anod_100": 69.8
+    },
+    {
+      "name": "600 mA 7路轮询",
+      "I_mA": 600,
+      "V_2s": 5.71,
+      "P_elec": 3.43,
+      "P_heat": 2.57,
+      "T_cap_bare": 62.3,
+      "T_j_bare": 77.4,
+      "T_cap_anod": 50.2,
+      "T_j_anod": 65.3,
+      "T_cap_fan": 33.2,
+      "T_j_fan": 48.4,
+      "T_j_anod_100": 78.8
+    },
+    {
+      "name": "700 mA 7路轮询",
+      "I_mA": 700,
+      "V_2s": 5.71,
+      "P_elec": 4.0,
+      "P_heat": 3.0,
+      "T_cap_bare": 68.5,
+      "T_j_bare": 86.2,
+      "T_cap_anod": 54.4,
+      "T_j_anod": 72.1,
+      "T_cap_fan": 34.6,
+      "T_j_fan": 52.3,
+      "T_j_anod_100": 87.8
+    },
+    {
+      "name": "700 mA CH1常亮",
+      "I_mA": 700,
+      "V_2s": 6.8,
+      "P_elec": 4.76,
+      "P_heat": 3.57,
+      "T_cap_bare": 76.8,
+      "T_j_bare": 97.8,
+      "T_cap_anod": 60.0,
+      "T_j_anod": 81.0,
+      "T_cap_fan": 36.4,
+      "T_j_fan": 57.5,
+      "T_j_anod_100": 99.7
+    }
+  ],
+  "dew_point_25C": {
+    "50": 13.9,
+    "60": 16.7,
+    "70": 19.1,
+    "80": 21.3
+  },
+  "C_th_comb_J_per_K": 129.9,
+  "tau_anod_min": 21.2,
+  "tau_bare_min": 31.4,
+  "tau_fan_min": 6.9
+}

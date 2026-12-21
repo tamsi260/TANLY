@@ -10,7 +10,7 @@
   *   SEQ   : 7 路分时点亮（每通道 0.1Hz 精度帧频），或由 TRIG_IN 外部脉冲逐时隙推进
   *
   * 电流关系：I_LED(mA) = V_DAC / 0.5Ω，V_DAC = code/4096*3.3V
-  *   => code = mA * 2048 / 3300（限幅 621 = 1.000A）
+  *   => code = mA * 2048 / 3300（限幅 248, V5.4）
   ******************************************************************************
   */
 #include "led_ctl.h"
@@ -238,9 +238,7 @@ static uint32_t popcount7(int32_t mask)
 
 /* ---------------- 软件热限幅 ----------------
  * 12V 直供时 MOSFET 线性耗散，限制 "电流 × 占空比" 的等效平均值 ≤ LED_AVG_MA_MAX。
- *   ON   : duty=100%  -> 上限 300 mA
- *   BLINK: duty=duty% -> 上限 30000/duty mA（50% -> 600 mA，10% -> 1000 mA）
- *   SEQ  : 每路 duty=1/slots -> 上限 300×slots mA（7 路 -> 1000 mA）
+ *   V5.4 ON / external trigger <= 350 mA, BLINK / SEQ <= 400 mA peak.
  */
 static uint16_t limit_by_duty(uint16_t ma, uint32_t duty_x100)
 {

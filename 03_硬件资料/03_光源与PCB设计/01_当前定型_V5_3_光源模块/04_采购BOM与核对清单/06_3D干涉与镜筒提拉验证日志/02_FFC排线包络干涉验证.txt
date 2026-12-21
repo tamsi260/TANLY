@@ -1,0 +1,1 @@
+V5.3 Type-A FFC envelope: 15.0 x 0.30 mm, R_bend=3.80 mm, outer Y = +/-28.45 mm (total span 56.90 mm vs old JST 80.0 mm, -28.9%). Interference fails = 0 []

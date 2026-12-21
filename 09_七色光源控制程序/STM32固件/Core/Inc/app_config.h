@@ -42,18 +42,19 @@
 
 /* ---------------- 模拟链路 ---------------- */
 /* I_LED = V_DAC / RS, RS = 0.5Ω；V_DAC = code/4096*3.3V
- * 1.000A -> V_DAC=0.500V -> code=621 (0x26D)
+ * V5.4: 400 mA -> 0.200 V -> code=248 (nominal 399.61 mA)
  * code = mA * 2048 / 3300                                          */
 #define LED_CHANNELS        7U
-#define LED_MAX_MA          1000U
+#define LED_MAX_MA          400U
 #define DAC_VREF_MV         3300U
-#define DAC_CODE_MAX        621U         /* 0.500V，硬限幅，防止过流 */
+#define DAC_CODE_MAX        248U         /* V5.4 DAC software clamp */
 #define DAC_CODE_ZERO       0U
 
-/* 软件热限幅：12V 直供时 MOSFET 为线性耗散，常亮(占空比 100%)按等效平均电流
- * 上限 300 mA 限制（约 1.8 W/路，ΔT≈40~50°C）。BLINK/SEQ 按占空比折算放宽：
- * I × duty ≤ LED_AVG_MA_MAX。7 路全开分时（每路 1/7 占空）可放到 1000 mA。 */
-#define LED_AVG_MA_MAX      600U         /* 等效平均电流上限 (mA) */
+/* V5.4 per-channel average limit. External trigger may hold a slot indefinitely. */
+#define LED_AVG_MA_MAX      350U
+#if LED_AVG_MA_MAX > LED_MAX_MA || LED_MAX_MA > 400U || DAC_CODE_MAX > 248U
+#error V5.4 LED or DAC limit exceeds design rating
+#endif
 
 /* ---------------- MCP4725 ---------------- */
 #define MCP4725_ADDR7       0x60U
