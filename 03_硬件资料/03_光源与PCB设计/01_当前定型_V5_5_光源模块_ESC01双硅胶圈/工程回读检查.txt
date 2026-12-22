@@ -1,0 +1,12 @@
+V5_5_3535_ESC01.epro2
+979c2db851e07453a1a1092391b48ef397f382e119edea23add6cdea2dd28620
+PCB1 1e0b165b8e864ee5   (-19.4999991, -24.44999936, 19.4999991, 24.449999359999996)   net area 1595.47 mm2   vias 0   min clearance (0.19999959999999856, 'D10_A', 'D10_K')   edge incl NPTH (0.6499986999999957, 'JB_MP0')
+PCB3 fe9b3fda6a244cbb   (-22.50000072, -24.44999936, 29.49999942, 24.449999359999996)   net area 1370.49 mm2   vias 44   min clearance (0.259999479999994, 'CH1_MID', 'CH2_MID')   edge incl NPTH (0.409999179999998, 'CH7_MID')
+CH1   J1.1 -> D1 -> D2 -> J1.2
+CH2   J1.1 -> D3 -> D4 -> J1.3
+CH3   J1.1 -> D5 -> D6 -> J1.4
+CH4   J1.1 -> D8 -> D7 -> J1.5
+CH5   J1.1 -> D10 -> D9 -> J1.6
+CH6   J1.1 -> D12 -> D11 -> J1.7
+CH7   J1.1 -> D13 -> D14 -> J1.8
+PASS   independent file geometry and connectivity only. Not native DRC.

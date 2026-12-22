@@ -1,0 +1,55 @@
+{
+  "status": "",
+  "file": "V5_3_光源柔光仿真.zmx",
+  "mode": "NonSequential",
+  "waves_um": [
+    0.525
+  ],
+  "rows": [
+    [
+      1,
+      "CAD 零件: STEP/IGES/SAT",
+      "01_PTFE漫反射锥杯_CNC.step"
+    ],
+    [
+      2,
+      "CAD 零件: STEP/IGES/SAT",
+      "04_PTFE扩散片压圈_CNC.step"
+    ],
+    [
+      3,
+      "CAD 零件: STEP/IGES/SAT",
+      "06_PCB1铝基板外形.step"
+    ],
+    [
+      4,
+      "CAD 零件: STEP/IGES/SAT",
+      "05_漫反射匀光扩散片.step"
+    ],
+    [
+      5,
+      "CAD 零件: STEP/IGES/SAT",
+      "09_六角石英匀光棒.step"
+    ],
+    [
+      6,
+      "矩形光源",
+      ""
+    ],
+    [
+      7,
+      "矩形光源",
+      ""
+    ],
+    [
+      8,
+      "矩形探测器",
+      ""
+    ],
+    [
+      9,
+      "矩形探测器",
+      ""
+    ]
+  ]
+}
